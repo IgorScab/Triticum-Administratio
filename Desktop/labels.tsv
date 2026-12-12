@@ -1,0 +1,643 @@
+Configurações	Izilungiselelo	הגדרות	Ezarpenak	Gosodiadau
+Idioma	Ulimi	שפה	Hizkuntza	Iaith
+Escolha o idioma da interface.	Khetha ulimi lohlelo.	בחרו את שפת הממשק.	Hautatu interfazearen hizkuntza.	Dewiswch iaith y rhyngwyneb.
+Aplicar	Sebenzisa	החלה	Aplikatu	Gosod
+Cancelar	Khansela	ביטול	Utzi	Canslo
+Fechar	Vala	סגירה	Itxi	Cau
+Salvar	Londoloza	שמירה	Gorde	Cadw
+Negócio	Ibhizinisi	עסק	Negozioa	Busnes
+Dados	Idatha	נתונים	Datuak	Data
+Aplicativo	Uhlelo	יישום	Aplikazioa	Ap
+Preferências	Okuncanyelwayo	העדפות	Hobespenak	Dewisiadau
+Taxas horárias	Amanani ngehora	תעריפים לשעה	Orduko tarifak	Cyfraddau fesul awr
+Disponibilidade	Ukutholakala	זמינות	Erabilgarritasuna	Argaeledd
+Criar backup	Yenza ikhophi eyisipele	יצירת גיבוי	Sortu babeskopia	Creu copi wrth gefn
+Restaurar backup	Buyisela ikhophi eyisipele	שחזור מגיבוי	Leheneratu babeskopia	Adfer copi wrth gefn
+Manual do usuário	Umhlahlandlela womsebenzisi	מדריך למשתמש	Erabiltzailearen gida	Canllaw defnyddiwr
+Bloqueio de acesso	Ukukhiya ukufinyelela	נעילת גישה	Sarbide-blokeoa	Clo mynediad
+Diagnóstico	Ukuhlola uhlelo	אבחון	Diagnostikoa	Diagnosteg
+Sobre	Mayelana nohlelo	אודות	Honi buruz	Ynglŷn â’r ap
+Desinstalar aplicativo	Khipha uhlelo	הסרת היישום	Desinstalatu aplikazioa	Dadosod yr ap
+Ativar modo de testes nesta janela	Vula imodi yokuhlola kuleli windi	הפעלת מצב בדיקה בחלון זה	Gaitu proba-modua leiho honetan	Galluogi modd prawf yn y ffenestr hon
+Limpar dados de teste	Sula idatha yokuhlola	מחיקת נתוני בדיקה	Garbitu probako datuak	Clirio data prawf
+Acesso local	Ukungena kule divayisi	גישה מקומית	Sarbide lokala	Mynediad lleol
+Login	Igama lokungena	שם משתמש	Erabiltzaile-izena	Enw defnyddiwr
+Senha	Iphasiwedi	סיסמה	Pasahitza	Cyfrinair
+Mostrar senha	Bonisa iphasiwedi	הצגת סיסמה	Erakutsi pasahitza	Dangos cyfrinair
+Caps Lock está ativo.	I-Caps Lock ivuliwe.	מקש Caps Lock פעיל.	Maiuskulen blokeoa aktibatuta dago.	Mae Caps Lock ymlaen.
+Entrar	Ngena	כניסה	Sartu	Mewngofnodi
+Informe seu login e senha para abrir o aplicativo.	Faka igama lokungena nephasiwedi ukuze uvule uhlelo.	כדי לפתוח את היישום יש להזין שם משתמש וסיסמה.	Sartu erabiltzaile-izena eta pasahitza aplikazioa irekitzeko.	Rhowch eich enw defnyddiwr a’ch cyfrinair i agor yr ap.
+Login ou senha incorretos.	Igama lokungena noma iphasiwedi ayilungile.	שם המשתמש או הסיסמה שגויים.	Erabiltzaile-izena edo pasahitza okerra da.	Enw defnyddiwr neu gyfrinair anghywir.
+O bloqueio está ativo.	Ukukhiya kuvuliwe.	נעילת הגישה פעילה.	Blokeoa aktibatuta dago.	Mae’r clo ymlaen.
+Alterar login e senha	Shintsha igama lokungena nephasiwedi	שינוי שם משתמש וסיסמה	Aldatu erabiltzaile-izena eta pasahitza	Newid enw defnyddiwr a chyfrinair
+Desativar bloqueio	Vala ukukhiya	ביטול הנעילה	Desgaitu blokeoa	Diffodd y clo
+Confirme o login e a senha atuais.	Qinisekisa igama lokungena nephasiwedi yamanje.	יש לאמת את שם המשתמש והסיסמה הנוכחיים.	Berretsi uneko erabiltzaile-izena eta pasahitza.	Cadarnhewch eich enw defnyddiwr a’ch cyfrinair presennol.
+Confirme os dados atuais e informe os novos.	Qinisekisa imininingwane yamanje bese ufaka emisha.	יש לאמת את הפרטים הנוכחיים ולהזין את הפרטים החדשים.	Berretsi uneko datuak eta sartu berriak.	Cadarnhewch y manylion presennol a nodwch y rhai newydd.
+Escolha um login e uma senha. O aplicativo vai pedi-los a cada abertura, mesmo sem internet.	Khetha igama lokungena nephasiwedi. Kuzodingeka njalo lapho uvula uhlelo, ngisho ungaxhunyiwe ku-inthanethi.	בחרו שם משתמש וסיסמה. הם יידרשו בכל פתיחה, גם ללא חיבור לאינטרנט.	Aukeratu erabiltzaile-izena eta pasahitza. Aplikazioak irekitzen duzun bakoitzean eskatuko dizkizu, baita Internetik gabe ere.	Dewiswch enw defnyddiwr a chyfrinair. Bydd eu hangen bob tro y byddwch yn agor yr ap, hyd yn oed heb gysylltiad rhyngrwyd.
+Login atual	Igama lokungena lamanje	שם משתמש נוכחי	Uneko erabiltzaile-izena	Enw defnyddiwr presennol
+Senha atual	Iphasiwedi yamanje	סיסמה נוכחית	Uneko pasahitza	Cyfrinair presennol
+Novo login	Igama lokungena elisha	שם משתמש חדש	Erabiltzaile-izen berria	Enw defnyddiwr newydd
+Nova senha	Iphasiwedi entsha	סיסמה חדשה	Pasahitz berria	Cyfrinair newydd
+Repetir senha	Phinda iphasiwedi	אימות סיסמה	Errepikatu pasahitza	Ailadrodd y cyfrinair
+Salvar alteração	Londoloza ushintsho	שמירת השינוי	Gorde aldaketa	Cadw’r newid
+Ativar bloqueio	Vula ukukhiya	הפעלת נעילה	Gaitu blokeoa	Galluogi’r clo
+As senhas digitadas são diferentes.	Amaphasiwedi awafani.	הסיסמאות אינן תואמות.	Pasahitzak ez datoz bat.	Nid yw’r cyfrineiriau’n cyfateb.
+Gestão financeira	Ukuphathwa kwezimali	ניהול כספים	Finantza-kudeaketa	Rheolaeth ariannol
+Painel	Iphaneli	לוח בקרה	Aginte-panela	Dangosfwrdd
+Operação	Umsebenzi	פעולה	Eragiketa	Gweithrediad
+Comercial	Ezohwebo	מסחר	Merkataritza	Masnach
+Finanças e análise	Ezezimali nokuhlaziya	כספים וניתוח	Finantzak eta analisia	Cyllid a dadansoddi
+Consultas	Imibuzo	שאילתות	Kontsultak	Ymholiadau
+Visão geral	Ukubuka konke	סקירה כללית	Ikuspegi orokorra	Trosolwg
+Produtos e receitas	Imikhiqizo nezindlela zokupheka	מוצרים ומתכונים	Produktuak eta errezetak	Cynhyrchion a ryseitiau
+Insumos	Izinto zokukhiqiza	חומרי גלם	Lehengaiak	Deunyddiau crai
+Estoque	Impahla ekhona	מלאי	Izakinak	Stoc
+Produção	Ukukhiqiza	ייצור	Ekoizpena	Cynhyrchu
+Equipamentos	Izinsiza zokusebenza	ציוד	Ekipamenduak	Offer
+Clientes e fornecedores	Amakhasimende nabahlinzeki	לקוחות וספקים	Bezeroak eta hornitzaileak	Cwsmeriaid a chyflenwyr
+Encomendas	Ama-oda	הזמנות	Eskaerak	Archebion
+Financeiro	Ezezimali	כספים	Finantzak	Cyllid
+Indicadores	Izinkomba	מדדים	Adierazleak	Dangosyddion
+Simulações	Izimo zokulingisa	הדמיות	Simulazioak	Efelychiadau
+Relatórios	Imibiko	דוחות	Txostenak	Adroddiadau
+Registros	Amarekhodi	רשומות	Erregistroak	Cofnodion
+Consulta	Umbuzo	תצוגה	Kontsulta	Ymholiad
+De	Kusukela	מתאריך	Hasiera-data	O
+Até	Kuze kube	עד תאריך	Amaiera-data	Hyd at
+Produto	Umkhiqizo	מוצר	Produktua	Cynnyrch
+Pesquisar	Sesha	חיפוש	Bilatu	Chwilio
+Mostrar inativos	Bonisa okungasebenzi	הצגת רשומות לא פעילות	Erakutsi inaktiboak	Dangos rhai anweithredol
+Colunas	Amakholomu	עמודות	Zutabeak	Colofnau
+Anterior	Okwedlule	הקודם	Aurrekoa	Blaenorol
+Próxima	Okulandelayo	הבא	Hurrengoa	Nesaf
+Página	Ikhasi	עמוד	Orria	Tudalen
+registro(s) nesta página	amarekhodi kuleli khasi	רשומות בעמוד זה	erregistro orri honetan	cofnod ar y dudalen hon
+Nenhum registro para esta consulta.	Awekho amarekhodi atholakele.	לא נמצאו רשומות.	Ez dago erregistrorik kontsulta honetarako.	Dim cofnodion ar gyfer yr ymholiad hwn.
+Todos	Konke	הכול	Guztiak	Pob un
+Todas	Konke	הכול	Guztiak	Pob un
+Mostrar todas	Bonisa konke	הצגת הכול	Erakutsi guztiak	Dangos pob un
+Recolher menu	Fihla imenyu	הסתרת התפריט	Ezkutatu menua	Cuddio’r ddewislen
+Mostrar menu	Bonisa imenyu	הצגת התפריט	Erakutsi menua	Dangos y ddewislen
+Inativar	Yenza kungasebenzi	השבתה	Desaktibatu	Dadactifadu
+Excluir	Susa	מחיקה	Ezabatu	Dileu
+Receita líquida	Imali engenayo esele	הכנסה נטו	Diru-sarrera garbiak	Refeniw net
+Margem de contribuição	Imali esala ngemva kwezindleko eziguqukayo	מרווח תרומה	Ekarpen-marjina	Maint cyfraniad
+Resultado gerencial	Umphumela wokuphatha	תוצאה ניהולית	Kudeaketaren emaitza	Canlyniad rheoli
+Saldo de caixa	Imali esele	יתרת מזומנים	Kutxako saldoa	Balans arian parod
+Vendas recentes	Ukuthengisa kwakamuva	מכירות אחרונות	Azken salmentak	Gwerthiannau diweddar
+Validades	Izinsuku zokuphelelwa	תאריכי תפוגה	Iraungitze-datak	Dyddiadau dod i ben
+Agenda	Uhlelo lwezinsuku	יומן	Agenda	Amserlen
+Contas em aberto	Ama-akhawunti angakakhokhwa	חיובים פתוחים	Ordaintzeke dauden kontuak	Cyfrifon agored
+Cliente	Ikhasimende	לקוח	Bezeroa	Cwsmer
+Clientes	Amakhasimende	לקוחות	Bezeroak	Cwsmeriaid
+Fornecedor	Umhlinzeki	ספק	Hornitzailea	Cyflenwr
+Fornecedores	Abahlinzeki	ספקים	Hornitzaileak	Cyflenwyr
+Insumo	Into yokukhiqiza	חומר גלם	Lehengaia	Deunydd crai
+Compra	Ukuthenga	רכישה	Erosketa	Pryniant
+Compras	Okuthengiwe	רכישות	Erosketak	Pryniannau
+Histórico de preços	Umlando wamanani	היסטוריית מחירים	Prezioen historia	Hanes prisiau
+Gráfico de preços	Ishadi lamanani	תרשים מחירים	Prezioen grafikoa	Siart prisiau
+Vínculos de fornecimento	Izixhumanisi zabahlinzeki	קשרי אספקה	Hornidura-loturak	Cysylltiadau cyflenwi
+Movimento de insumo	Ukuhanjiswa kwento yokukhiqiza	תנועת חומר גלם	Lehengaiaren mugimendua	Symudiad deunydd crai
+Movimento de produto	Ukuhanjiswa komkhiqizo	תנועת מוצר	Produktuaren mugimendua	Symudiad cynnyrch
+Movimentos de insumos	Ukuhamba kwezinto zokukhiqiza	תנועות חומרי גלם	Lehengaien mugimenduak	Symudiadau deunyddiau crai
+Movimentos de produtos	Ukuhamba kwemikhiqizo	תנועות מוצרים	Produktuen mugimenduak	Symudiadau cynhyrchion
+Produtos	Imikhiqizo	מוצרים	Produktuak	Cynhyrchion
+Ficha técnica	Imininingwane yeresiphi	מפרט מתכון	Fitxa teknikoa	Manyleb rysáit
+Fichas	Amakhadi eresiphi	מפרטים	Fitxak	Manylebau
+Composição	Izithako	הרכב	Osaera	Cyfansoddiad
+Etapas	Izigaba	שלבים	Urratsak	Camau
+Escalonar e custear	Lungisa ubungako ubale izindleko	התאמת כמויות וחישוב עלויות	Egokitu kopurua eta kalkulatu kostua	Graddio a chyfrifo cost
+Comparar fichas	Qhathanisa izindlela zokupheka	השוואת מפרטים	Konparatu fitxak	Cymharu manylebau
+Precificar	Beka intengo	תמחור	Ezarri prezioa	Pennu pris
+Arquivar ficha	Gcina iresiphi kungobo yomlando	העברה לארכיון	Artxibatu fitxa	Archifo manyleb
+Saldo de insumos	Izinto zokukhiqiza ezisele	יתרת חומרי גלם	Lehengaien saldoa	Balans deunyddiau crai
+Lotes de insumos	Amaqoqo ezinto zokukhiqiza	אצוות חומרי גלם	Lehengai-sortak	Sypiau deunyddiau crai
+Lotes acabados	Amaqoqo aqediwe	אצוות מוכנות	Amaitutako sortak	Sypiau gorffenedig
+Reservas	Okubekelwe eceleni	הקצאות	Erreserbak	Neilltuadau
+Reservar	Bekela eceleni	הקצאה	Erreserbatu	Neilltuo
+Ordem de produção	Umyalelo wokukhiqiza	הוראת ייצור	Ekoizpen-agindua	Gorchymyn cynhyrchu
+Ordens	Imiyalelo	הוראות ייצור	Aginduak	Gorchmynion
+Programar etapa	Hlela isigaba	תזמון שלב	Programatu urratsa	Amserlennu cam
+Situação da OP	Isimo somyalelo wokukhiqiza	מצב הוראת ייצור	Ekoizpen-aginduaren egoera	Statws gorchymyn cynhyrchu
+Concluir produção	Qedela ukukhiqiza	סיום ייצור	Amaitu ekoizpena	Cwblhau cynhyrchiad
+Calendário	Ikhalenda	לוח שנה	Egutegia	Calendr
+Desvios da produção	Ukuphambuka ekukhiqizeni	סטיות בייצור	Ekoizpen-desbideratzeak	Gwyriadau cynhyrchu
+Apontamentos	Amarekhodi omsebenzi	רישומי עבודה	Lan-erregistroak	Cofnodion gwaith
+Pedido	I-oda	הזמנה	Eskaera	Archeb
+Pedidos	Ama-oda	הזמנות	Eskaerak	Archebion
+Itens dos pedidos	Izinto ezikum oda	פריטי הזמנות	Eskaeretako artikuluak	Eitemau archebion
+Entregar	Diliva	מסירה	Entregatu	Dosbarthu
+Liquidar conta	Khokha noma wamukele inkokhelo	סילוק חיוב	Kitatu kontua	Setlo cyfrif
+Renomear conta a pagar	Qamba kabusha i-akhawunti ekhokhwayo	שינוי שם חיוב לתשלום	Aldatu ordaintzeko kontuaren izena	Ailenwi cyfrif taladwy
+Situação do pedido	Isimo se-oda	מצב הזמנה	Eskaeraren egoera	Statws yr archeb
+Cancelar ou devolver	Khansela noma buyisa	ביטול או החזרה	Utzi edo itzuli	Canslo neu ddychwelyd
+Venda avulsa	Ukuthengisa okukodwa	מכירה בודדת	Banakako salmenta	Gwerthiant unigol
+Histórico de clientes	Umlando wamakhasimende	היסטוריית לקוחות	Bezeroen historia	Hanes cwsmeriaid
+Equipamento	Ithuluzi	פריט ציוד	Ekipamendua	Darn o offer
+Depreciação	Ukwehla kwenani	פחת	Amortizazioa	Dibrisiant
+Extrato	Isitatimende	דף חשבון	Kontu-laburpena	Cyfriflen
+Livro gerencial	Incwadi yama-akhawunti	ספר חשבונות ניהולי	Kudeaketa-liburua	Cyfriflyfr rheoli
+DRE e indicadores	Isitatimende senzuzo nezinkomba	דוח רווח והפסד ומדדים	Galdu-irabaziak eta adierazleak	Elw a cholled a dangosyddion
+Caixa previsto	Isibikezelo semali	תחזית מזומנים	Diruzaintzaren aurreikuspena	Rhagolwg arian parod
+Recorrências	Okuphindaphindayo	חיובים חוזרים	Aldizkako eragiketak	Trafodion cylchol
+Fechamentos	Ukuvalwa kwezikhathi	סגירות תקופה	Itxierak	Cyfnodau caeedig
+Comprovantes	Izifakazelo zokukhokha	אסמכתאות	Ordainagiriak	Derbynebau
+Lançamento	Ukubhala ku-akhawunti	רישום חשבונאי	Kontabilitate-idazpena	Cofnod cyfrifyddu
+Transferência	Ukudlulisa imali	העברה	Transferentzia	Trosglwyddiad
+Estornar liquidação	Buyisela emuva inkokhelo	ביטול תשלום	Desegin kitapena	Gwrthdroi taliad
+Despesa recorrente	Izindleko eziphindaphindayo	הוצאה חוזרת	Aldizkako gastua	Traul gylchol
+Gerar competência	Bhala inkokhelo yalesi sikhathi	יצירת חיוב לתקופה	Sortu aldiko idazpena	Creu cofnod y cyfnod
+Fechar mês	Vala inyanga	סגירת חודש	Itxi hilabetea	Cau mis
+Reabrir mês	Phinda uvule inyanga	פתיחת חודש מחדש	Ireki berriro hilabetea	Ailagor mis
+Salvar comprovante	Londoloza ubufakazi bokukhokha	שמירת אסמכתה	Gorde ordainagiria	Cadw derbynneb
+Estornar lançamento	Buyisela emuva okubhaliwe	ביטול רישום	Desegin idazpena	Gwrthdroi cofnod
+Resultado por produto	Umphumela ngomkhiqizo	תוצאה לפי מוצר	Emaitza produktuka	Canlyniad fesul cynnyrch
+Produtos vendidos	Imikhiqizo ethengisiwe	מוצרים שנמכרו	Saldutako produktuak	Cynhyrchion a werthwyd
+Conciliação de estoques	Ukuqhathanisa impahla ekhona	התאמת מלאי	Izakinen bateratzea	Cysoni stoc
+Margem por lote	Inzuzo ngeqoqo	מרווח לאצווה	Marjina sortaka	Maint elw fesul swp
+Uso de recursos	Ukusetshenziswa kwezinsiza	שימוש במשאבים	Baliabideen erabilera	Defnydd adnoddau
+Resultado por categoria	Umphumela ngesigaba	תוצאה לפי קטגוריה	Emaitza kategoriaka	Canlyniad fesul categori
+Contribuição por recurso	Umnikelo ngensiza	תרומה לפי משאב	Ekarpena baliabideka	Cyfraniad fesul adnodd
+Cenário	Isimo esicatshangiwe	תרחיש	Agertokia	Senario
+Cenários	Izimo ezicatshangiwe	תרחישים	Agertokiak	Senarios
+Detalhar cenário	Bonisa imininingwane yesimo	פרטי תרחיש	Ikusi agertokiaren xehetasunak	Gweld manylion senario
+Exportar	Thekelisa	ייצוא	Esportatu	Allforio
+Auditoria	Ukuhlolwa kwamarekhodi	ביקורת	Auditoretza	Archwiliad
+Taxas do proprietário	Amanani omnikazi	תעריפי הבעלים	Jabearen tarifak	Cyfraddau’r perchennog
+Itens	Izinto	פריטים	Artikuluak	Eitemau
+Preço unitário	Intengo ngeyunithi	מחיר ליחידה	Unitateko prezioa	Pris yr uned
+Quantidade	Inani	כמות	Kopurua	Nifer
+Desconto %	Isaphulelo %	הנחה %	Deskontua %	Gostyngiad %
+Desconto em R$	Isaphulelo ngama-R$	הנחה בריאל	Deskontua R$-tan	Gostyngiad mewn R$
+Código	Ikhodi	קוד	Kodea	Cod
+Nome	Igama	שם	Izena	Enw
+Tipo	Uhlobo	סוג	Mota	Math
+Categoria	Isigaba	קטגוריה	Kategoria	Categori
+Unidade	Iyunithi	יחידה	Unitatea	Uned
+Local	Indawo	מיקום	Kokapena	Lleoliad
+Mínimo	Okuncane kakhulu	מינימום	Gutxienekoa	Isafswm
+Ativo	Kuyasebenza	פעיל	Aktibo	Gweithredol
+Adicionar	Engeza	הוספה	Gehitu	Ychwanegu
+Editar linha	Hlela umugqa	עריכת שורה	Editatu lerroa	Golygu rhes
+Remover	Susa	הסרה	Kendu	Tynnu
+Editar	Hlela	עריכה	Editatu	Golygu
+Data	Usuku	תאריך	Data	Dyddiad
+Descrição	Incazelo	תיאור	Azalpena	Disgrifiad
+Valor	Inani lemali	סכום	Zenbatekoa	Swm
+Conta	I-akhawunti	חשבון	Kontua	Cyfrif
+Meio	Indlela yokukhokha	אמצעי תשלום	Ordainbidea	Dull talu
+Observações	Amanothi	הערות	Oharrak	Nodiadau
+Endereço	Ikheli	כתובת	Helbidea	Cyfeiriad
+Contato	Imininingwane yokuxhumana	פרטי קשר	Harremanetarako datuak	Manylion cyswllt
+Título	I-akhawunti ekhokhwayo	חיוב	Ordainketa-agiria	Bil
+Preço manual	Intengo ebekiwe	מחיר ידני	Eskuzko prezioa	Pris â llaw
+Preço total	Intengo ephelele	מחיר כולל	Guztizko prezioa	Cyfanswm pris
+— Selecionar —	— Khetha —	— בחירה —	— Hautatu —	— Dewiswch —
+Sim	Yebo	כן	Bai	Ie
+Não	Cha	לא	Ez	Na
+Código postal	Ikhodi yeposi	מיקוד	Posta-kodea	Cod post
+Escolher arquivo…	Khetha ifayela…	בחירת קובץ…	Aukeratu fitxategia…	Dewis ffeil…
+Preencha	Gcwalisa	יש למלא	Bete	Llenwch
+Calcular	Bala	חישוב	Kalkulatu	Cyfrifo
+Ação	Isenzo	פעולה	Ekintza	Cam gweithredu
+Aceitar conflito	Yamukela ukungqubuzana	אישור התנגשות	Onartu gatazka	Derbyn gwrthdaro
+Aquisição	Ukutholwa	רכישה	Eskurapena	Caffaeliad
+Ativas por lote	Amahora okusebenza ngeqoqo	שעות פעילות לאצווה	Ordu aktiboak sortako	Oriau gweithredol fesul swp
+Ativo (min)	Ukusebenza (imizuzu)	זמן פעיל (דקות)	Aktiboa (min)	Gweithredol (mun)
+Backups mantidos	Amakhophi agcinwayo	גיבויים לשמירה	Gordetako babeskopiak	Copïau wrth gefn i’w cadw
+Base	Isisekelo	בסיס	Oinarria	Sylfaen
+Capacidade	Umthamo	קיבולת	Edukiera	Capasiti
+Capacidade da fornada	Umthamo wokubhaka	קיבולת מחזור אפייה	Labealdiaren edukiera	Capasiti pobiad
+Capacidade do freezer	Umthamo wesiqandisi	קיבולת המקפיא	Izozkailuaren edukiera	Capasiti’r rhewgell
+Capacidade por lote	Umthamo ngeqoqo	קיבולת לאצווה	Edukiera sortako	Capasiti fesul swp
+Capital de giro	Imali yokusebenza	הון חוזר	Kapital zirkulatzailea	Cyfalaf gweithio
+Carga do recurso	Umthwalo wensiza	עומס משאב	Baliabidearen karga	Llwyth yr adnodd
+Cenário de referência	Isimo esiyisisekelo	תרחיש ייחוס	Erreferentziako agertokia	Senario cyfeirio
+Compra em	Usuku lokuthenga	תאריך רכישה	Erosketa-data	Dyddiad prynu
+Comprovante	Ubufakazi bokukhokha	אסמכתה	Ordainagiria	Derbynneb
+Conservação	Indlela yokugcina	שיטת אחסון	Kontserbazioa	Dull cadw
+Consumo	Ukusetshenziswa	צריכה	Kontsumoa	Defnydd
+Conteúdo por embalagem	Okuqukethwe ephaketheni	תכולה לאריזה	Edukia ontziko	Cynnwys fesul pecyn
+Copiar versão	Kopisha inguqulo	העתקת גרסה	Kopiatu bertsioa	Copïo fersiwn
+Critério	Umbandela	קריטריון	Irizpidea	Maen prawf
+Critério de validade	Umbandela wokuphelelwa	כלל תפוגה	Iraungitze-irizpidea	Maen prawf oes silff
+Custo base por unidade	Izindleko eziyisisekelo ngeyunithi	עלות בסיס ליחידה	Oinarrizko kostua unitateko	Cost sylfaenol fesul uned
+Custo de entrega	Izindleko zokudiliva	עלות משלוח	Entrega-kostua	Cost danfon
+Custo direto adicional	Izindleko eziqondile ezengeziwe	עלות ישירה נוספת	Zuzeneko kostu gehigarria	Cost uniongyrchol ychwanegol
+Custo do ajuste	Izindleko zokulungisa	עלות ההתאמה	Doikuntzaren kostua	Cost yr addasiad
+Custo Δ %	Ushintsho lwezindleko %	שינוי בעלות %	Kostuaren aldaketa %	Newid cost %
+Data planejada	Usuku oluhleliwe	תאריך מתוכנן	Aurreikusitako data	Dyddiad arfaethedig
+Data prometida	Usuku oluthenjisiwe	תאריך מובטח	Agindutako data	Dyddiad a addawyd
+Deduções %	Okudonswayo %	ניכויים %	Kenketak %	Didyniadau %
+Demanda	Isidingo	ביקוש	Eskaria	Galw
+Densidade g/ml	Ukuminyana g/ml	צפיפות גרם למ״ל	Dentsitatea g/ml	Dwysedd g/ml
+Depende da etapa	Kuncike esigabeni	תלוי בשלב	Urrats honen mende	Yn dibynnu ar gam
+Desconto	Isaphulelo	הנחה	Deskontua	Gostyngiad
+Desconto geral	Isaphulelo esiphelele	הנחה כוללת	Deskontu orokorra	Gostyngiad cyffredinol
+Despesa de origem	Izindleko zokuqala	הוצאת המקור	Jatorrizko gastua	Traul wreiddiol
+Destaque HEX	Umbala ogqamisayo we-HEX	צבע הדגשה HEX	Nabarmentzeko kolorea HEX	Lliw amlygu HEX
+Destino	Indawo okuyiwa kuyo	יעד	Helmuga	Cyrchfan
+Dia da semana	Usuku lwesonto	יום בשבוע	Asteko eguna	Diwrnod yr wythnos
+Dia de vencimento	Usuku lokukhokha	יום פירעון	Mugaeguna	Diwrnod talu
+Dias de alerta	Izinsuku zesexwayiso	ימי התראה	Abisu-egunak	Diwrnodau rhybudd
+Embalagem comercial	Iphakethe lokuthengisa	אריזה מסחרית	Merkataritza-ontzia	Pecyn masnachol
+Energia por fornada	Amandla okubhaka kanye	אנרגיה למחזור אפייה	Energia labealdiko	Ynni fesul pobiad
+Energia por lote	Amandla ngeqoqo	אנרגיה לאצווה	Energia sortako	Ynni fesul swp
+Estado	Isimo	מצב	Egoera	Cyflwr
+Etapa	Isigaba	שלב	Urratsa	Cam
+Exceção	Okuhlukile	חריגה	Salbuespena	Eithriad
+Farinha	Ufulawa	קמח	Irina	Blawd
+Ficha	Ikhadi leresiphi	מפרט	Fitxa	Manyleb
+Fim	Ukuphela	סיום	Amaiera	Diwedd
+Fixo a apropriar	Izindleko ezimisiwe ezizokwabiwa	עלות קבועה להקצאה	Esleitzeko kostu finkoa	Cost sefydlog i’w dyrannu
+Fixo do período	Izindleko ezimisiwe zalesi sikhathi	עלות קבועה לתקופה	Aldiko kostu finkoa	Cost sefydlog y cyfnod
+Fixos do período	Izindleko ezimisiwe zalesi sikhathi	עלויות קבועות לתקופה	Aldiko kostu finkoak	Costau sefydlog y cyfnod
+Frete	Izindleko zokuthutha	דמי הובלה	Garraio-kostua	Cludiant
+Fuso horário	Izoni yesikhathi	אזור זמן	Ordu-eremua	Cylchfa amser
+Gerar investimento	Bhala utshalomali	רישום השקעה	Sortu inbertsioa	Creu buddsoddiad
+Hora ativa	Ihora lokusebenza	שעת עבודה פעילה	Ordu aktiboa	Awr weithredol
+Hora inicial	Isikhathi sokuqala	שעת התחלה	Hasiera-ordua	Amser cychwyn
+Hora passiva	Ihora lokulinda	שעה סבילה	Ordu pasiboa	Awr oddefol
+Horas ativas	Amahora okusebenza	שעות פעילות	Ordu aktiboak	Oriau gweithredol
+Horas disponíveis	Amahora atholakalayo	שעות זמינות	Ordu erabilgarriak	Oriau sydd ar gael
+Horas passivas	Amahora okulinda	שעות סבילות	Ordu pasiboak	Oriau goddefol
+Horizonte (dias)	Isikhathi (izinsuku)	אופק (ימים)	Epea (egunak)	Gorwel (diwrnodau)
+Início	Ukuqala	התחלה	Hasiera	Dechrau
+Intervalo de backup	Isikhathi phakathi kwamakhophi	מרווח בין גיבויים	Babeskopien arteko tartea	Cyfnod rhwng copïau wrth gefn
+Investimento inicial	Utshalomali lokuqala	השקעה ראשונית	Hasierako inbertsioa	Buddsoddiad cychwynnol
+Item do pedido	Into ese-odeni	פריט בהזמנה	Eskaerako artikulua	Eitem archeb
+Limpar fornecedores	Susa uhlu lwabahlinzeki	ניקוי רשימת הספקים	Garbitu hornitzaileak	Clirio cyflenwyr
+Liquidação	Inkokhelo	סילוק	Kitapena	Setliad
+Liquidado agora	Okukhokhwe manje	סכום שנפרע כעת	Orain kitatua	Wedi’i setlo nawr
+Lote	Iqoqo	אצווה	Sorta	Swp
+Lote acabado	Iqoqo eliqediwe	אצווה מוכנה	Amaitutako sorta	Swp gorffenedig
+Lote de insumo	Iqoqo lempahla eluhlaza	אצוות חומר גלם	Lehengai-sorta	Swp deunydd crai
+Margem-alvo %	Inhloso yenzuzo %	מרווח יעד %	Helburuko marjina %	Maint elw targed %
+Markup %	Ukwenyuswa kwentengo %	תוספת למחיר העלות %	Kostuaren gaineko gehikuntza %	Ychwanegiad at gost %
+Massa bruta (g)	Isisindo esiphelele (g)	משקל ברוטו (גרם)	Masa gordina (g)	Màs gros (g)
+Mês	Inyanga	חודש	Hilabetea	Mis
+Meta de lucro	Umgomo wenzuzo	יעד רווח	Mozkin-helburua	Targed elw
+Modalidade	Indlela	אופן מסירה	Modalitatea	Dull
+Modelo	Imodeli	דגם	Modeloa	Model
+Motivo	Isizathu	סיבה	Arrazoia	Rheswm
+Nome da conta a pagar	Igama le-akhawunti ekhokhwayo	שם החיוב לתשלום	Ordaintzeko kontuaren izena	Enw’r cyfrif taladwy
+Nome do negócio	Igama lebhizinisi	שם העסק	Negozioaren izena	Enw’r busnes
+Novo nome	Igama elisha	שם חדש	Izen berria	Enw newydd
+Número da etapa	Inombolo yesigaba	מספר שלב	Urrats-zenbakia	Rhif y cam
+Ocupação por unidade	Isikhala ngeyunithi	תפוסה ליחידה	Okupazioa unitateko	Lle fesul uned
+Ordem	Umyalelo	הוראה	Agindua	Gorchymyn
+Origem	Umsuka	מקור	Jatorria	Tarddiad
+Origem do consumo	Umthombo wokusetshenziswa	מקור הצריכה	Kontsumoaren jatorria	Ffynhonnell y defnydd
+Outra ficha	Elinye ikhadi leresiphi	מפרט נוסף	Beste fitxa bat	Manyleb arall
+Pago agora	Okukhokhwe manje	שולם כעת	Orain ordaindua	Talwyd nawr
+Passivas por lote	Amahora okulinda ngeqoqo	שעות סבילות לאצווה	Ordu pasiboak sortako	Oriau goddefol fesul swp
+Passivo (min)	Ukulinda (imizuzu)	זמן סביל (דקות)	Pasiboa (min)	Goddefol (mun)
+Perda %	Ukulahleka %	פחת ייצור %	Galera %	Colled %
+Perda adicional %	Ukulahleka okwengeziwe %	אובדן נוסף %	Galera gehigarria %	Colled ychwanegol %
+Peso líquido (g)	Isisindo sengqikithi (g)	משקל נקי (גרם)	Pisu garbia (g)	Pwysau net (g)
+Prazo a pagar (dias)	Isikhathi sokukhokha (izinsuku)	ימי אשראי לתשלום	Ordaintzeko epea (egunak)	Cyfnod talu (diwrnodau)
+Prazo a receber (dias)	Isikhathi sokwamukela (izinsuku)	ימי אשראי לתקבול	Kobratzeko epea (egunak)	Cyfnod derbyn (diwrnodau)
+Preço base	Intengo eyisisekelo	מחיר בסיס	Oinarrizko prezioa	Pris sylfaenol
+Preço Δ %	Ushintsho lwentengo %	שינוי במחיר %	Prezioaren aldaketa %	Newid pris %
+Prioridade	Okubalulekile kuqala	עדיפות	Lehentasuna	Blaenoriaeth
+Produto hipotético	Umkhiqizo ocatshangiwe	מוצר היפותטי	Alegiazko produktua	Cynnyrch damcaniaethol
+Produto ou base	Umkhiqizo noma isisekelo	מוצר או בסיס	Produktua edo oinarria	Cynnyrch neu sylfaen
+Quantidade comercial	Inani elithengiwe	כמות מסחרית	Erosketa-kopurua	Nifer masnachol
+Recorrência	Okuphindaphindayo	חיוב חוזר	Aldizkakotasuna	Ailgodiad
+Rendimento	Okukhiqizwayo	תפוקה	Etekina	Cynnyrch y swp
+Rendimento real	Okukhiqizwe ngempela	תפוקה בפועל	Benetako etekina	Cynnyrch gwirioneddol
+Residual	Inani elisalayo	ערך שייר	Hondar-balioa	Gwerth gweddilliol
+Separador CSV	Isihlukanisi se-CSV	מפריד CSV	CSV bereizlea	Gwahanydd CSV
+Sinal	Idiphozithi	מקדמה	Aurrerakina	Blaendal
+Situação	Isimo	סטטוס	Egoera	Statws
+Situação inicial	Isimo sokuqala	מצב התחלתי	Hasierako egoera	Statws cychwynnol
+Somar compromissos do snapshot	Hlanganisa izibopho zesithombe sedatha	הוספת התחייבויות מתמונת המצב	Gehitu uneko argazkiko konpromisoak	Ychwanegu ymrwymiadau’r ciplun
+Tarifa	Izinga	תעריף	Tarifa	Tariff
+Taxa %	Izinga %	שיעור עמלה %	Tasa %	Cyfradd %
+Taxas	Izimali ezikhokhiswayo	עמלות	Tasak	Ffioedd
+Tema	Itimu	ערכת נושא	Gaia	Thema
+Temperatura °C	Izinga lokushisa °C	טמפרטורה °C	Tenperatura °C	Tymheredd °C
+Tributo %	Intela %	מס %	Zerga %	Treth %
+Unidade do conteúdo	Iyunithi yokuqukethwe	יחידת תכולה	Edukiaren unitatea	Uned y cynnwys
+Unidades por embalagem	Amayunithi ephaketheni	יחידות לאריזה	Unitateak ontziko	Unedau fesul pecyn
+Validade	Ukuphelelwa isikhathi	תוקף	Iraungitze-data	Dyddiad dod i ben
+Valor da entrada	Inani elingenayo	ערך הכניסה	Sarreraren balioa	Gwerth y mewnlif
+Valor do ativo	Inani lempahla	שווי הנכס	Aktiboaren balioa	Gwerth yr ased
+Variação %	Ushintsho %	שינוי %	Aldaketa %	Amrywiad %
+Variável por unidade	Izindleko eziguqukayo ngeyunithi	עלות משתנה ליחידה	Kostu aldakorra unitateko	Cost newidiol fesul uned
+Vencimento financeiro	Usuku lokukhokha	מועד פירעון	Ordainketaren mugaeguna	Dyddiad talu
+Vida útil (meses)	Isikhathi sokusebenziseka (izinyanga)	אורך חיים (חודשים)	Bizitza erabilgarria (hilabeteak)	Oes ddefnyddiol (misoedd)
+Vigência	Usuku lokuqala ukusebenza	תחילת תוקף	Indarraldiaren hasiera	Dyddiad dod i rym
+Volume	Umthamo	נפח	Bolumena	Cyfaint
+Ajuste de entrada	Ukulungisa okungenayo	התאמת כניסה	Sarrera-doikuntza	Addasiad i mewn
+Ajuste de saída	Ukulungisa okuphumayo	התאמת יציאה	Irteera-doikuntza	Addasiad allan
+Alta	Phezulu	גבוהה	Handia	Uchel
+Aporte	Imali efakwe ngumnikazi	הזרמת הון	Kapital-ekarpena	Cyfraniad cyfalaf
+Ativa	Kuyasebenza	פעילה	Aktiboa	Gweithredol
+Baixa	Phansi	נמוכה	Txikia	Isel
+Cancelada	Kukhanseliwe	מבוטלת	Bertan behera	Wedi’i chanslo
+Claro	Okukhanyayo	בהירה	Argia	Golau
+Confirmado	Kuqinisekisiwe	מאושר	Berretsita	Cadarnhawyd
+Consumível	Okusebenzisekayo kuphele	חומר מתכלה	Kontsumigarria	Traul
+Consumo interno	Ukusetshenziswa ngaphakathi	צריכה פנימית	Barne-kontsumoa	Defnydd mewnol
+Descarte	Ukulahla	השלכה	Baztertzea	Gwaredu
+Despesa fixa	Izindleko ezimisiwe	הוצאה קבועה	Gastu finkoa	Traul sefydlog
+Despesa variável	Izindleko eziguqukayo	הוצאה משתנה	Gastu aldakorra	Traul newidiol
+Devolução ao fornecedor	Ukubuyisela kumhlinzeki	החזרה לספק	Hornitzaileari itzultzea	Dychwelyd i’r cyflenwr
+Em execução	Kuyaqhubeka	בביצוע	Abian	Ar waith
+Em produção	Kuyakhiqizwa	בייצור	Ekoizten	Wrthi’n cynhyrchu
+Embalagem	Iphakethe	אריזה	Ontzia	Pecyn
+Encomenda	I-oda	הזמנה	Eskaera	Archeb
+Entrega	Ukudiliva	משלוח	Entrega	Danfon
+Escuro	Okumnyama	כהה	Iluna	Tywyll
+Estimado	Kulinganisiwe	משוער	Zenbatetsia	Amcangyfrifedig
+Estocável	Okugcinwa esitokweni	ניתן לאחסון	Biltegiragarria	I’w stocio
+Extraordinária	Okungajwayelekile	חריגה	Apartekoa	Eithriadol
+Ingrediente	Isithako	רכיב	Osagaia	Cynhwysyn
+Investimento	Utshalomali	השקעה	Inbertsioa	Buddsoddiad
+Liberada	Kukhululiwe	משוחררת	Askatuta	Rhyddhawyd
+Liberar reservas	Khulula okubekiwe	שחרור הקצאות	Askatu erreserbak	Rhyddhau neilltuadau
+Mão de obra paga	Abasebenzi abakhokhelwayo	עבודה בשכר	Ordaindutako eskulana	Llafur cyflogedig
+Medido	Kukaliwe	נמדד	Neurtua	Mesuredig
+Não informado	Akushiwo	לא צוין	Zehaztu gabe	Heb ei nodi
+Normal	Okujwayelekile	רגילה	Arrunta	Arferol
+Orçamento	Isilinganiso sentengo	הצעת מחיר	Aurrekontua	Dyfynbris
+Outras receitas	Enye imali engenayo	הכנסות אחרות	Bestelako diru-sarrerak	Incwm arall
+Passivo	Ukulinda	סביל	Pasiboa	Goddefol
+Perda	Ukulahleka	אובדן	Galera	Colled
+Por hora	Ngehora	לשעה	Orduko	Fesul awr
+Por lote	Ngeqoqo	לאצווה	Sortako	Fesul swp
+Pronto	Kulungele	מוכן	Prest	Yn barod
+Rascunho	Okusalungiswa	טיוטה	Zirriborroa	Drafft
+Retirada	Ukulanda	איסוף	Bilketa	Casglu
+Pessoa	Umuntu	איש קשר	Pertsona	Person
+Apontamentos de tempo	Amarekhodi esikhathi	רישומי זמן	Denbora-erregistroak	Cofnodion amser
+Consumo real	Ukusetshenziswa kwangempela	צריכה בפועל	Benetako kontsumoa	Defnydd gwirioneddol
+Fornecedores possíveis	Abahlinzeki abangaba khona	ספקים אפשריים	Hornitzaile posibleak	Cyflenwyr posibl
+Mix	Inhlanganisela yemikhiqizo	תמהיל מוצרים	Produktu-nahasketa	Cymysgedd cynhyrchion
+Variação por insumo	Ushintsho ngento yokukhiqiza	שינוי לפי חומר גלם	Aldaketa lehengaika	Amrywiad fesul deunydd
+Frase de confirmação	Umusho wokuqinisekisa	ביטוי אישור	Berrespen-esaldia	Ymadrodd cadarnhau
+Continuar	Qhubeka	המשך	Jarraitu	Parhau
+Avançar	Qhubekela phambili	הבא	Aurrera	Ymlaen
+Consultar	Hlola	עיון	Kontsultatu	Ymholi
+Cadastro e saldos atuais	Amarekhodi nezilinganiso zamanje	רשומות ויתרות עדכניות	Erregistroak eta uneko saldoak	Cofnodion a balansau cyfredol
+Navegação principal	Ukuzulazula okuyinhloko	ניווט ראשי	Nabigazio nagusia	Prif lywio
+Texto em qualquer coluna	Umbhalo kunoma iyiphi ikholomu	טקסט בכל עמודה	Testua edozein zutabetan	Testun mewn unrhyw golofn
+Escolher as colunas desta consulta	Khetha amakholomu alo mbuzo	בחירת עמודות לתצוגה	Aukeratu kontsultako zutabeak	Dewis colofnau’r ymholiad
+Selecione a linha que deseja corrigir	Khetha umugqa ozowulungisa	בחרו שורה לתיקון	Hautatu zuzendu nahi duzun lerroa	Dewiswch y rhes i’w chywiro
+Consultar arquivo	Bheka ifayela	עיון בקובץ	Arakatu fitxategia	Pori ffeil
+Versão	Inguqulo	גרסה	Bertsioa	Fersiwn
+Sobre o Triticum Administratio	Mayelana ne-Triticum Administratio	אודות Triticum Administratio	Triticum Administratiori buruz	Ynglŷn â Triticum Administratio
+Abrindo o aplicativo…	Kuvulwa uhlelo…	היישום נפתח…	Aplikazioa irekitzen…	Wrthi’n agor yr ap…
+Pesquisar no manual	Sesha kumhlahlandlela	חיפוש במדריך	Bilatu gidan	Chwilio’r canllaw
+Tópicos do manual	Izihloko zomhlahlandlela	נושאי המדריך	Gidako gaiak	Pynciau’r canllaw
+Nenhum tópico encontrado.	Asikho isihloko esitholakele.	לא נמצאו נושאים.	Ez da gairik aurkitu.	Heb ddod o hyd i bwnc.
+Para alterar um cliente cadastrado, selecione o nome em Editar.	Ukuze ushintshe ikhasimende elikhona, khetha igama lalo ngaphansi kokuthi Hlela.	כדי לעדכן לקוח קיים, בחרו בשמו בשדה העריכה.	Lehendik dagoen bezeroa aldatzeko, hautatu haren izena Editatu eremuan.	I newid cwsmer presennol, dewiswch ei enw o dan Golygu.
+Fornecedores cadastrados aqui ficam disponíveis nas compras.	Abahlinzeki obangeza lapha bazotholakala uma ubhala ukuthenga.	ספקים שיירשמו כאן יהיו זמינים לבחירה ברכישות.	Hemen erregistratutako hornitzaileak erosketetan aukeratu ahal izango dituzu.	Bydd cyflenwyr a gofrestrir yma ar gael wrth gofnodi pryniant.
+Cadastre cada variante com seu nome comercial. Informe as condições de conservação e a justificativa de validade que você validou.	Bhala uhlobo ngalunye ngegama elithengiswa ngalo. Chaza indlela yokulugcina nesizathu sosuku lokuphelelwa oluqinisekisile.	רשמו כל גרסה בשם המסחרי שלה וציינו את תנאי האחסון והבסיס לקביעת חיי המדף שאימתם.	Erregistratu aldaera bakoitza izen komertzialarekin. Adierazi biltegiratze-baldintzak eta baliozkotutako iraungitze-epearen arrazoia.	Cofrestrwch bob amrywiad o dan ei enw masnachol. Nodwch yr amodau cadw a’r sail ar gyfer yr oes silff a ddilyswyd.
+Data é o recebimento. O conteúdo multiplicado pela quantidade comercial entra na unidade-base do insumo.	Usuku lusuku lokwamukela impahla. Okuqukethwe kwephakethe kuphindaphindwa ngenani lamaphakethe bese kuguqulelwa kuyunithi eyisisekelo.	התאריך הוא מועד הקבלה. תכולת האריזה מוכפלת בכמות שנרכשה ומומרת ליחידת הבסיס.	Data harrera-eguna da. Ontziko edukia erositako kopuruaz biderkatu eta oinarrizko unitatera bihurtzen da.	Y dyddiad yw’r diwrnod derbyn. Lluosir cynnwys y pecyn â’r nifer a brynwyd a’i drosi i’r uned sylfaenol.
+As quantidades da composição correspondem ao rendimento total. Ao copiar uma versão, as listas vazias herdam a composição ou as etapas.	Amanani ezithako awomkhiqizo wonke. Uma ukopisha inguqulo, izinhlu ezingenalutho zithola izithako noma izigaba zokuqala.	כמויות הרכיבים מתייחסות לתפוקה הכוללת. בהעתקת גרסה, רשימה ריקה מקבלת את הרכיבים או את השלבים מהמקור.	Osagai-kopuruak etekin osoari dagozkio. Bertsio bat kopiatzean, zerrenda hutsek jatorrizko osagaiak edo urratsak hartzen dituzte.	Mae’r meintiau ar gyfer y cynnyrch cyfan. Wrth gopïo fersiwn, mae rhestrau gwag yn etifeddu’r cynhwysion neu’r camau.
+A consulta mostra consumo, custo médio atual e quantidade de fornadas.	Buka ukusetshenziswa, izindleko ezimaphakathi zamanje nenani lezikhathi zokubhaka.	התצוגה כוללת צריכה, עלות ממוצעת נוכחית ומספר מחזורי אפייה.	Ikusi kontsumoa, uneko batez besteko kostua eta labealdi kopurua.	Gweld y defnydd, y gost gyfartalog gyfredol a nifer y pobiadau.
+Ambas as versões usam os custos atuais para isolar a diferença de formulação.	Zombili izinguqulo zisebenzisa izindleko zamanje ukuze kubonakale umehluko weresiphi.	שתי הגרסאות משתמשות בעלויות הנוכחיות כדי לבודד את ההבדל במתכון.	Bi bertsioek uneko kostuak erabiltzen dituzte errezeten arteko aldea isolatzeko.	Defnyddir costau cyfredol ar gyfer y ddwy fersiwn i ynysu’r gwahaniaeth rhwng y ryseitiau.
+Use HH:mm. A duração e o equipamento vêm da etapa da ficha.	Sebenzisa HH:mm. Ubude besikhathi nethuluzi kuvela esigabeni seresiphi.	הזינו שעה בתבנית HH:mm. משך הפעולה והציוד נקבעים לפי שלב המתכון.	Erabili HH:mm. Iraupena eta ekipamendua fitxako urratsetik datoz.	Defnyddiwch HH:mm. Daw’r hyd a’r offer o gam y fanyleb.
+Informe horas efetivas atribuídas somente a esta ordem. O consumo padrão vem do plano. Substitua as quantidades ou selecione lotes se o consumo real divergiu. Se preencher intervalos, o sistema calcula as horas e verifica sobreposições. Use dd/MM/aaaa HH:mm.	Faka amahora alo myalelo kuphela. Ukusetshenziswa okuvamile kuvela ohlelweni. Lungisa amanani noma khetha amaqoqo uma kudingeka. Uma ufaka izikhawu, kubalwa amahora bese kuhlolwa ukungqubuzana. Sebenzisa dd/MM/yyyy HH:mm.	הזינו רק שעות עבודה של הוראה זו. ברירת המחדל לצריכה מגיעה מהתכנון. אם הצריכה השתנתה, עדכנו כמויות או בחרו אצוות. בהזנת טווחי זמן יחושבו השעות ותיבדק חפיפה. השתמשו בתבנית dd/MM/yyyy HH:mm.	Adierazi agindu honetako benetako orduak. Kontsumoa planetik dator. Beharrezkoa bada, aldatu kopuruak edo aukeratu sortak. Tarteak sartuz gero, orduak kalkulatu eta gainjartzeak egiaztatzen dira. Erabili dd/MM/yyyy HH:mm.	Nodwch yr oriau gwirioneddol ar gyfer y gorchymyn hwn yn unig. Daw’r defnydd diofyn o’r cynllun. Newidiwch y meintiau neu’r sypiau os oes angen. Wrth nodi cyfnodau, cyfrifir oriau a gwirir gorgyffwrdd. Defnyddiwch dd/MM/yyyy HH:mm.
+O sinal movimenta caixa. A entrega reconhece a venda. Para venda avulsa, deixe o cliente em branco e registre a entrega.	Idiphozithi ingena ekhesheni. Ukudiliva kubhala ukuthengisa. Ngokuthengisa okukodwa ungashiya ikhasimende lingenalutho bese ubhala ukudiliva.	מקדמה נרשמת בתזרים והמכירה מוכרת במסירה. במכירה בודדת אפשר להשאיר את הלקוח ריק ולרשום מסירה.	Aurrerakinak kutxan eragiten du; salmenta entregan aitortzen da. Banakako salmentan utzi bezeroa hutsik eta erregistratu entrega.	Mae blaendal yn effeithio ar arian parod. Cydnabyddir y gwerthiant wrth ddanfon. Ar gyfer gwerthiant unigol, gadewch y cwsmer yn wag a chofnodwch y danfoniad.
+Ao marcar Pronto, o aplicativo reserva os produtos em lotes válidos para este pedido.	Ukukhetha ukuthi kulungele kubekela leli oda imikhiqizo emaqoqweni asasebenza.	סימון ההזמנה כמוכנה מקצה לה מוצרים מאצוות בתוקף.	Prest hautatzean, aplikazioak eskaerarako produktuak erreserbatzen ditu baliozko sortetan.	Mae marcio archeb yn barod yn neilltuo cynhyrchion o sypiau dilys ar ei chyfer.
+Sem seleção de lote, a reserva prioriza o primeiro a vencer.	Uma ungakhethi iqoqo, kukhethwa elizophelelwa isikhathi kuqala.	בלי בחירת אצווה, תינתן עדיפות לזו שתוקפה יפוג ראשונה.	Sortarik hautatu ezean, lehenengo iraungiko dena lehenesten da.	Heb ddewis swp, rhoddir blaenoriaeth i’r un sy’n dod i ben gyntaf.
+Confirme a saída física dos itens e o reconhecimento da receita.	Qinisekisa ukuphuma kwempahla nokubhalwa kwemali engenayo.	אשרו את יציאת הפריטים מהמלאי ואת ההכרה בהכנסה.	Berretsi artikuluen irteera eta diru-sarreraren aitorpena.	Cadarnhewch fod yr eitemau’n gadael y stoc ac y dylid cydnabod y refeniw.
+A devolução integral repõe os lotes. Registre um descarte se o produto retornado estiver impróprio. Valores recebidos geram um título de reembolso.	Ukubuyisa konke kubuyisela impahla emaqoqweni. Bhala ukulahla uma umkhiqizo ungasebenziseki. Imali esitholiwe idala isibopho sokuyibuyisa.	החזרה מלאה משיבה את הכמות לאצוות. אם המוצר פגום, רשמו השלכה. סכומים שהתקבלו יוצרים חיוב להחזר.	Itzulketa osoak sortetako izakinak berrezartzen ditu. Produktua hondatuta badago, erregistratu bazterketa. Kobratutako zenbatekoek itzultzeko ordainagiria sortzen dute.	Mae dychweliad llawn yn adfer stoc y sypiau. Cofnodwch waredu os yw’r cynnyrch yn anaddas. Mae symiau a dderbyniwyd yn creu rhwymedigaeth ad-dalu.
+O nome identifica o título no financeiro. O valor e os vínculos da conta são preservados.	Igama likhomba inkokhelo kwezezimali. Inani nokuxhumana kwayo kuyagcinwa.	השם מזהה את החיוב בכספים. הסכום והקישורים נשמרים.	Izenak agiria identifikatzen du finantzetan. Zenbatekoa eta loturak gordetzen dira.	Mae’r enw’n adnabod y bil yn y cyfrifon. Cedwir y swm a’r cysylltiadau.
+Selecione o título para preencher o saldo em aberto. Para pagar ou receber uma parte, altere o valor.	Khetha i-akhawunti ukuze kufakwe imali esele. Shintsha inani uma ukhokha noma uthola ingxenye kuphela.	בחרו חיוב למילוי היתרה הפתוחה. לתשלום או לתקבול חלקי, שנו את הסכום.	Hautatu agiria ordaintzeke dagoen saldoa betetzeko. Zati bat ordaindu edo kobratzeko, aldatu zenbatekoa.	Dewiswch y bil i lenwi’r balans sy’n weddill. Addaswch y swm i dalu neu dderbyn rhan ohono.
+Capacidade e carga agendada usam a mesma unidade operacional. Registre manutenção, restrições e origem da avaliação nas observações.	Umthamo nomthwalo ohleliwe kusebenzisa iyunithi efanayo. Bhala ukunakekelwa, imikhawulo nomthombo wokuhlola kumanothi.	הקיבולת והעומס המתוזמן משתמשים באותה יחידה. תעדו תחזוקה, מגבלות ומקור להערכה בהערות.	Edukierak eta programatutako kargak unitate bera dute. Idatzi mantentzea, mugak eta ebaluazioaren iturria oharretan.	Defnyddir yr un uned ar gyfer capasiti a llwyth wedi’i amserlennu. Cofnodwch waith cynnal, cyfyngiadau a ffynhonnell yr asesiad yn y nodiadau.
+Uma parcela linear por ativo por mês, sem saída de caixa.	Inani elifanayo ngempahla ngayinye njalo ngenyanga, ngaphandle kokuphuma kwemali.	פחת חודשי בקו ישר לכל נכס, ללא יציאת מזומנים.	Hileko kuota lineal bat aktiboko, diru-irteerarik gabe.	Un rhandaliad llinol fesul ased y mis, heb all-lif arian parod.
+As taxas entram nos lotes concluídos a partir da vigência. Informe zero explicitamente se não atribuir custo à espera.	Amanani asebenza kumaqoqo aqedwa kusukela ngosuku lokuqala. Faka uziro uma ukulinda kungenazindleko.	התעריפים יחולו על אצוות שיושלמו מתאריך התחולה. אם אין עלות להמתנה, הזינו אפס.	Tarifak indarraldiaren hasieratik amaitutako sortetan aplikatzen dira. Itxaronaldiak kosturik ez badu, sartu zero.	Mae’r cyfraddau’n gymwys i sypiau a gwblheir o’r dyddiad dechrau. Rhowch sero os nad oes cost am aros.
+Use 0 para domingo até 6 para sábado. Horários em HH:mm. Uma data de exceção substitui a regra semanal.	Sebenzisa 0 ngeSonto kuya ku-6 ngoMgqibelo. Isikhathi singu-HH:mm. Idethi ehlukile ithatha indawo yomthetho weviki.	הזינו 0 ליום ראשון ועד 6 לשבת. הזינו שעות בתבנית HH:mm. תאריך חריג מחליף את הכלל השבועי.	Erabili 0 iganderako eta 6 larunbaterako. Orduak HH:mm formatuan. Salbuespen-datak asteko araua ordezten du.	Defnyddiwch 0 am ddydd Sul hyd at 6 am ddydd Sadwrn. Amserau yn HH:mm. Mae dyddiad eithriad yn disodli’r rheol wythnosol.
+Escolha qualquer data do mês encerrado. O fechamento impede novos lançamentos nesse período.	Khetha noma yiluphi usuku lwenyanga evalwayo. Ukuvala kuvimbela ukubhalwa okusha kuleso sikhathi.	בחרו תאריך כלשהו בחודש לסגירה. לאחר הסגירה לא ניתן לרשום בו פעולות חדשות.	Hautatu itxi beharreko hilabeteko edozein egun. Itxierak epe horretako idazpen berriak eragozten ditu.	Dewiswch unrhyw ddyddiad yn y mis i’w gau. Bydd cau’r mis yn atal cofnodion newydd yn y cyfnod.
+O cálculo usa o custo variável da ficha e as premissas informadas.	Ukubala kusebenzisa izindleko eziguqukayo zeresiphi nezilinganiso ezifakiwe.	החישוב משתמש בעלות המשתנה של המתכון ובהנחות שהוזנו.	Kalkuluak fitxako kostu aldakorra eta sartutako hipotesiak erabiltzen ditu.	Mae’r cyfrifiad yn defnyddio cost newidiol y fanyleb a’r rhagdybiaethau a roddwyd.
+SIMULAÇÃO • Selecione uma referência para reutilizar o snapshot congelado. Sem referência, os custos são copiados na data atual. Cada gravação cria uma versão.	UKULINGISA • Khetha isimo esiyisisekelo ukuze usebenzise ikhophi yaso emisiwe. Ngaphandle kwaso kusetshenziswa izindleko zanamuhla. Ukulondoloza ngakunye kudala inguqulo.	הדמיה • בחרו תרחיש ייחוס לשימוש בתמונת המצב שנשמרה. ללא ייחוס יועתקו העלויות הנוכחיות. כל שמירה יוצרת גרסה.	SIMULAZIOA • Hautatu erreferentzia gordetako argazkia erabiltzeko. Bestela, gaurko kostuak kopiatzen dira. Gordetze bakoitzak bertsio bat sortzen du.	EFELYCHIAD • Dewiswch gyfeirnod i ailddefnyddio’r ciplun. Heb gyfeirnod, copïir costau heddiw. Mae pob cadw yn creu fersiwn.
+O intervalo é em dias. Zero desativa o backup periódico. A cor do texto sobre o destaque é ajustada para contraste.	Isikhawu sibalwa ngezinsuku. Uziro uvala ikhophi ezenzakalelayo. Umbala wombhalo uyalungiswa ukuze ufundeke.	המרווח נמדד בימים. אפס מבטל גיבוי תקופתי. צבע הטקסט מותאם לניגודיות.	Tartea egunetan neurtzen da. Zero balioak aldizkako babeskopia desgaitzen du. Testuaren kolorea kontrasterako doitzen da.	Mesurir y cyfnod mewn diwrnodau. Mae sero’n analluogi copïau cyfnodol. Addasir lliw’r testun i sicrhau cyferbyniad.
+A venda baixa os lotes disponíveis e reconhece a receita na mesma transação. Em Sinal, informe o valor recebido agora, inclusive o total para venda à vista.	Ukuthengisa kususa impahla emaqoqweni futhi kubhale imali engenayo ngesikhathi esisodwa. Faka imali etholwe manje kudiphozithi, noma inani lonke uma kukhokhwe konke.	המכירה מפחיתה כמויות מהאצוות ומכירה בהכנסה באותה עסקה. במקדמה הזינו את הסכום שהתקבל, כולל הסכום המלא אם שולם כעת.	Salmentak sortetako izakinak murriztu eta diru-sarrera eragiketa berean aitortzen du. Aurrerakinean sartu orain kobratutakoa, osorik ordaindu bada zenbateko osoa.	Mae’r gwerthiant yn lleihau stoc y sypiau ac yn cydnabod refeniw gyda’i gilydd. Rhowch y swm a dderbyniwyd yn y blaendal, gan gynnwys y cyfanswm os talwyd yn llawn.
+Escolha o lançamento para exportar uma cópia do arquivo local.	Khetha irekhodi ukuze ukhiphe ikhophi yefayela lendawo.	בחרו רישום לייצוא עותק של הקובץ המקומי.	Hautatu idazpena tokiko fitxategiaren kopia esportatzeko.	Dewiswch gofnod i allforio copi o’r ffeil leol.
+Estorne primeiro as liquidações. Lançamentos já apropriados em lotes preservam seu custo histórico.	Buyisela emuva izinkokhelo kuqala. Okubhalwe emaqoqweni kugcina izindleko zomlando.	בטלו תחילה את התשלומים. רישומים שכבר הוקצו לאצוות שומרים על העלות ההיסטורית.	Desegin kitapenak lehenik. Sortetara esleitutako idazpenek beren kostu historikoa gordetzen dute.	Gwrthdrowch y taliadau yn gyntaf. Mae cofnodion a ddyrannwyd i sypiau yn cadw eu cost hanesyddol.
+Conta bancária	I-akhawunti yasebhange	חשבון בנק	Banku-kontua	Cyfrif banc
+Caixa	Imali esandleni	קופה	Kutxa	Arian parod
+Banco	Ibhange	בנק	Bankua	Banc
+Carteira digital	Isikhwama sedijithali	ארנק דיגיטלי	Diru-zorro digitala	Waled ddigidol
+Dinheiro	Imali	מזומן	Eskudirua	Arian parod
+Cartão de débito	Ikhadi lokudonswa kwemali	כרטיס חיוב	Zordunketa-txartela	Cerdyn debyd
+Cartão de crédito	Ikhadi lesikweletu	כרטיס אשראי	Kreditu-txartela	Cerdyn credyd
+Transferência bancária	Ukudlulisa ngebhange	העברה בנקאית	Banku-transferentzia	Trosglwyddiad banc
+Cheque	Isheke	המחאה	Txekea	Siec
+Escolha uma opção ou digite outro valor.	Khetha noma uthayiphe okunye.	בחרו אפשרות או הקלידו ערך אחר.	Hautatu aukera bat edo idatzi beste balio bat.	Dewiswch opsiwn neu teipiwch werth arall.
+Pré-visualizar cor e tema	Hlola umbala netimu	תצוגה מקדימה של צבע וערכת נושא	Aurreikusi kolorea eta gaia	Rhagweld lliw a thema
+Restaurar tema padrão	Buyisela itimu yokuqala	שחזור ערכת הנושא המקורית	Leheneratu gai lehenetsia	Adfer y thema ddiofyn
+Descartar as alterações deste formulário?	Ulahle izinguquko kuleli fomu?	לבטל את השינויים בטופס זה?	Baztertu inprimakiko aldaketak?	Hepgor newidiadau’r ffurflen hon?
+Confirmar a operação	Qinisekisa isenzo	אישור הפעולה	Berretsi eragiketa	Cadarnhau’r weithred
+Processando…	Kuyacutshungulwa…	העיבוד מתבצע…	Prozesatzen…	Wrthi’n prosesu…
+Consultando…	Kuseshiwa…	בחיפוש…	Kontsultatzen…	Wrthi’n chwilio…
+Login ou senha atual incorretos.	Igama lokungena noma iphasiwedi yamanje ayilungile.	שם המשתמש או הסיסמה הנוכחית שגויים.	Uneko erabiltzaile-izena edo pasahitza okerra da.	Enw defnyddiwr neu gyfrinair presennol anghywir.
+Preencha o login e a senha.	Faka igama lokungena nephasiwedi.	יש להזין שם משתמש וסיסמה.	Bete erabiltzaile-izena eta pasahitza.	Rhowch yr enw defnyddiwr a’r cyfrinair.
+Bloqueio de acesso ativo.	Ukukhiya kuvuliwe.	נעילת הגישה פעילה.	Sarbide-blokeoa gaituta dago.	Mae’r clo mynediad ymlaen.
+Bloqueio de acesso desativado.	Ukukhiya kuvaliwe.	נעילת הגישה כבויה.	Sarbide-blokeoa desgaituta dago.	Mae’r clo mynediad wedi’i ddiffodd.
+1 de 3	1 kokungu-3	1 מתוך 3	1 / 3	1 o 3
+2 de 3	2 kokungu-3	2 מתוך 3	2 / 3	2 o 3
+3 de 3	3 kokungu-3	3 מתוך 3	3 / 3	3 o 3
+Digite {0} para continuar.	Thayipha {0} ukuze uqhubeke.	כדי להמשיך יש להקליד {0}.	Idatzi {0} jarraitzeko.	Teipiwch {0} i barhau.
+1 de 3 · Conferir o registro	1/3 · Hlola irekhodi	1 מתוך 3 · בדיקת הרשומה	1/3 · Egiaztatu erregistroa	1 o 3 · Gwirio’r cofnod
+2 de 3 · Confirmar a intenção	2/3 · Qinisekisa inhloso	2 מתוך 3 · אימות הכוונה	2/3 · Berretsi asmoa	2 o 3 · Cadarnhau’r bwriad
+3 de 3 · Confirmar a alteração	3/3 · Qinisekisa ushintsho	3 מתוך 3 · אישור השינוי	3/3 · Berretsi aldaketa	3 o 3 · Cadarnhau’r newid
+1 de 3 · Revisar a limpeza	1/3 · Hlola okuzosulwa	1 מתוך 3 · בדיקת המחיקה	1/3 · Berrikusi garbiketa	1 o 3 · Adolygu’r cliriad
+Serão apagados todos os cadastros e operações deste banco, incluindo estoque, vendas, caixa, taxas horárias, disponibilidade e auditoria. Suas preferências e seu login serão mantidos.	Kuzosulwa wonke amarekhodi nemisebenzi kule dathabheyisi, kuhlanganise impahla, ukuthengisa, imali, amanani ehora, ukutholakala nokuhlolwa. Okuncamelayo negama lokungena kuzogcinwa.	כל הרשומות והפעולות בבסיס זה יימחקו, כולל מלאי, מכירות, קופה, תעריפים, זמינות וביקורת. ההעדפות ופרטי הכניסה יישמרו.	Datu-base honetako erregistro eta eragiketa guztiak ezabatuko dira, izakinak, salmentak, kutxa, orduko tarifak, erabilgarritasuna eta auditoretza barne. Hobespenak eta sarbide-datuak gordeko dira.	Caiff pob cofnod a thrafodiad yn y gronfa hon eu dileu, gan gynnwys stoc, gwerthiannau, arian, cyfraddau, argaeledd ac archwiliadau. Cedwir eich dewisiadau a’ch manylion mewngofnodi.
+Quero limpar este banco	Ngifuna ukusula le dathabheyisi	ברצוני לרוקן את בסיס הנתונים	Datu-base hau garbitu nahi dut	Rwyf am glirio’r gronfa hon
+3 de 3 · Apagar os dados?	3/3 · Sula idatha?	3 מתוך 3 · למחוק את הנתונים?	3/3 · Ezabatu datuak?	3 o 3 · Dileu’r data?
+O aplicativo vai salvar e verificar um backup antes de esvaziar o banco. Você poderá recuperá-lo em Configurações → Restaurar backup.	Uhlelo luzogcina futhi luhlole ikhophi eyisipele ngaphambi kokusula idatha. Ungayibuyisela kuzilungiselelo.	היישום ישמור גיבוי ויבדוק אותו לפני ריקון הבסיס. ניתן לשחזר אותו דרך הגדרות ← שחזור מגיבוי.	Aplikazioak babeskopia gorde eta egiaztatuko du datu-basea hustu aurretik. Ezarpenak → Leheneratu babeskopia atalean berreskura dezakezu.	Bydd yr ap yn cadw ac yn gwirio copi wrth gefn cyn gwagio’r gronfa. Gallwch ei adfer o dan Gosodiadau → Adfer copi wrth gefn.
+Apagar todos os dados de teste	Sula yonke idatha yokuhlola	מחיקת כל נתוני הבדיקה	Ezabatu probako datu guztiak	Dileu holl ddata’r prawf
+Limpeza de testes	Ukusula idatha yokuhlola	מחיקת נתוני בדיקה	Probako datuen garbiketa	Clirio data prawf
+Limpeza de testes · 1 de 3	Ukusula idatha · 1/3	מחיקת נתוני בדיקה · 1 מתוך 3	Probako datuen garbiketa · 1/3	Clirio data prawf · 1 o 3
+Limpeza de testes · 3 de 3	Ukusula idatha · 3/3	מחיקת נתוני בדיקה · 3 מתוך 3	Probako datuen garbiketa · 3/3	Clirio data prawf · 3 o 3
+Evolução do preço de aquisição	Ukushintsha kwentengo yokuthenga	מגמת מחיר הרכישה	Erosketa-prezioaren bilakaera	Newid pris prynu dros amser
+Nenhuma compra no período selecionado.	Akukho okuthengiwe kulesi sikhathi.	אין רכישות בתקופה שנבחרה.	Ez dago erosketarik hautatutako aldian.	Dim pryniannau yn y cyfnod a ddewiswyd.
+Custo de aquisição	Izindleko zokuthenga	עלות רכישה	Erosketa-kostua	Cost prynu
+Compras em ordem de recebimento	Okuthengiwe ngokulandelana kokwamukelwa	רכישות לפי סדר קבלה	Erosketak harrera-ordenan	Pryniannau yn nhrefn eu derbyn
+Fornecedor não informado	Umhlinzeki akashiwo	לא צוין ספק	Hornitzailea zehaztu gabe	Cyflenwr heb ei nodi
+Calendário de produção	Ikhalenda lokukhiqiza	לוח ייצור	Ekoizpen-egutegia	Calendr cynhyrchu
+Período de	Isikhathi kusukela	תקופה החל מ־	Aldiaren hasiera	Cyfnod o
+Semana	Isonto	שבוע	Astea	Wythnos
+Seg	Mso	ב׳	Al.	Llun
+Ter	Bil	ג׳	Ar.	Maw
+Qua	Tha	ד׳	Az.	Mer
+Qui	Sin	ה׳	Og.	Iau
+Sex	Hla	ו׳	Or.	Gwe
+Sáb	Mgq	ש׳	Lr.	Sad
+Dom	Son	א׳	Ig.	Sul
+Instante UTC	Isikhathi se-UTC	זמן UTC	UTC unea	Amser UTC
+Referência	Inkomba	אסמכתא	Erreferentzia	Cyfeirnod
+Evento	Isehlakalo	אירוע	Gertaera	Digwyddiad
+Operador	Umsebenzisi	משתמש	Erabiltzailea	Gweithredwr
+Eventos no período • data local	Izehlakalo kulesi sikhathi • usuku lwendawo	אירועים בתקופה • תאריך מקומי	Aldiko gertaerak • tokiko data	Digwyddiadau yn y cyfnod • dyddiad lleol
+Compra a prazo	Ukuthenga ngesikweletu	רכישה באשראי	Kredituzko erosketa	Pryniant ar gredyd
+Emissão	Ukukhishwa	הפקה	Jaulkipena	Cyhoeddi
+Prometido	Okuthenjisiwe	מועד מובטח	Agindua	Addawyd
+Entregue	Kudiliviwe	נמסר	Entregatuta	Danfonwyd
+Aberto	Okuvulekile	פתוח	Irekita	Agored
+Vencimento	Usuku lokukhokha	מועד פירעון	Mugaeguna	Dyddiad talu
+Liquidado	Okukhokhiwe	נפרע	Kitatua	Setlwyd
+Movimento	Ukuhamba	תנועה	Mugimendua	Symudiad
+Valor em estoque	Inani lesitoko	שווי מלאי	Izakinen balioa	Gwerth stoc
+Físico	Inani langempela	כמות פיזית	Fisikoa	Ffisegol
+Aviso	Isexwayiso	התראה	Abisua	Rhybudd
+Líquido	Imali esele	נטו	Garbia	Net
+Venda	Ukuthengisa	מכירה	Salmenta	Gwerthiant
+Bruto	Isamba	ברוטו	Gordina	Gros
+Deduções	Okudonswayo	ניכויים	Kenketak	Didyniadau
+Saldo	Okusele	יתרה	Saldoa	Balans
+Preço	Intengo	מחיר	Prezioa	Pris
+Ativas reais h	Amahora okusebenza angempela	שעות פעילות בפועל	Benetako ordu aktiboak	Oriau gweithredol gwirioneddol
+Ativo min	Imizuzu yokusebenza	דקות פעילות	Minutu aktiboak	Munudau gweithredol
+Ativo planejado min	Imizuzu yokusebenza ehleliwe	דקות פעילות מתוכננות	Aurreikusitako minutu aktiboak	Munudau gweithredol arfaethedig
+Ativo real h	Amahora okusebenza angempela	שעות פעילות בפועל	Benetako ordu aktiboak	Oriau gweithredol gwirioneddol
+Contribuição	Umnikelo	תרומה	Ekarpena	Cyfraniad
+CPV fixo	Izindleko ezimisiwe zezimpahla ezithengisiwe	עלות מכר קבועה	Saldutako produktuen kostu finkoa	Cost sefydlog nwyddau a werthwyd
+Depende de	Kuncike ku	תלוי בשלב	Honen mende	Yn dibynnu ar
+Despesas	Izindleko	הוצאות	Gastuak	Treuliau
+Desvio de rendimento	Umehluko kokukhiqiziwe	סטייה בתפוקה	Etekinaren desbideratzea	Amrywiad yn y cynnyrch
+Dia (0 = domingo)	Usuku (0 = iSonto)	יום (0 = ראשון)	Eguna (0 = igandea)	Diwrnod (0 = Sul)
+Disponível	Kuyatholakala	זמין	Erabilgarri	Ar gael
+Farinha 100%	Ufulawa 100%	קמח 100%	Irina % 100	Blawd 100%
+Fechamento UTC	Ukuvalwa nge-UTC	סגירה לפי UTC	Itxiera UTC	Cau UTC
+Fixo apropriado	Izindleko ezimisiwe ezabiwe	עלות קבועה שהוקצתה	Esleitutako kostu finkoa	Cost sefydlog ddyranedig
+Fixo capitalizado	Izindleko ezimisiwe ezifakwe enanini lempahla	עלות קבועה שהוונה	Kapitalizatutako kostu finkoa	Cost sefydlog wedi’i chyfalafu
+Fixo em estoque	Izindleko ezimisiwe zesitoko	עלות קבועה במלאי	Izakinetako kostu finkoa	Cost sefydlog mewn stoc
+Fluxo previsto	Ukugeleza kwemali okulindelekile	תזרים צפוי	Aurreikusitako fluxua	Llif arfaethedig
+Massa bruta g	Isisindo esiphelele g	משקל ברוטו בגרמים	Masa gordina g	Màs gros g
+Passivas reais h	Amahora okulinda angempela	שעות סבילות בפועל	Benetako ordu pasiboak	Oriau goddefol gwirioneddol
+Passivo min	Imizuzu yokulinda	דקות סבילות	Minutu pasiboak	Munudau goddefol
+Passivo planejado min	Imizuzu yokulinda ehleliwe	דקות סבילות מתוכננות	Aurreikusitako minutu pasiboak	Munudau goddefol arfaethedig
+Passivo real h	Amahora okulinda angempela	שעות סבילות בפועל	Benetako ordu pasiboak	Oriau goddefol gwirioneddol
+Planejada	Kuhleliwe	מתוכננת	Planifikatuta	Wedi’i gynllunio
+Planejado	Okuhleliwe	מתוכנן	Aurreikusitakoa	Wedi’i gynllunio
+Realizado	Okwenziwe	בפועל	Gauzatutakoa	Gwirioneddol
+Recebida em	Usuku lokwamukela	תאריך קבלה	Harrera-data	Dyddiad derbyn
+Reservado	Okubekelwe eceleni	מוקצה	Erreserbatuta	Wedi’i neilltuo
+Resultado atribuído	Umphumela owabiwe	תוצאה מיוחסת	Esleitutako emaitza	Canlyniad priodoledig
+Trabalho imputado	Umsebenzi obaliwe	עבודה מיוחסת	Egindako lanaren balioa	Llafur priodoledig
+Última entrega	Ukudiliva kokugcina	מסירה אחרונה	Azken entrega	Danfonwyd ddiwethaf
+Unidades líquidas	Amayunithi asele	יחידות נטו	Unitate garbiak	Unedau net
+Variáveis	Izindleko eziguqukayo	עלויות משתנות	Kostu aldakorrak	Costau newidiol
+Variável	Okuguqukayo	משתנה	Aldakorra	Newidiol
+Variável em estoque	Izindleko eziguqukayo zesitoko	עלות משתנה במלאי	Izakinetako kostu aldakorra	Cost newidiol mewn stoc
+Vida útil meses	Isikhathi sokusebenziseka ngezinyanga	אורך חיים בחודשים	Bizitza erabilgarria hilabetetan	Oes ddefnyddiol mewn misoedd
+Agenda do período	Uhlelo lwalesi sikhathi	יומן לתקופה	Aldiko agenda	Amserlen y cyfnod
+Caixa realizado no período	Imali yangempela yalesi sikhathi	תזרים בפועל לתקופה	Aldiko benetako diru-fluxua	Llif arian gwirioneddol y cyfnod
+Competência no período	Okubhalwe kulesi sikhathi	רישומים על בסיס מצטבר בתקופה	Aldian sortutako idazpenak	Cofnodion croniadol y cyfnod
+Comprovantes do período	Ubufakazi bokukhokha balesi sikhathi	אסמכתאות לתקופה	Aldiko ordainagiriak	Derbynebau’r cyfnod
+Data planejada no período	Usuku oluhleliwe kulesi sikhathi	תאריך מתוכנן בתקופה	Aldiko aurreikusitako data	Dyddiad arfaethedig yn y cyfnod
+Emissão no período	Okukhishwe kulesi sikhathi	הופק בתקופה	Aldian jaulkitakoak	Cyhoeddwyd yn y cyfnod
+Entregas no período	Okudiliviwe kulesi sikhathi	מסירות בתקופה	Aldiko entregak	Danfonwyd yn y cyfnod
+Entregas válidas no período	Ukudiliva okuvumelekile kulesi sikhathi	מסירות תקפות בתקופה	Aldiko baliozko entregak	Danfoniadau dilys y cyfnod
+Intervalos efetivamente atribuídos	Izikhawu ezabiwe ngempela	פרקי זמן שהוקצו בפועל	Benetan esleitutako tarteak	Cyfnodau a ddyrannwyd mewn gwirionedd
+Lotes concluídos no período	Amaqoqo aqedwe kulesi sikhathi	אצוות שהושלמו בתקופה	Aldian amaitutako sortak	Sypiau a gwblhawyd yn y cyfnod
+Lotes vencidos e dentro do limite de alerta	Amaqoqo asephelelwe noma asezophelelwa	אצוות שפג תוקפן או שעומדות בסף ההתראה	Iraungitako edo abisu-epeko sortak	Sypiau sydd wedi dod i ben neu o fewn y trothwy rhybudd
+Meses no período	Izinyanga zalesi sikhathi	חודשים בתקופה	Aldiko hilabeteak	Misoedd yn y cyfnod
+Movimentos no período	Ukunyakaza kulesi sikhathi	תנועות בתקופה	Aldiko mugimenduak	Symudiadau’r cyfnod
+Pedidos emitidos no período	Ama-oda afakwe kulesi sikhathi	הזמנות שהופקו בתקופה	Aldian egindako eskaerak	Archebion a gyhoeddwyd yn y cyfnod
+Recebimento no período	Okutholakele kulesi sikhathi	קבלה בתקופה	Aldian jasotakoak	Derbyniwyd yn y cyfnod
+Resultados atribuídos no período	Imiphumela eyabiwe kulesi sikhathi	תוצאות שיוחסו לתקופה	Aldian esleitutako emaitzak	Canlyniadau a briodolwyd i’r cyfnod
+Saídas líquidas no período	Okuphume ngokuphelele kulesi sikhathi	יציאות נטו בתקופה	Aldiko irteera garbiak	All-lif net y cyfnod
+Vencimentos no período	Izinsuku zokukhokha kulesi sikhathi	מועדי פירעון בתקופה	Aldiko mugaegunak	Dyddiadau talu yn y cyfnod
+Apuração no período selecionado	Ukubala kwalesi sikhathi	חישוב לתקופה שנבחרה	Hautatutako aldiko kalkulua	Cyfrifiad ar gyfer y cyfnod a ddewiswyd
+SIMULAÇÃO • Resultados hipotéticos por versão	UKULINGISA • Imiphumela ecatshangiwe ngenguqulo	הדמיה • תוצאות משוערות לפי גרסה	SIMULAZIOA • Alegiazko emaitzak bertsio bakoitzeko	EFELYCHIAD • Canlyniadau damcaniaethol fesul fersiwn
+Selecione uma linha da consulta.	Khetha umugqa.	בחרו שורה בתצוגה.	Hautatu kontsultako lerro bat.	Dewiswch res yn yr ymholiad.
+Este cadastro já está inativo.	Leli rekhodi selingasebenzi.	הרשומה כבר אינה פעילה.	Erregistro hau desaktibatuta dago jada.	Mae’r cofnod hwn eisoes yn anweithredol.
+Pagar	Khokha	לתשלום	Ordaintzeko	I’w dalu
+Receber	Yamukela inkokhelo	לקבלה	Kobratzeko	I’w dderbyn
+Concluída	Kuqediwe	הושלמה	Amaituta	Cwblhawyd
+Cancelado	Kukhanseliwe	מבוטל	Bertan behera	Canslwyd
+Devolvido	Kubuyisiwe	הוחזר	Itzulita	Dychwelwyd
+Orçamento de venda	Isilinganiso sokuthengisa	הצעת מחיר למכירה	Salmenta-aurrekontua	Dyfynbris gwerthu
+Estornar compra	Buyisela emuva ukuthenga	ביטול רכישה	Desegin erosketa	Gwrthdroi pryniant
+Cancelar ordem	Khansela umyalelo	ביטול הוראה	Utzi agindua	Canslo gorchymyn
+Liberar reserva	Khulula okubekiwe	שחרור הקצאה	Askatu erreserba	Rhyddhau neilltuad
+Desinstalar	Khipha	הסרה	Desinstalatu	Dadosod
+Exportando…	Kuyathekeliswa…	הייצוא מתבצע…	Esportatzen…	Wrthi’n allforio…
+Banco restaurado e verificado.	Idathabheyisi ibuyiselwe yaqinisekiswa.	בסיס הנתונים שוחזר ונבדק.	Datu-basea leheneratu eta egiaztatu da.	Adferwyd a gwiriwyd y gronfa ddata.
+Moeda	Imali	מטבע	Moneta	Arian cyfred
+Entradas de caixa	Imali engenayo	תקבולים	Diru-sarrerak	Arian i mewn
+Saídas de caixa	Imali ephumayo	תשלומים	Diru-irteerak	Arian allan
+Variação de caixa	Ushintsho emalini	שינוי במזומנים	Diruaren aldaketa	Newid mewn arian
+Gráficos de caixa	Amashadi emali	תרשימי תזרים	Diru-fluxuaren grafikoak	Siartiau llif arian
+Quantidade a produzir	Inani elizokhiqizwa	כמות לייצור	Ekoitzi beharreko kantitatea	Nifer i’w gynhyrchu
+Quantidade prevista de venda	Inani elilindeleke ukudayiswa	כמות מכירות צפויה	Aurreikusitako salmenta-kopurua	Nifer disgwyliedig i’w werthu
+Selecione a ficha	Khetha iresiphi	בחרו מתכון	Hautatu errezeta	Dewiswch rysáit
+Capacidade por operação	Umthamo womsebenzi ngamunye	קיבולת לפעולה	Eragiketa bakoitzeko edukiera	Cynhwysedd fesul gweithrediad
+Unidade de capacidade	Iyunithi yomthamo	יחידת קיבולת	Edukiera-unitatea	Uned cynhwysedd
+Tarifa de energia	Intengo yamandla	תעריף אנרגיה	Energia-tarifa	Tariff ynni
+Consumo de energia	Ukusetshenziswa kwamandla	צריכת אנרגיה	Energia-kontsumoa	Defnydd ynni
+Posições de freezer por unidade	Izikhala zesiqandisi ngeyunithi	מקומות במקפיא ליחידה	Izozkailuko lekuak unitateko	Lleoedd rhewgell fesul uned
+Capacidade do freezer (posições)	Umthamo wesiqandisi (izikhala)	קיבולת המקפיא (מקומות)	Izozkailuaren edukiera (lekuak)	Cynhwysedd y rhewgell (lleoedd)
+Valor residual	Inani elisalayo	ערך שייר	Hondar-balioa	Gwerth gweddilliol
+Desconto em valor	Inani lesaphulelo	סכום הנחה	Deskontuaren zenbatekoa	Swm y gostyngiad
+Horas ativas por lote	Amahora okusebenza ngeqoqo	שעות פעילות לאצווה	Ordu aktiboak loteko	Oriau gweithredol fesul swp
+Horas passivas por lote	Amahora okulinda ngeqoqo	שעות המתנה לאצווה	Itxaron-orduak loteko	Oriau aros fesul swp
+Intervalo de backup (dias)	Isikhawu samakhophi (izinsuku)	מרווח גיבויים (ימים)	Babeskopien tartea (egunak)	Cyfnod copïau wrth gefn (dyddiau)
+bandejas	amathileyi	מגשים	erretiluak	hambyrddau
+posições	izikhala	מקומות	lekuak	lleoedd
+Os valores existentes manterão o mesmo número na nova moeda. Continuar sem conversão cambial?	Amanani azogcina izinombolo ezifanayo emalini entsha. Qhubeka ngaphandle kokuguqula?	המספרים הקיימים יישארו זהים במטבע החדש. להמשיך ללא המרה?	Zenbatekiek zenbaki bera izango dute moneta berrian. Bihurketarik gabe jarraitu?	Bydd y symiau’n cadw’r un rhif yn yr arian newydd. Parhau heb drosi?
+Carga máxima simultânea, por exemplo 4 bandejas no forno ou 5 L na cuba.	Umthamo ngesikhathi esisodwa, njengamathileyi angu-4 kuhhavini noma u-5 L esitsheni.	קיבולת מרבית בו־זמנית, למשל 4 מגשים בתנור או 5 ליטר בקערה.	Aldibereko gehieneko karga, adibidez 4 erretilu labean edo 5 L ontzian.	Uchafswm llwyth ar unwaith, fel 4 hambwrdd yn y ffwrn neu 5 L mewn powlen.
+Informe quanto deseja produzir do produto da ficha.	Faka inani lomkhiqizo weresiphi ofuna ukukhiqiza.	הזינו את כמות המוצר שברצונכם לייצר לפי המתכון.	Adierazi errezetako produktuaren zenbat ekoitzi nahi duzun.	Nodwch faint o gynnyrch y rysáit i’w gynhyrchu.
+Use a unidade da ficha. Para um produto hipotético, conte unidades de venda.	Sebenzisa iyunithi yeresiphi. Ngomkhiqizo oqanjiwe, bala amayunithi okuthengisa.	השתמשו ביחידת המתכון. למוצר משוער ספרו יחידות מכירה.	Erabili errezetaren unitatea. Produktu hipotetiko baterako, zenbatu salmenta-unitateak.	Defnyddiwch uned y rysáit. Ar gyfer cynnyrch damcaniaethol, cyfrifwch yr unedau gwerthu.
+Pães	Izinkwa	לחמים	Ogiak	Bara
+Bolos	Amakhekhe	עוגות	Tartak	Cacennau
+Doces	Amaswidi	ממתקים	Gozokiak	Melysion
+Salgados	Ukudla okunosawoti	מאפים מלוחים	Mokadu gaziak	Byrbrydau sawrus
+Massas	Ipasta	פסטה	Pastak	Pasta
+Farinhas	Izinhlobo zikafulawa	קמחים	Irinak	Blawd
+Laticínios	Imikhiqizo yobisi	מוצרי חלב	Esnekiak	Cynnyrch llaeth
+Ovos	Amaqanda	ביצים	Arrautzak	Wyau
+Frutas	Izithelo	פירות	Frutak	Ffrwythau
+Temperos	Izinongo	תבלינים	Ongailuak	Sbeisys
+Embalagens	Izinto zokupakisha	אריזות	Ontziak	Pecynnau
+Preparo	Ukulungiselela	הכנה	Prestaketa	Paratoi
+Cocção	Ukupheka	בישול	Egosketa	Coginio
+Refrigeração	Ukupholisa	קירור	Hoztea	Oeri
+Pesagem	Ukukala isisindo	שקילה	Pisaketa	Pwyso
+Aluguel	Irenti	שכירות	Alokairua	Rhent
+Energia	Amandla	אנרגיה	Energia	Ynni
+Transporte	Ezokuthutha	הובלה	Garraioa	Cludiant
+Serviços	Izinsiza	שירותים	Zerbitzuak	Gwasanaethau
+Manutenção	Ukunakekela	תחזוקה	Mantentzea	Cynnal a chadw
+Calendário geral	Ikhalenda elibanzi	לוח שנה כללי	Egutegi orokorra	Calendr cyffredinol
+Hoje	Namuhla	היום	Gaur	Heddiw
+Nenhum evento neste dia.	Ayikho imicimbi ngalolu suku.	אין אירועים ביום זה.	Egun honetan ez dago gertaerarik.	Dim digwyddiadau ar y diwrnod hwn.
+Equivalência	Ukulingana	יחס המרה	Baliokidetasuna	Cywerthedd
+Vencimento do cliente	Usuku lokukhokha lwekhasimende	מועד תשלום הלקוח	Bezeroaren epemuga	Dyddiad talu’r cwsmer
+Vencimento dos encargos	Usuku lokukhokha izindleko	מועד תשלום החיובים	Gastuen epemuga	Dyddiad talu’r taliadau
+Trocar moeda	Shintsha imali	החלפת מטבע	Aldatu moneta	Newid arian cyfred
+Trocar a moeda apagará todos os cadastros e operações atuais. Seus backups serão preservados.	Ukushintsha imali kuzosusa wonke amarekhodi nemisebenzi yamanje. Amakhophi akho ayisipele azogcinwa.	החלפת המטבע תמחק את כל הרשומות והפעולות הנוכחיות. הגיבויים יישמרו.	Moneta aldatzean uneko erregistro eta eragiketa guztiak ezabatuko dira. Babeskopiak gordeko dira.	Bydd newid arian cyfred yn dileu’r holl gofnodion a thrafodion presennol. Cedwir eich copïau wrth gefn.
+Indisponível	Akutholakali	לא זמין	Ez dago erabilgarri	Ddim ar gael
+Previsto	Kulindelekile	צפוי	Aurreikusita	Disgwyliedig
+Informe uma equivalência maior que zero.	Faka inani elikhulu kunoziro.	יש להזין יחס המרה גדול מאפס.	Idatzi zero baino baliokidetasun handiagoa.	Rhowch werth cywerthedd mwy na sero.
+Custo na unidade da primeira ficha	Izindleko ngeyunithi yeresiphi yokuqala	עלות ביחידת המתכון הראשון	Kostua lehen errezetaren unitatean	Cost yn uned y rysáit gyntaf
+
+Fichas e receitas	Amakhadi okupheka nezindlela zokupheka	מפרטי מוצר ומתכונים	Fitxak eta errezetak	Taflenni a ryseitiau
+Abrir ficha	Vula ikhadi	פתיחת מפרט	Ireki fitxa	Agor taflen
+Modo de preparo	Indlela yokulungisa	אופן ההכנה	Prestatzeko modua	Dull paratoi
+Salvar nova versão	Londoloza inguqulo entsha	שמירת גרסה חדשה	Gorde bertsio berria	Cadw fersiwn newydd
+Intermediário do estoque	Umkhiqizo olungiswe kusengaphambili	מוצר ביניים מהמלאי	Biltegiko tarteko produktua	Cynnyrch canolradd o stoc
+Gráfico de estoque	Ishadi lesitoko	תרשים מלאי	Stockaren grafikoa	Siart stoc
+Voltar à tabela	Buyela kuthebula	חזרה לטבלה	Itzuli taulara	Dychwelyd i’r tabl
+Saldo físico	Inani elisesitokweni	כמות פיזית במלאי	Izakin fisikoak	Stoc ffisegol
+Traço dourado · estoque mínimo	Umugqa wegolide · isitoko esincane	קו זהוב · מלאי מזערי	Urre koloreko marra · gutxieneko stocka	Llinell aur · isafswm stoc
+Componentes sem custo	Izithako ezingenazindleko ezibhalisiwe	רכיבים שעלותם חסרה	Kosturik zehaztu gabeko osagaiak	Cydrannau heb gost wedi’i nodi
+Custo variável do lote	Izindleko eziguqukayo zeqoqo	עלות משתנה לאצווה	Sortaren kostu aldakorra	Cost newidiol y swp
+Detalhes do cálculo	Imininingwane yokubala	פרטי החישוב	Kalkuluaren xehetasunak	Manylion y cyfrifiad
+Nenhuma ficha cadastrada.	Awekho amakhadi abhalisiwe.	טרם נרשמו מפרטים.	Ez dago fitxarik.	Dim taflenni wedi’u cofrestru.
+Todas as versões cadastradas	Zonke izinguqulo ezibhalisiwe	כל הגרסאות הרשומות	Erregistratutako bertsio guztiak	Pob fersiwn gofrestredig
+Lote de destino	Iqoqo elamukelayo	אצוות יעד	Helburuko sorta	Swp cyrchfan
+Consumo intermediário	Ukusetshenziswa komkhiqizo ophakathi	צריכת מוצר ביניים	Tarteko produktuaren kontsumoa	Defnydd cynnyrch canolradd
+Modo escuro	Imodi emnyama	מצב כהה	Modu iluna	Modd tywyll
+Preparação intermediária	Umkhiqizo ophakathi	הכנת ביניים	Tarteko prestakina	Paratoad canolradd
+Abrir pasta de backups	Vula ifolda yamakhophi ayisipele	פתיחת תיקיית הגיבויים	Ireki babeskopien karpeta	Agor ffolder copïau wrth gefn
+Para usar gramas, informe o peso líquido no cadastro do produto.	Ukuze usebenzise amagremu, faka isisindo somkhiqizo ngaphandle kwesiqukathi.	כדי להשתמש בגרמים, יש להזין את המשקל הנקי בפרטי המוצר.	Gramoak erabiltzeko, sartu pisu garbia produktuaren fitxan.	I ddefnyddio gramau, nodwch y pwysau net yng nghofnod y cynnyrch.
+Agenda do dia	Uhlelo lwanamuhla	סדר היום	Eguneko agenda	Agenda heddiw

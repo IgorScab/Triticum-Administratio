@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+ <Product Id="*" Name="Triticum Administratio" Language="1046" Codepage="1252" Version="1.15.0" Manufacturer="Triticum" UpgradeCode="BC80E73F-69D5-478C-A2E9-83429CB4B533">
+  <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" InstallPrivileges="limited" Platform="x64" SummaryCodepage="1252"/>
+  <MajorUpgrade DowngradeErrorMessage="Já existe uma versão mais recente do Triticum."/>
+  <MediaTemplate EmbedCab="yes" CompressionLevel="high"/>
+  <Icon Id="ArtIcon" SourceFile="$(var.Source)\Desktop\Art.ico"/><Property Id="ARPPRODUCTICON" Value="ArtIcon"/>
+  <Property Id="CREATE_DESKTOP_SHORTCUT" Value="0" Secure="yes"/>
+  <Directory Id="TARGETDIR" Name="SourceDir">
+   <Directory Id="LocalAppDataFolder"><Directory Id="ProgramsRoot" Name="Programs"><Directory Id="INSTALLDIR" Name="GestaoArtesanal">
+    <Component Id="Application" Guid="{A507D446-0E7D-4CA2-9F5A-0A48BF701559}" Win64="yes"><File Id="MainExe" Source="$(var.Publish)\Triticum.exe" KeyPath="yes" Checksum="yes"/></Component>
+    <Component Id="Documentation" Guid="{4533EB92-6831-475B-80C5-ECDB25FB2D0C}" Win64="yes"><File Id="Manual" Source="$(var.Source)\docs\Manual.html" KeyPath="yes"/><File Id="Notices" Source="$(var.Source)\docs\Licencas.txt"/></Component>
+   </Directory></Directory></Directory>
+   <Directory Id="ProgramMenuFolder"><Directory Id="MenuDir" Name="Triticum">
+    <Component Id="StartLinks" Guid="{4DA7D030-9433-4E35-AC17-B041F49B6B8C}">
+     <Shortcut Id="OpenApp" Name="Triticum" Target="[#MainExe]" WorkingDirectory="INSTALLDIR" Icon="ArtIcon"/>
+     <Shortcut Id="OpenManual" Name="Manual do usuário" Target="[#Manual]" WorkingDirectory="INSTALLDIR"/>
+     <RegistryValue Root="HKCU" Key="Software\GestaoArtesanal\Instalacao" Name="Pasta" Type="string" Value="[INSTALLDIR]"/>
+     <RegistryValue Root="HKCU" Key="Software\GestaoArtesanal\Instalacao" Name="Produto" Type="string" Value="[ProductCode]"/>
+     <RemoveFolder Id="RemoveMenu" On="uninstall"/>
+     <RegistryValue Root="HKCU" Key="Software\GestaoArtesanal\Instalacao" Name="Atalhos" Type="integer" Value="1" KeyPath="yes"/>
+    </Component>
+   </Directory></Directory>
+   <Directory Id="DesktopFolder"><Component Id="DesktopLink" Guid="{2F855B19-A32F-446F-B1CA-B6F5FDA1D767}"><Condition>CREATE_DESKTOP_SHORTCUT = "1"</Condition>
+    <Shortcut Id="DesktopShortcut" Name="Triticum" Target="[#MainExe]" WorkingDirectory="INSTALLDIR" Icon="ArtIcon"/>
+    <RegistryValue Root="HKCU" Key="Software\GestaoArtesanal\Instalacao" Name="Desktop" Type="integer" Value="1" KeyPath="yes"/>
+   </Component></Directory>
+  </Directory>
+  <Feature Id="Complete" Title="Triticum Administratio" Level="1"><ComponentRef Id="Application"/><ComponentRef Id="Documentation"/><ComponentRef Id="StartLinks"/><ComponentRef Id="DesktopLink"/></Feature>
+ </Product>
+</Wix>

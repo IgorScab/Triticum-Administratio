@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi" xmlns:bal="http://schemas.microsoft.com/wix/BalExtension">
+ <Bundle Name="Triticum Administratio" Version="1.15.0.0" Manufacturer="Triticum" UpgradeCode="0D9B9AC0-BCEF-4996-ACA3-84E52F90A08D" IconSourceFile="$(var.Source)\Desktop\Art.ico" Compressed="yes">
+  <BootstrapperApplicationRef Id="WixStandardBootstrapperApplication.HyperlinkLicense"><bal:WixStandardBootstrapperApplication LicenseUrl="" LocalizationFile="$(var.Source)\installer\pt-BR.wxl" LogoFile="$(var.Source)\installer\Marca.png" SuppressOptionsUI="yes" ShowVersion="yes"/></BootstrapperApplicationRef>
+  <Variable Name="AtalhoDesktop" Type="numeric" Value="0" bal:Overridable="yes"/>
+  <Chain><MsiPackage Id="GestaoArtesanal" SourceFile="$(var.Installer)\Triticum.msi" DisplayInternalUI="no" Visible="no"><MsiProperty Name="CREATE_DESKTOP_SHORTCUT" Value="[AtalhoDesktop]"/></MsiPackage></Chain>
+ </Bundle>
+</Wix>

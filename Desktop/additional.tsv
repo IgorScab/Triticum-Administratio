@@ -1,0 +1,649 @@
+Configurações|Settings|Paramètres|Einstellungen|Impostazioni|设置|Настройки|सेटिंग्स|設定|설정
+Idioma|Language|Langue|Sprache|Lingua|语言|Язык|भाषा|言語|언어
+Moeda|Currency|Devise|Währung|Valuta|货币|Валюта|मुद्रा|通貨|통화
+Escolha o idioma da interface.|Choose the interface language.|Choisissez la langue de l’interface.|Wählen Sie die Sprache der Oberfläche.|Scegli la lingua dell’interfaccia.|选择界面语言。|Выберите язык интерфейса.|इंटरफ़ेस की भाषा चुनें।|表示言語を選択してください。|화면 언어를 선택하세요.
+Aplicar|Apply|Appliquer|Anwenden|Applica|应用|Применить|लागू करें|適用|적용
+Cancelar|Cancel|Annuler|Abbrechen|Annulla|取消|Отмена|रद्द करें|キャンセル|취소
+Fechar|Close|Fermer|Schließen|Chiudi|关闭|Закрыть|बंद करें|閉じる|닫기
+Salvar|Save|Enregistrer|Speichern|Salva|保存|Сохранить|सहेजें|保存|저장
+Negócio|Business|Entreprise|Betrieb|Attività|企业|Предприятие|व्यवसाय|事業|사업
+Dados|Data|Données|Daten|Dati|数据|Данные|डेटा|データ|데이터
+Aplicativo|Application|Application|Anwendung|Applicazione|应用程序|Приложение|ऐप|アプリ|앱
+Preferências|Preferences|Préférences|Voreinstellungen|Preferenze|偏好设置|Параметры|प्राथमिकताएँ|環境設定|환경 설정
+Taxas horárias|Hourly rates|Tarifs horaires|Stundensätze|Tariffe orarie|小时费率|Часовые ставки|प्रति घंटा दरें|時間単価|시간당 요율
+Disponibilidade|Availability|Disponibilité|Verfügbarkeit|Disponibilità|可用时段|Доступность|उपलब्धता|稼働可能時間|가용 시간
+Criar backup|Create backup|Créer une sauvegarde|Sicherung erstellen|Crea backup|创建备份|Создать резервную копию|बैकअप बनाएँ|バックアップを作成|백업 만들기
+Restaurar backup|Restore backup|Restaurer une sauvegarde|Sicherung wiederherstellen|Ripristina backup|恢复备份|Восстановить копию|बैकअप बहाल करें|バックアップを復元|백업 복원
+Manual do usuário|User guide|Guide d’utilisation|Benutzerhandbuch|Manuale utente|用户手册|Руководство пользователя|उपयोगकर्ता पुस्तिका|操作ガイド|사용 설명서
+Bloqueio de acesso|Access lock|Verrouillage de l’accès|Zugriffssperre|Blocco accesso|访问锁|Блокировка доступа|प्रवेश लॉक|アクセスロック|접근 잠금
+Diagnóstico|Diagnostics|Diagnostic|Diagnose|Diagnostica|诊断|Диагностика|निदान|診断|진단
+Sobre|About|À propos|Info|Informazioni|关于|О программе|परिचय|このアプリについて|정보
+Desinstalar aplicativo|Uninstall application|Désinstaller l’application|Anwendung deinstallieren|Disinstalla applicazione|卸载应用|Удалить приложение|ऐप हटाएँ|アプリをアンインストール|앱 제거
+Ativar modo de testes nesta janela|Enable test mode in this window|Activer le mode test dans cette fenêtre|Testmodus in diesem Fenster aktivieren|Attiva modalità test in questa finestra|在此窗口启用测试模式|Включить тестовый режим в этом окне|इस विंडो में परीक्षण मोड चालू करें|この画面でテストモードを有効にする|이 창에서 테스트 모드 사용
+Limpar dados de teste|Clear test data|Effacer les données de test|Testdaten löschen|Cancella dati di prova|清除测试数据|Очистить тестовые данные|परीक्षण डेटा मिटाएँ|テストデータを消去|테스트 데이터 지우기
+Acesso local|Local access|Accès local|Lokaler Zugang|Accesso locale|本地访问|Локальный вход|स्थानीय प्रवेश|ローカルログイン|로컬 로그인
+Login|Username|Identifiant|Benutzername|Nome utente|用户名|Имя пользователя|उपयोगकर्ता नाम|ユーザー名|사용자 이름
+Senha|Password|Mot de passe|Passwort|Password|密码|Пароль|पासवर्ड|パスワード|비밀번호
+Mostrar senha|Show password|Afficher le mot de passe|Passwort anzeigen|Mostra password|显示密码|Показать пароль|पासवर्ड दिखाएँ|パスワードを表示|비밀번호 표시
+Entrar|Sign in|Se connecter|Anmelden|Accedi|登录|Войти|प्रवेश करें|ログイン|로그인
+Informe seu login e senha para abrir o aplicativo.|Enter your username and password to open the app.|Saisissez vos identifiants pour ouvrir l’application.|Geben Sie Ihre Zugangsdaten ein.|Inserisci le credenziali per aprire l’app.|输入用户名和密码以打开应用。|Введите имя пользователя и пароль для входа.|ऐप खोलने के लिए अपना नाम और पासवर्ड दर्ज करें।|ユーザー名とパスワードを入力してください。|앱을 열려면 사용자 이름과 비밀번호를 입력하세요.
+Alterar login e senha|Change username and password|Modifier les identifiants|Zugangsdaten ändern|Modifica credenziali|更改用户名和密码|Изменить имя и пароль|नाम और पासवर्ड बदलें|ログイン情報を変更|로그인 정보 변경
+Desativar bloqueio|Disable lock|Désactiver le verrouillage|Sperre deaktivieren|Disattiva blocco|关闭访问锁|Отключить блокировку|लॉक हटाएँ|ロックを無効にする|잠금 해제
+Gestão financeira|Financial management|Gestion financière|Finanzverwaltung|Gestione finanziaria|财务管理|Управление финансами|वित्तीय प्रबंधन|財務管理|재무 관리
+Painel|Dashboard|Tableau de bord|Übersicht|Cruscotto|仪表板|Панель управления|डैशबोर्ड|ダッシュボード|대시보드
+Operação|Operations|Opérations|Betrieb|Operazioni|运营|Операции|संचालन|業務|운영
+Comercial|Sales|Commerce|Vertrieb|Vendite|销售|Продажи|बिक्री|販売|영업
+Finanças e análise|Finance and analysis|Finances et analyse|Finanzen und Analyse|Finanza e analisi|财务与分析|Финансы и анализ|वित्त और विश्लेषण|財務・分析|재무 및 분석
+Consultas|Inquiries|Consultations|Abfragen|Consultazioni|查询|Запросы|प्रश्नावलियाँ|照会|조회
+Visão geral|Overview|Vue d’ensemble|Übersicht|Panoramica|概览|Обзор|अवलोकन|概要|개요
+Produtos e receitas|Products and recipes|Produits et recettes|Produkte und Rezepte|Prodotti e ricette|产品与配方|Продукция и рецептуры|उत्पाद और विधियाँ|商品とレシピ|제품 및 레시피
+Insumos|Materials|Matières premières|Rohstoffe|Materie prime|原材料|Сырьё|कच्चा माल|原材料|원재료
+Estoque|Inventory|Stocks|Lager|Magazzino|库存|Склад|भंडार|在庫|재고
+Produção|Production|Production|Produktion|Produzione|生产|Производство|उत्पादन|製造|생산
+Equipamentos|Equipment|Équipements|Geräte|Attrezzature|设备|Оборудование|उपकरण|設備|설비
+Clientes e fornecedores|Customers and suppliers|Clients et fournisseurs|Kunden und Lieferanten|Clienti e fornitori|客户与供应商|Клиенты и поставщики|ग्राहक और आपूर्तिकर्ता|顧客と仕入先|고객 및 공급업체
+Encomendas|Customer orders|Commandes clients|Kundenaufträge|Ordini clienti|客户订单|Заказы клиентов|ग्राहक ऑर्डर|受注|고객 주문
+Financeiro|Finance|Finances|Finanzen|Finanze|财务|Финансы|वित्त|財務|재무
+Indicadores|Indicators|Indicateurs|Kennzahlen|Indicatori|指标|Показатели|संकेतक|指標|지표
+Simulações|Simulations|Simulations|Simulationen|Simulazioni|模拟|Моделирование|सिमुलेशन|シミュレーション|시뮬레이션
+Relatórios|Reports|Rapports|Berichte|Report|报表|Отчёты|रिपोर्ट|レポート|보고서
+Registros|Records|Registres|Protokolle|Registri|记录|Записи|अभिलेख|記録|기록
+Consulta|View|Consultation|Ansicht|Vista|视图|Представление|दृश्य|表示項目|조회 항목
+De|From|Du|Von|Dal|从|С|से|開始|시작
+Até|To|Au|Bis|Al|到|По|तक|終了|종료
+Produto|Product|Produit|Produkt|Prodotto|产品|Продукт|उत्पाद|商品|제품
+Pesquisar|Search|Rechercher|Suchen|Cerca|搜索|Поиск|खोजें|検索|검색
+Mostrar inativos|Show inactive|Afficher les inactifs|Inaktive anzeigen|Mostra inattivi|显示停用项|Показать неактивные|निष्क्रिय दिखाएँ|無効な項目を表示|비활성 항목 표시
+Colunas|Columns|Colonnes|Spalten|Colonne|列|Столбцы|स्तंभ|列|열
+Anterior|Previous|Précédent|Zurück|Precedente|上一页|Назад|पिछला|前へ|이전
+Próxima|Next|Suivant|Weiter|Successiva|下一页|Далее|अगला|次へ|다음
+Página|Page|Page|Seite|Pagina|页|Страница|पृष्ठ|ページ|페이지
+registro(s) nesta página|records on this page|enregistrement(s) sur cette page|Einträge auf dieser Seite|record in questa pagina|条记录在本页|записей на странице|इस पृष्ठ पर रिकॉर्ड|件（このページ）|개 기록
+Nenhum registro para esta consulta.|No records for this view.|Aucun enregistrement pour cette vue.|Keine Einträge für diese Ansicht.|Nessun dato per questa vista.|此视图暂无记录。|Для этого запроса записей нет.|इस दृश्य में कोई रिकॉर्ड नहीं है।|該当する記録はありません。|조회된 기록이 없습니다.
+Todos|All|Tous|Alle|Tutti|全部|Все|सभी|すべて|전체
+Todas|All|Toutes|Alle|Tutte|全部|Все|सभी|すべて|전체
+Receita líquida|Net revenue|Chiffre d’affaires net|Nettoerlös|Ricavi netti|净收入|Чистая выручка|शुद्ध राजस्व|純売上高|순매출
+Margem de contribuição|Contribution margin|Marge sur coûts variables|Deckungsbeitrag|Margine di contribuzione|边际贡献|Маржинальный доход|अंशदान मार्जिन|限界利益|공헌이익
+Resultado gerencial|Management result|Résultat de gestion|Betriebsergebnis|Risultato gestionale|经营成果|Управленческий результат|प्रबंधकीय परिणाम|管理会計上の利益|관리회계 손익
+Saldo de caixa|Cash balance|Solde de trésorerie|Geldbestand|Saldo di cassa|现金余额|Остаток денежных средств|नकद शेष|現預金残高|현금 잔액
+Entradas de caixa|Cash inflows|Encaissements|Einzahlungen|Entrate di cassa|现金流入|Поступления|नकद आवक|入金|현금 유입
+Saídas de caixa|Cash outflows|Décaissements|Auszahlungen|Uscite di cassa|现金流出|Выплаты|नकद जावक|出金|현금 유출
+Variação de caixa|Net cash flow|Variation de trésorerie|Nettozahlungsstrom|Flusso netto di cassa|现金净变动|Изменение остатка|नकदी में बदलाव|現預金の増減|순현금흐름
+Gráficos de caixa|Cash flow charts|Graphiques de trésorerie|Zahlungsstromdiagramme|Grafici di cassa|现金流图表|Графики движения средств|नकदी प्रवाह चार्ट|資金繰りグラフ|현금흐름 차트
+Vendas recentes|Recent sales|Ventes récentes|Letzte Verkäufe|Vendite recenti|最近销售|Недавние продажи|हाल की बिक्री|最近の売上|최근 판매
+Validades|Expiration dates|Dates de péremption|Verfallsdaten|Scadenze|有效期|Сроки годности|समाप्ति तिथियाँ|使用期限|유통기한
+Agenda|Schedule|Planning|Terminplan|Agenda|日程|Расписание|कार्यसूची|予定表|일정
+Contas em aberto|Open bills|Comptes ouverts|Offene Posten|Partite aperte|未结账款|Открытые счета|बकाया खाते|未決済明細|미결제 계정
+Entregas no período|Deliveries in the period|Livraisons sur la période|Lieferungen im Zeitraum|Consegne nel periodo|期间内交付|Поставки за период|अवधि में डिलीवरी|期間内の納品|기간 내 납품
+Categoria|Category|Catégorie|Kategorie|Categoria|类别|Категория|श्रेणी|分類|분류
+Nome|Name|Nom|Name|Nome|名称|Название|नाम|名称|이름
+Código|Code|Code|Code|Codice|编号|Код|कोड|コード|코드
+Tipo|Type|Type|Typ|Tipo|类型|Тип|प्रकार|種類|유형
+Unidade|Unit|Unité|Einheit|Unità|单位|Единица|इकाई|単位|단위
+Quantidade|Quantity|Quantité|Menge|Quantità|数量|Количество|मात्रा|数量|수량
+Quantidade a produzir|Quantity to produce|Quantité à produire|Zu produzierende Menge|Quantità da produrre|计划生产数量|Количество к производству|उत्पादन की मात्रा|製造予定数量|생산할 수량
+Quantidade prevista de venda|Projected sales quantity|Quantité de vente prévue|Geplante Absatzmenge|Quantità di vendita prevista|预计销售数量|Плановое количество продаж|अनुमानित बिक्री मात्रा|販売予定数量|예상 판매량
+Selecione a ficha|Select a recipe|Sélectionnez une fiche|Rezept auswählen|Seleziona una ricetta|请选择配方|Выберите рецептуру|विधि चुनें|レシピを選択|레시피 선택
+Capacidade por operação|Capacity per operation|Capacité par opération|Kapazität je Arbeitsgang|Capacità per operazione|每次作业容量|Вместимость за цикл|प्रति चक्र क्षमता|1回あたりの処理能力|작업당 용량
+Unidade de capacidade|Capacity unit|Unité de capacité|Kapazitätseinheit|Unità di capacità|容量单位|Единица вместимости|क्षमता की इकाई|容量単位|용량 단위
+Tarifa de energia|Energy tariff|Tarif énergétique|Energietarif|Tariffa energetica|能源单价|Тариф на энергию|ऊर्जा दर|電力単価|에너지 단가
+Consumo de energia|Energy consumption|Consommation d’énergie|Energieverbrauch|Consumo energetico|能耗|Энергопотребление|ऊर्जा खपत|エネルギー消費量|에너지 소비량
+Posições de freezer por unidade|Freezer slots per unit|Places au congélateur par unité|Gefrierplätze je Einheit|Posti in congelatore per unità|每单位冷冻占位|Мест в морозильнике на единицу|प्रति इकाई फ्रीज़र स्थान|単位あたりの冷凍庫区画数|단위당 냉동고 공간
+Preço unitário|Unit price|Prix unitaire|Stückpreis|Prezzo unitario|单价|Цена за единицу|इकाई मूल्य|単価|단가
+Preço manual|Manual price|Prix manuel|Manueller Preis|Prezzo manuale|手动定价|Цена вручную|मैन्युअल मूल्य|手動設定価格|수동 가격
+Preço total|Total price|Prix total|Gesamtpreis|Prezzo totale|总价|Общая цена|कुल मूल्य|合計金額|총액
+Desconto em valor|Discount amount|Montant de la remise|Rabattbetrag|Sconto in valore|折扣金额|Сумма скидки|छूट की राशि|値引額|할인 금액
+Editar|Edit|Modifier|Bearbeiten|Modifica|编辑|Изменить|संपादित करें|編集|편집
+Ativo|Active|Actif|Aktiv|Attivo|启用|Активен|सक्रिय|有効|활성
+Sim|Yes|Oui|Ja|Sì|是|Да|हाँ|はい|예
+Não|No|Non|Nein|No|否|Нет|नहीं|いいえ|아니요
+— Selecionar —|— Select —|— Sélectionner —|— Auswählen —|— Seleziona —|— 请选择 —|— Выберите —|— चुनें —|— 選択 —|— 선택 —
+Adicionar|Add|Ajouter|Hinzufügen|Aggiungi|添加|Добавить|जोड़ें|追加|추가
+Remover|Remove|Retirer|Entfernen|Rimuovi|移除|Убрать|हटाएँ|削除|제거
+Editar linha|Edit row|Modifier la ligne|Zeile bearbeiten|Modifica riga|编辑行|Изменить строку|पंक्ति संपादित करें|行を編集|행 편집
+Data|Date|Date|Datum|Data|日期|Дата|तारीख|日付|날짜
+Valor|Amount|Montant|Betrag|Importo|金额|Сумма|राशि|金額|금액
+Conta|Account|Compte|Konto|Conto|账户|Счёт|खाता|口座|계정
+Meio|Payment method|Moyen de paiement|Zahlungsart|Metodo di pagamento|支付方式|Способ оплаты|भुगतान विधि|支払方法|결제 수단
+Observações|Notes|Remarques|Anmerkungen|Note|备注|Примечания|टिप्पणियाँ|備考|비고
+Cliente|Customer|Client|Kunde|Cliente|客户|Клиент|ग्राहक|顧客|고객
+Fornecedor|Supplier|Fournisseur|Lieferant|Fornitore|供应商|Поставщик|आपूर्तिकर्ता|仕入先|공급업체
+Insumo|Material|Matière première|Rohstoff|Materia prima|原材料|Материал|सामग्री|原材料|원재료
+Produto ou base|Product or base|Produit ou base|Produkt oder Basis|Prodotto o base|产品或半成品|Продукт или основа|उत्पाद या आधार|商品またはベース|제품 또는 베이스
+Equipamento|Equipment item|Équipement|Gerät|Attrezzatura|设备|Единица оборудования|उपकरण|設備|설비
+Compra|Purchase|Achat|Einkauf|Acquisto|采购|Закупка|खरीद|仕入|구매
+Pedido|Order|Commande|Auftrag|Ordine|订单|Заказ|ऑर्डर|注文|주문
+Pedidos|Orders|Commandes|Aufträge|Ordini|订单|Заказы|ऑर्डर|注文一覧|주문 목록
+Ficha técnica|Recipe specification|Fiche technique|Rezeptur|Scheda tecnica|配方卡|Технологическая карта|उत्पादन विधि|レシピ仕様書|레시피 명세
+Ficha|Recipe|Fiche|Rezept|Ricetta|配方|Рецептура|विधि|レシピ|레시피
+Ordem de produção|Production order|Ordre de fabrication|Produktionsauftrag|Ordine di produzione|生产工单|Производственный заказ|उत्पादन आदेश|製造指図|생산 지시
+Concluir produção|Complete production|Terminer la production|Produktion abschließen|Completa produzione|完成生产|Завершить производство|उत्पादन पूरा करें|製造完了|생산 완료
+Entregar|Deliver|Livrer|Liefern|Consegna|交付|Отгрузить|डिलीवर करें|納品する|납품
+Liquidar conta|Settle bill|Régler un compte|Posten ausgleichen|Salda conto|结算账款|Оплатить счёт|खाता निपटाएँ|入出金を登録|계정 결제
+Venda avulsa|Direct sale|Vente directe|Direktverkauf|Vendita diretta|直接销售|Прямая продажа|सीधी बिक्री|直接販売|직접 판매
+Lote|Batch|Lot|Charge|Lotto|批次|Партия|बैच|ロット|로트
+Data planejada|Planned date|Date prévue|Plandatum|Data prevista|计划日期|Плановая дата|नियोजित तिथि|予定日|예정일
+Prioridade|Priority|Priorité|Priorität|Priorità|优先级|Приоритет|प्राथमिकता|優先度|우선순위
+Normal|Normal|Normale|Normal|Normale|普通|Обычный|सामान्य|通常|보통
+Alta|High|Haute|Hoch|Alta|高|Высокий|उच्च|高|높음
+Baixa|Low|Basse|Niedrig|Bassa|低|Низкий|कम|低|낮음
+Clientes|Customers|Clients|Kunden|Clienti|客户|Клиенты|ग्राहक|顧客一覧|고객 목록
+Fornecedores|Suppliers|Fournisseurs|Lieferanten|Fornitori|供应商|Поставщики|आपूर्तिकर्ता|仕入先一覧|공급업체 목록
+Compras|Purchases|Achats|Einkäufe|Acquisti|采购记录|Закупки|खरीदारी|仕入一覧|구매 내역
+Produtos|Products|Produits|Produkte|Prodotti|产品|Продукты|उत्पाद|商品一覧|제품 목록
+Fichas|Recipes|Fiches techniques|Rezepturen|Schede tecniche|配方|Рецептуры|विधियाँ|レシピ一覧|레시피 목록
+Composição|Ingredients|Composition|Zusammensetzung|Composizione|配料组成|Состав|घटक|配合|배합
+Etapas|Steps|Étapes|Arbeitsschritte|Fasi|工序|Этапы|चरण|工程|공정
+Histórico de preços|Price history|Historique des prix|Preisentwicklung|Storico prezzi|价格历史|История цен|मूल्य इतिहास|価格履歴|가격 이력
+Gráfico de preços|Price chart|Graphique des prix|Preisdiagramm|Grafico prezzi|价格图表|График цен|मूल्य चार्ट|価格グラフ|가격 차트
+Vínculos de fornecimento|Supplier links|Liens fournisseurs|Lieferbeziehungen|Collegamenti fornitori|供应关系|Связи с поставщиками|आपूर्ति संबंध|仕入先との関連|공급 관계
+Movimento de insumo|Material movement|Mouvement de matière|Rohstoffbewegung|Movimento materia prima|原料变动|Движение сырья|सामग्री संचलन|原材料の入出庫|원재료 수불
+Movimento de produto|Product movement|Mouvement de produit|Produktbewegung|Movimento prodotto|产品变动|Движение продукции|उत्पाद संचलन|商品の入出庫|제품 수불
+Escalonar e custear|Scale and cost recipe|Ajuster et chiffrer la recette|Rezept skalieren und kalkulieren|Ridimensiona e calcola costi|调整配方并核算成本|Масштабировать и рассчитать себестоимость|मात्रा और लागत निकालें|配合量・原価を計算|배합량 및 원가 계산
+Comparar fichas|Compare recipes|Comparer les fiches|Rezepte vergleichen|Confronta ricette|比较配方|Сравнить рецептуры|विधियों की तुलना|レシピを比較|레시피 비교
+Precificar|Calculate price|Calculer le prix|Preis berechnen|Calcola prezzo|计算定价|Рассчитать цену|मूल्य निर्धारित करें|価格を計算|가격 산정
+Arquivar ficha|Archive recipe|Archiver la fiche|Rezept archivieren|Archivia scheda|归档配方|Архивировать рецептуру|विधि संग्रहित करें|レシピを保管|레시피 보관
+Saldo de insumos|Material balances|Stocks de matières|Rohstoffbestände|Giacenze materie prime|原料结存|Остатки сырья|सामग्री शेष|原材料残高|원재료 잔량
+Lotes de insumos|Material batches|Lots de matières|Rohstoffchargen|Lotti materie prime|原料批次|Партии сырья|सामग्री बैच|原材料ロット|원재료 로트
+Lotes acabados|Finished batches|Lots de produits finis|Fertigwarenchargen|Lotti finiti|成品批次|Партии продукции|तैयार बैच|完成品ロット|완제품 로트
+Reservas|Reservations|Réservations|Reservierungen|Prenotazioni|预留库存|Резервы|आरक्षण|引当一覧|예약 재고
+Reservar|Reserve stock|Réserver le stock|Bestand reservieren|Prenota scorte|预留库存|Зарезервировать|भंडार आरक्षित करें|在庫を引当|재고 예약
+Ordens|Production orders|Ordres de fabrication|Produktionsaufträge|Ordini di produzione|生产工单|Производственные заказы|उत्पादन आदेश|製造指図一覧|생산 지시 목록
+Programar etapa|Schedule step|Planifier une étape|Schritt einplanen|Pianifica fase|安排工序|Запланировать этап|चरण निर्धारित करें|工程の予定を登録|공정 일정 등록
+Situação da OP|Production order status|Statut de fabrication|Produktionsauftragsstatus|Stato ordine di produzione|生产工单状态|Статус производства|उत्पादन आदेश की स्थिति|製造指図の状態|생산 지시 상태
+Calendário|Calendar|Calendrier|Kalender|Calendario|日历|Календарь|कैलेंडर|カレンダー|달력
+Desvios da produção|Production variances|Écarts de production|Produktionsabweichungen|Scostamenti di produzione|生产差异|Отклонения производства|उत्पादन विचलन|製造差異|생산 편차
+Apontamentos|Time entries|Relevés de temps|Zeiterfassung|Registrazioni tempi|工时记录|Учёт времени|समय प्रविष्टियाँ|工数記録|시간 기록
+Itens dos pedidos|Order items|Articles commandés|Auftragspositionen|Righe ordine|订单明细|Позиции заказов|ऑर्डर सामग्री|注文明細|주문 항목
+Renomear conta a pagar|Rename payable|Renommer une dette|Verbindlichkeit umbenennen|Rinomina debito|重命名应付账款|Переименовать счёт к оплате|देय खाते का नाम बदलें|買掛明細の名称変更|지급 계정 이름 변경
+Situação do pedido|Order status|Statut de la commande|Auftragsstatus|Stato ordine|订单状态|Статус заказа|ऑर्डर की स्थिति|注文状態|주문 상태
+Cancelar ou devolver|Cancel or return|Annuler ou retourner|Stornieren oder zurückgeben|Annulla o rendi|取消或退货|Отменить или вернуть|रद्द या वापस करें|取消・返品|취소 또는 반품
+Histórico de clientes|Customer history|Historique clients|Kundenhistorie|Storico clienti|客户历史|История клиентов|ग्राहक इतिहास|顧客履歴|고객 이력
+Depreciação|Depreciation|Amortissement|Abschreibung|Ammortamento|折旧|Амортизация|मूल्यह्रास|減価償却|감가상각
+Extrato|Account statement|Relevé de compte|Kontoauszug|Estratto conto|流水明细|Выписка|खाता विवरण|入出金明細|거래 명세
+Livro gerencial|Management ledger|Grand livre de gestion|Betriebsbuch|Libro gestionale|管理账簿|Управленческий регистр|प्रबंधन बही|管理元帳|관리 원장
+DRE e indicadores|Income statement and indicators|Compte de résultat et indicateurs|GuV und Kennzahlen|Conto economico e indicatori|损益表与指标|Отчёт о прибыли и показатели|आय विवरण और संकेतक|損益計算書と指標|손익계산서 및 지표
+Caixa previsto|Cash forecast|Prévisions de trésorerie|Liquiditätsprognose|Previsione di cassa|现金预测|Прогноз денежных средств|नकदी पूर्वानुमान|資金繰り予測|현금 예측
+Recorrências|Recurring entries|Opérations récurrentes|Wiederkehrende Buchungen|Registrazioni ricorrenti|周期性记录|Регулярные операции|आवर्ती प्रविष्टियाँ|定期取引|반복 거래
+Fechamentos|Period closings|Clôtures|Periodenabschlüsse|Chiusure|结账记录|Закрытия периодов|अवधि समापन|締め処理|마감 내역
+Comprovantes|Receipts|Justificatifs|Belege|Giustificativi|凭证|Подтверждения|रसीदें|証憑|증빙
+Lançamento|Ledger entry|Écriture|Buchung|Registrazione|记账|Проводка|बही प्रविष्टि|仕訳|전표
+Transferência|Transfer|Virement|Umbuchung|Trasferimento|转账|Перевод|स्थानांतरण|振替|이체
+Estornar liquidação|Reverse settlement|Annuler le règlement|Zahlung stornieren|Storna pagamento|冲销结算|Сторнировать оплату|निपटान उलटें|決済取消|결제 취소
+Despesa recorrente|Recurring expense|Dépense récurrente|Wiederkehrende Ausgabe|Spesa ricorrente|经常性支出|Регулярный расход|आवर्ती खर्च|定期費用|정기 비용
+Gerar competência|Post accrual|Comptabiliser la période|Periodenbuchung erstellen|Registra competenza|生成期间账项|Начислить за период|अवधि प्रविष्टि बनाएँ|期間計上|기간 비용 계상
+Fechar mês|Close month|Clôturer le mois|Monat abschließen|Chiudi mese|月结|Закрыть месяц|माह बंद करें|月次締め|월 마감
+Reabrir mês|Reopen month|Rouvrir le mois|Monat wieder öffnen|Riapri mese|重新打开月份|Открыть месяц|माह फिर खोलें|月次締めを解除|월 마감 해제
+Salvar comprovante|Save receipt|Enregistrer le justificatif|Beleg speichern|Salva giustificativo|保存凭证|Сохранить подтверждение|रसीद सहेजें|証憑を保存|증빙 저장
+Estornar lançamento|Reverse entry|Contrepasser l’écriture|Buchung stornieren|Storna registrazione|冲销分录|Сторнировать проводку|प्रविष्टि उलटें|仕訳を取り消す|전표 취소
+Resultado por produto|Profit by product|Résultat par produit|Ergebnis je Produkt|Risultato per prodotto|按产品统计利润|Результат по продукту|उत्पादवार परिणाम|商品別損益|제품별 손익
+Produtos vendidos|Products sold|Produits vendus|Verkaufte Produkte|Prodotti venduti|已售产品|Проданные продукты|बिके उत्पाद|販売済み商品|판매 제품
+Conciliação de estoques|Inventory reconciliation|Rapprochement des stocks|Bestandsabgleich|Riconciliazione scorte|库存核对|Сверка запасов|भंडार मिलान|在庫照合|재고 대사
+Margem por lote|Margin by batch|Marge par lot|Marge je Charge|Margine per lotto|各批次利润率|Маржа по партиям|बैचवार मार्जिन|ロット別利益|로트별 마진
+Uso de recursos|Resource use|Utilisation des ressources|Ressourcennutzung|Utilizzo risorse|资源使用|Использование ресурсов|संसाधन उपयोग|資源利用|자원 사용
+Resultado por categoria|Profit by category|Résultat par catégorie|Ergebnis je Kategorie|Risultato per categoria|各类别利润|Результат по категории|श्रेणीवार परिणाम|分類別損益|분류별 손익
+Contribuição por recurso|Contribution by resource|Contribution par ressource|Deckungsbeitrag je Ressource|Contribuzione per risorsa|各资源贡献|Вклад по ресурсу|संसाधनवार योगदान|資源別貢献利益|자원별 공헌이익
+Cenário|Scenario|Scénario|Szenario|Scenario|场景|Сценарий|परिदृश्य|シナリオ|시나리오
+Cenários|Scenarios|Scénarios|Szenarien|Scenari|场景列表|Сценарии|परिदृश्य|シナリオ一覧|시나리오 목록
+Detalhar cenário|Scenario details|Détails du scénario|Szenariodetails|Dettagli scenario|场景详情|Подробности сценария|परिदृश्य विवरण|シナリオ詳細|시나리오 상세
+Exportar|Export|Exporter|Exportieren|Esporta|导出|Экспорт|निर्यात करें|エクスポート|내보내기
+Auditoria|Audit log|Journal d’audit|Prüfprotokoll|Registro di controllo|审计日志|Журнал аудита|ऑडिट लॉग|監査ログ|감사 로그
+Taxas do proprietário|Owner’s hourly rates|Tarifs du propriétaire|Stundensätze des Inhabers|Tariffe del titolare|业主小时费率|Ставки владельца|मालिक की घंटेवार दरें|事業主の時間単価|사업주 시간 요율
+Itens|Items|Articles|Positionen|Articoli|明细|Позиции|मदें|明細|항목
+Descrição|Description|Description|Beschreibung|Descrizione|说明|Описание|विवरण|説明|설명
+Local|Location|Emplacement|Ort|Ubicazione|位置|Место|स्थान|場所|위치
+Mínimo|Minimum stock|Stock minimum|Mindestbestand|Scorta minima|最低库存|Минимальный запас|न्यूनतम भंडार|最低在庫|최소 재고
+Endereço|Address|Adresse|Adresse|Indirizzo|地址|Адрес|पता|住所|주소
+Contato|Contact|Contact|Kontakt|Contatto|联系方式|Контакт|संपर्क|連絡先|연락처
+Título|Bill|Pièce à régler|Offener Posten|Partita|账单|Счёт|बिल|請求明細|청구 항목
+Modelo|Model|Modèle|Modell|Modello|型号|Модель|मॉडल|型式|모델
+Origem do consumo|Consumption data source|Source de la consommation|Quelle der Verbrauchsdaten|Fonte del consumo|能耗数据来源|Источник данных о расходе|खपत डेटा स्रोत|消費量の出典|소비량 출처
+Critério|Calculation basis|Base de calcul|Berechnungsgrundlage|Criterio di calcolo|计算依据|Основа расчёта|गणना आधार|計算基準|계산 기준
+Por hora|Per hour|Par heure|Je Stunde|Per ora|每小时|За час|प्रति घंटा|時間あたり|시간당
+Por lote|Per batch|Par lot|Je Charge|Per lotto|每批次|За партию|प्रति बैच|ロットあたり|로트당
+Aquisição|Acquisition|Acquisition|Anschaffung|Acquisizione|购置|Приобретение|अधिग्रहण|取得|취득
+Valor do ativo|Asset value|Valeur de l’actif|Anlagenwert|Valore del bene|资产价值|Стоимость актива|परिसंपत्ति मूल्य|資産価額|자산 가치
+Valor residual|Residual value|Valeur résiduelle|Restwert|Valore residuo|残值|Остаточная стоимость|अवशिष्ट मूल्य|残存価額|잔존 가치
+Vida útil (meses)|Useful life (months)|Durée de vie (mois)|Nutzungsdauer (Monate)|Vita utile (mesi)|使用寿命（月）|Срок службы (мес.)|उपयोगी जीवन (महीने)|耐用期間（月）|내용연수(개월)
+Gerar investimento|Record investment|Enregistrer l’investissement|Investition buchen|Registra investimento|登记投资|Отразить инвестицию|निवेश दर्ज करें|投資を計上|투자 기록
+Não informado|Unspecified|Non renseigné|Nicht angegeben|Non indicato|未填写|Не указано|निर्दिष्ट नहीं|未入力|미입력
+Estimado|Estimated|Estimé|Geschätzt|Stimato|估算|Оценка|अनुमानित|推定|추정
+Medido|Measured|Mesuré|Gemessen|Misurato|实测|Измерено|मापा गया|実測|실측
+Conservação|Storage conditions|Conservation|Lagerbedingungen|Conservazione|储存条件|Условия хранения|भंडारण की शर्तें|保存条件|보관 조건
+Critério de validade|Shelf life basis|Critère de péremption|Grundlage der Haltbarkeit|Criterio di scadenza|保质期依据|Основание срока годности|समाप्ति का आधार|期限の設定根拠|유통기한 근거
+Peso líquido (g)|Net weight (g)|Poids net (g)|Nettogewicht (g)|Peso netto (g)|净重 (g)|Масса нетто (г)|शुद्ध भार (g)|正味重量 (g)|순중량(g)
+Unidades por embalagem|Units per pack|Unités par emballage|Einheiten je Packung|Unità per confezione|每包单位数|Единиц в упаковке|प्रति पैक इकाइयाँ|包装あたりの個数|포장당 수량
+Estocável|Stock item|Stockable|Lagerfähig|Stoccabile|库存品|Складской|भंडारण योग्य|在庫品|재고품
+Encomenda|Made to order|Sur commande|Auftragsfertigung|Su ordinazione|按单生产|На заказ|ऑर्डर पर निर्मित|受注生産|주문 생산
+Base|Base|Base|Basis|Base|半成品|Основа|आधार|ベース|베이스
+Lote acabado|Finished batch|Lot fini|Fertigwarencharge|Lotto finito|成品批次|Партия продукции|तैयार बैच|完成品ロット|완제품 로트
+Lote de insumo|Material batch|Lot de matière|Rohstoffcharge|Lotto materia prima|原料批次|Партия сырья|सामग्री बैच|原材料ロット|원재료 로트
+Rendimento|Recipe yield|Rendement|Rezeptausbeute|Resa|配方产量|Выход по рецептуре|विधि की उपज|レシピ歩留まり|레시피 수율
+Rendimento real|Actual yield|Rendement réel|Tatsächliche Ausbeute|Resa effettiva|实际产量|Фактический выход|वास्तविक उपज|実際の生産量|실제 생산량
+Capacidade da fornada|Batch capacity|Capacité par fournée|Chargengröße|Capacità per infornata|每炉容量|Вместимость партии|प्रति बैच क्षमता|1回の仕込量|배치 용량
+Carga do recurso|Scheduled load|Charge planifiée|Eingeplante Last|Carico pianificato|计划负载|Плановая нагрузка|निर्धारित भार|予定負荷|예정 부하
+Capacidade do freezer (posições)|Freezer capacity (slots)|Capacité du congélateur (places)|Gefrierkapazität (Plätze)|Capacità congelatore (posti)|冷冻容量（位）|Вместимость морозильника (места)|फ्रीज़र क्षमता (स्थान)|冷凍庫容量（区画）|냉동고 용량(칸)
+Pesquisar no manual|Search the guide|Rechercher dans le guide|Handbuch durchsuchen|Cerca nel manuale|搜索手册|Поиск по руководству|पुस्तिका में खोजें|ガイドを検索|설명서 검색
+Escolha uma opção ou digite outro valor.|Choose a suggestion or enter your own.|Choisissez une suggestion ou saisissez une valeur.|Vorschlag wählen oder eigenen Wert eingeben.|Scegli un suggerimento o inserisci un valore.|选择建议或自定义输入。|Выберите вариант или введите своё значение.|सुझाव चुनें या अपना मान लिखें।|候補を選ぶか直接入力してください。|추천값을 선택하거나 직접 입력하세요.
+Os valores existentes manterão o mesmo número na nova moeda. Continuar sem conversão cambial?|Existing amounts will keep their numeric value in the new currency. Continue without conversion?|Les montants conserveront leur valeur numérique dans la nouvelle devise. Continuer sans conversion ?|Bisherige Beträge behalten ihren Zahlenwert in der neuen Währung. Ohne Umrechnung fortfahren?|Gli importi manterranno lo stesso valore numerico nella nuova valuta. Continuare senza conversione?|现有金额的数字将保持不变。是否在不换算的情况下更改币种？|Числа останутся прежними в новой валюте. Продолжить без пересчёта?|नई मुद्रा में पुरानी राशियों के अंक वही रहेंगे। बिना रूपांतरण जारी रखें?|金額は換算せず通貨表示を変更します。続けますか？|기존 금액의 숫자는 유지됩니다. 환산 없이 통화를 변경할까요?
+Inativar|Deactivate|Désactiver|Deaktivieren|Disattiva|停用|Деактивировать|निष्क्रिय करें|無効化|비활성화
+Excluir|Delete|Supprimer|Löschen|Elimina|删除|Удалить|मिटाएँ|削除|삭제
+Mostrar todas|Show all|Tout afficher|Alle anzeigen|Mostra tutto|全部显示|Показать все|सभी दिखाएँ|すべて表示|모두 표시
+Recolher menu|Collapse menu|Réduire le menu|Menü einklappen|Comprimi menu|收起菜单|Свернуть меню|मेनू समेटें|メニューを閉じる|메뉴 접기
+Mostrar menu|Show menu|Afficher le menu|Menü anzeigen|Mostra menu|显示菜单|Показать меню|मेनू दिखाएँ|メニューを表示|메뉴 표시
+Cartão de crédito|Credit card|Carte de crédit|Kreditkarte|Carta di credito|信用卡|Кредитная карта|क्रेडिट कार्ड|クレジットカード|신용카드
+Cartão de débito|Debit card|Carte de débit|Debitkarte|Carta di debito|借记卡|Дебетовая карта|डेबिट कार्ड|デビットカード|체크카드
+Dinheiro|Cash|Espèces|Bargeld|Contanti|现金|Наличные|नकद|現金|현금
+Transferência bancária|Bank transfer|Virement bancaire|Überweisung|Bonifico bancario|银行转账|Банковский перевод|बैंक हस्तांतरण|銀行振込|계좌 이체
+Caixa|Cash till|Caisse|Kasse|Cassa|钱箱|Касса|नकदी पेटी|現金出納|현금 출납
+Banco|Bank|Banque|Bank|Banca|银行|Банк|बैंक|銀行|은행
+Carteira digital|Digital wallet|Portefeuille numérique|Digitales Wallet|Portafoglio digitale|电子钱包|Электронный кошелёк|डिजिटल वॉलेट|電子ウォレット|전자 지갑
+Preço|Price|Prix|Preis|Prezzo|价格|Цена|मूल्य|価格|가격
+Saldo|Balance|Solde|Saldo|Saldo|余额|Остаток|शेष|残高|잔액
+Preço base|Base price|Prix de base|Basispreis|Prezzo base|基础价格|Базовая цена|आधार मूल्य|基準価格|기준 가격
+Desconto|Discount|Remise|Rabatt|Sconto|折扣|Скидка|छूट|割引|할인
+Desconto %|Discount %|Remise %|Rabatt %|Sconto %|折扣 %|Скидка %|छूट %|割引率 %|할인율 %
+Desconto geral|Order discount|Remise globale|Gesamtrabatt|Sconto totale|订单折扣|Общая скидка|कुल छूट|全体値引|전체 할인
+Frete|Freight|Frais de port|Fracht|Trasporto|运费|Доставка|मालभाड़ा|運賃|운임
+Taxas|Fees|Frais|Gebühren|Spese|费用|Сборы|शुल्क|手数料|수수료
+bandejas|trays|plaques|Bleche|teglie|托盘|противни|ट्रे|トレー|트레이
+posições|slots|places|Plätze|posti|位|места|स्थान|区画|칸
+un|units|unités|Stk.|pz|个|шт.|इकाई|個|개
+Compra em|Purchase date|Date d’achat|Einkaufsdatum|Data di acquisto|采购日期|Дата покупки|खरीद की तारीख|購入日|구매일
+Embalagem comercial|Purchase packaging|Conditionnement commercial|Handelsverpackung|Confezione commerciale|采购包装|Товарная упаковка|व्यावसायिक पैकिंग|購入時の包装|구매 포장
+Quantidade comercial|Number of packs|Nombre de colis|Anzahl der Packungen|Numero di confezioni|包装数量|Количество упаковок|पैकों की संख्या|包装数|포장 수량
+Conteúdo por embalagem|Contents per pack|Contenu par emballage|Inhalt je Packung|Contenuto per confezione|每包净含量|Содержимое упаковки|प्रति पैक सामग्री|包装あたり内容量|포장당 내용량
+Unidade do conteúdo|Content unit|Unité du contenu|Inhaltseinheit|Unità del contenuto|内容物单位|Единица содержимого|सामग्री की इकाई|内容量単位|내용량 단위
+Densidade g/ml|Density (g/ml)|Densité (g/ml)|Dichte (g/ml)|Densità (g/ml)|密度 (g/ml)|Плотность (г/мл)|घनत्व (g/ml)|密度 (g/ml)|밀도(g/ml)
+Nome da conta a pagar|Payable name|Libellé de la dette|Bezeichnung der Verbindlichkeit|Nome del debito|应付款名称|Название счёта к оплате|देय खाते का नाम|買掛明細名|미지급금 이름
+Vencimento financeiro|Payment due date|Date d’échéance|Fälligkeit|Scadenza pagamento|付款到期日|Срок платежа|भुगतान की नियत तिथि|支払期日|결제 기한
+Pago agora|Paid now|Payé maintenant|Jetzt bezahlt|Pagato ora|现付|Оплачено сейчас|अभी भुगतान|支払済額|즉시 지급액
+Validade|Expiration date|Date de péremption|Haltbarkeitsdatum|Scadenza|有效期|Срок годности|समाप्ति तिथि|使用期限|유통기한
+Sinal|Deposit received|Acompte reçu|Erhaltene Anzahlung|Acconto ricevuto|已收订金|Полученный аванс|प्राप्त अग्रिम|受取前金|받은 계약금
+Data prometida|Promised date|Date promise|Zugesagter Termin|Data promessa|承诺日期|Обещанная дата|निर्धारित डिलीवरी तिथि|納期|납기
+Modalidade|Fulfillment method|Mode de livraison|Lieferart|Modalità di consegna|交付方式|Способ получения|वितरण प्रकार|受渡方法|수령 방법
+Situação inicial|Initial status|Statut initial|Anfangsstatus|Stato iniziale|初始状态|Начальный статус|प्रारंभिक स्थिति|初期状態|초기 상태
+Custo de entrega|Delivery cost|Coût de livraison|Lieferkosten|Costo di consegna|配送成本|Стоимость доставки|डिलीवरी लागत|配送料|배송비
+Taxa %|Fee %|Frais %|Gebühr %|Commissione %|手续费 %|Сбор %|शुल्क %|手数料率 %|수수료율 %
+Tributo %|Tax %|Taxe %|Steuer %|Imposta %|税率 %|Налог %|कर %|税率 %|세율 %
+Retirada|Pickup / withdrawal|Retrait|Abholung / Entnahme|Ritiro|自提或提取|Самовывоз / изъятие|उठाव / निकासी|引取・引出|수령·인출
+Entrega|Delivery|Livraison|Lieferung|Consegna|配送|Доставка|डिलीवरी|配送|배송
+Confirmado|Confirmed|Confirmé|Bestätigt|Confermato|已确认|Подтверждён|पुष्ट|確定|확정
+Orçamento|Quotation|Devis|Angebot|Preventivo|报价|Предложение|कोटेशन|見積|견적
+Pronto|Ready|Prêt|Bereit|Pronto|就绪|Готов|तैयार|準備完了|준비 완료
+Em produção|In production|En production|In Produktion|In produzione|生产中|В производстве|उत्पादन में|製造中|생산 중
+Situação|Status|Statut|Status|Stato|状态|Статус|स्थिति|状態|상태
+Estado|State|État|Zustand|Stato|状态|Состояние|अवस्था|状態|상태
+Ativa|Active|Active|Aktiv|Attiva|已启用|Активна|सक्रिय|有効|활성
+Rascunho|Draft|Brouillon|Entwurf|Bozza|草稿|Черновик|मसौदा|下書き|초안
+Copiar versão|Copy version|Copier la version|Version kopieren|Copia versione|复制版本|Копировать версию|संस्करण कॉपी करें|版をコピー|버전 복사
+Massa bruta (g)|Gross weight (g)|Masse brute (g)|Bruttomasse (g)|Massa lorda (g)|总重 (g)|Масса брутто (г)|सकल भार (g)|総重量 (g)|총중량(g)
+Ordem|Production order|Ordre|Auftrag|Ordine|工单|Производственный заказ|आदेश|製造指図|생산 지시
+Etapa|Step|Étape|Schritt|Fase|工序|Этап|चरण|工程|공정
+Número da etapa|Step number|Numéro d’étape|Schrittnummer|Numero fase|工序编号|Номер этапа|चरण संख्या|工程番号|공정 번호
+Hora inicial|Start time|Heure de début|Startzeit|Ora di inizio|开始时间|Время начала|आरंभ समय|開始時刻|시작 시각
+Aceitar conflito|Accept conflict|Accepter le conflit|Konflikt akzeptieren|Accetta conflitto|接受冲突|Допустить конфликт|टकराव स्वीकारें|競合を許可|충돌 허용
+Custo direto adicional|Additional direct cost|Coût direct supplémentaire|Zusätzliche Einzelkosten|Costo diretto aggiuntivo|额外直接成本|Дополнительные прямые затраты|अतिरिक्त प्रत्यक्ष लागत|追加直接費|추가 직접비
+Despesa de origem|Source expense|Dépense d’origine|Ursprüngliche Ausgabe|Spesa di origine|原始费用|Исходный расход|मूल खर्च|元の費用|원본 비용
+Fixo a apropriar|Fixed cost to allocate|Charge fixe à imputer|Zuzurechnende Fixkosten|Costo fisso da imputare|待分摊固定费用|Постоянные затраты к распределению|आवंटित स्थिर लागत|配賦する固定費|배부할 고정비
+Horas ativas|Active hours|Heures actives|Aktive Stunden|Ore attive|主动工时|Активные часы|सक्रिय घंटे|作業時間|작업 시간
+Horas passivas|Passive hours|Heures passives|Passive Stunden|Ore passive|等待工时|Часы ожидания|प्रतीक्षा घंटे|待機時間|대기 시간
+Item do pedido|Order line|Ligne de commande|Auftragsposition|Riga ordine|订单行|Позиция заказа|ऑर्डर मद|注文明細|주문 항목
+Ação|Action|Action|Aktion|Azione|操作|Действие|कार्रवाई|操作|작업
+Motivo|Reason|Motif|Grund|Motivo|原因|Причина|कारण|理由|사유
+Custo do ajuste|Adjustment cost|Coût de l’ajustement|Korrekturkosten|Costo rettifica|调整成本|Стоимость корректировки|समायोजन लागत|調整原価|조정 비용
+Valor da entrada|Inbound value|Valeur d’entrée|Zugangswert|Valore in entrata|入库金额|Стоимость поступления|आवक मूल्य|入庫金額|입고 금액
+Novo nome|New name|Nouveau nom|Neuer Name|Nuovo nome|新名称|Новое название|नया नाम|新しい名前|새 이름
+Liquidação|Settlement|Règlement|Zahlungsausgleich|Regolamento|结算|Оплата|निपटान|決済|결제
+Liquidado agora|Settled now|Réglé maintenant|Jetzt beglichen|Saldato ora|当前已结算|Погашено сейчас|अभी निपटाया|今回決済額|즉시 결제액
+Comprovante|Receipt|Justificatif|Beleg|Giustificativo|凭证|Подтверждение|रसीद|証憑|증빙
+Origem|Source|Origine|Herkunft|Origine|来源|Источник|स्रोत|元|출처
+Destino|Destination|Destination|Ziel|Destinazione|目标|Назначение|गंतव्य|振替先|대상
+Hora ativa|Active hourly rate|Tarif horaire actif|Satz je Arbeitsstunde|Tariffa oraria attiva|主动工时费率|Ставка активного часа|सक्रिय घंटे की दर|作業時間単価|작업 시간 요율
+Hora passiva|Waiting hourly rate|Tarif horaire d’attente|Satz je Wartestunde|Tariffa oraria di attesa|等待工时费率|Ставка часа ожидания|प्रतीक्षा घंटे की दर|待機時間単価|대기 시간 요율
+Vigência|Effective date|Date d’effet|Gültig ab|Decorrenza|生效日期|Дата вступления в силу|प्रभावी तिथि|適用開始日|적용일
+Dia da semana|Weekday|Jour de semaine|Wochentag|Giorno della settimana|星期|День недели|सप्ताह का दिन|曜日|요일
+Exceção|Exception date|Date d’exception|Ausnahmedatum|Data eccezione|例外日期|Дата исключения|अपवाद तिथि|例外日|예외 일자
+Início|Start|Début|Beginn|Inizio|开始|Начало|आरंभ|開始|시작
+Fim|End|Fin|Ende|Fine|结束|Конец|अंत|終了|종료
+Dia de vencimento|Due day|Jour d’échéance|Fälligkeitstag|Giorno di scadenza|到期日|День платежа|नियत दिन|期日|납기일
+Recorrência|Recurring entry|Récurrence|Wiederkehrende Buchung|Ricorrenza|周期记录|Регулярная операция|आवर्ती प्रविष्टि|定期取引|반복 거래
+Mês|Month|Mois|Monat|Mese|月份|Месяц|माह|月|월
+Nome do negócio|Business name|Nom de l’entreprise|Firmenname|Nome attività|企业名称|Название предприятия|व्यवसाय का नाम|事業名|사업체 이름
+Tema|Theme|Thème|Farbschema|Tema|主题|Тема|थीम|テーマ|테마
+Destaque HEX|Accent color (HEX)|Couleur d’accent (HEX)|Akzentfarbe (HEX)|Colore accento (HEX)|强调色 (HEX)|Цвет акцента (HEX)|प्रमुख रंग (HEX)|アクセント色 (HEX)|강조색(HEX)
+Fuso horário|Time zone|Fuseau horaire|Zeitzone|Fuso orario|时区|Часовой пояс|समय क्षेत्र|タイムゾーン|시간대
+Dias de alerta|Alert lead time (days)|Délai d’alerte (jours)|Vorwarnzeit (Tage)|Preavviso (giorni)|提前提醒天数|Дней до предупреждения|चेतावनी अवधि (दिन)|警告日数|사전 경고 일수
+Intervalo de backup (dias)|Backup interval (days)|Intervalle de sauvegarde (jours)|Sicherungsintervall (Tage)|Intervallo backup (giorni)|备份间隔（天）|Интервал копирования (дни)|बैकअप अंतराल (दिन)|バックアップ間隔（日）|백업 간격(일)
+Backups mantidos|Backups retained|Sauvegardes conservées|Aufbewahrte Sicherungen|Backup conservati|保留备份数|Хранимые копии|रखे गए बैकअप|保持するバックアップ数|보관 백업 수
+Separador CSV|CSV separator|Séparateur CSV|CSV-Trennzeichen|Separatore CSV|CSV 分隔符|Разделитель CSV|CSV विभाजक|CSV 区切り文字|CSV 구분자
+Claro|Light|Clair|Hell|Chiaro|浅色|Светлая|हल्का|ライト|밝게
+Escuro|Dark|Sombre|Dunkel|Scuro|深色|Тёмная|गहरा|ダーク|어둡게
+Margem-alvo %|Target margin %|Marge cible %|Zielmarge %|Margine obiettivo %|目标利润率 %|Целевая маржа %|लक्षित मार्जिन %|目標利益率 %|목표 이익률 %
+Markup %|Markup %|Majoration %|Aufschlag %|Ricarico %|加价率 %|Наценка %|मूल्यवृद्धि %|上乗せ率 %|가산율 %
+Deduções %|Deductions %|Déductions %|Abzüge %|Deduzioni %|扣减率 %|Вычеты %|कटौती %|控除率 %|공제율 %
+Variável por unidade|Variable cost per unit|Coût variable unitaire|Variable Stückkosten|Costo variabile unitario|单位变动成本|Переменные затраты на единицу|प्रति इकाई परिवर्ती लागत|単位変動費|단위당 변동비
+Fixo do período|Period fixed costs|Charges fixes de la période|Fixkosten des Zeitraums|Costi fissi del periodo|期间固定成本|Постоянные затраты периода|अवधि की स्थिर लागत|期間固定費|기간 고정비
+Meta de lucro|Profit target|Objectif de bénéfice|Gewinnziel|Obiettivo di utile|利润目标|Целевая прибыль|लाभ लक्ष्य|利益目標|목표 이익
+Energia por fornada|Energy cost per oven batch|Coût énergétique par fournée|Energiekosten je Backcharge|Costo energia per infornata|每炉能源成本|Стоимость энергии на выпечку|प्रति खेप ऊर्जा लागत|焼成1回あたりの光熱費|굽기 1회당 에너지 비용
+Cenário de referência|Reference scenario|Scénario de référence|Referenzszenario|Scenario di riferimento|参考场景|Базовый сценарий|संदर्भ परिदृश्य|参照シナリオ|참조 시나리오
+Horizonte (dias)|Time horizon (days)|Horizon (jours)|Zeithorizont (Tage)|Orizzonte (giorni)|预测期（天）|Горизонт (дни)|समयावधि (दिन)|対象期間（日）|예측 기간(일)
+Investimento inicial|Initial investment|Investissement initial|Anfangsinvestition|Investimento iniziale|初始投资|Начальные инвестиции|प्रारंभिक निवेश|初期投資|초기 투자
+Capital de giro|Working capital|Fonds de roulement|Betriebskapital|Capitale circolante|营运资金|Оборотный капитал|कार्यशील पूँजी|運転資金|운전자본
+Horas disponíveis|Available hours|Heures disponibles|Verfügbare Stunden|Ore disponibili|可用工时|Доступные часы|उपलब्ध घंटे|利用可能時間|가용 시간
+Prazo a receber (dias)|Collection term (days)|Délai d’encaissement (jours)|Zahlungsziel Kunden (Tage)|Termine d’incasso (giorni)|应收账期（天）|Срок получения (дни)|प्राप्य अवधि (दिन)|回収期間（日）|회수 기간(일)
+Prazo a pagar (dias)|Payment term (days)|Délai de règlement (jours)|Zahlungsziel Lieferanten (Tage)|Termine di pagamento (giorni)|应付账期（天）|Срок оплаты (дни)|देय अवधि (दिन)|支払期間（日）|지급 기간(일)
+Somar compromissos do snapshot|Include commitments from snapshot|Inclure les engagements de l’instantané|Verpflichtungen aus Momentaufnahme einbeziehen|Includi impegni dell’istantanea|纳入快照中的待结款项|Учесть обязательства из снимка|स्नैपशॉट के दायित्व शामिल करें|保存時点の債務を含める|스냅샷의 약정 포함
+Produto hipotético|Hypothetical product|Produit hypothétique|Hypothetisches Produkt|Prodotto ipotetico|假设产品|Условный продукт|काल्पनिक उत्पाद|仮想商品|가상 제품
+Custo base por unidade|Base unit cost|Coût unitaire de base|Basisstückkosten|Costo base unitario|单位基础成本|Базовая себестоимость единицы|प्रति इकाई आधार लागत|基準単価原価|기준 단위 원가
+Perda adicional %|Extra loss %|Perte supplémentaire %|Zusatzverlust %|Perdita aggiuntiva %|额外损耗 %|Доп. потери %|अतिरिक्त हानि %|追加損失率 %|추가 손실률 %
+Horas ativas por lote|Active hours per batch|Heures actives par lot|Arbeitsstunden je Charge|Ore attive per lotto|每批主动工时|Активные часы на партию|प्रति बैच सक्रिय घंटे|ロットあたり作業時間|로트당 작업 시간
+Horas passivas por lote|Waiting hours per batch|Heures d’attente par lot|Wartestunden je Charge|Ore di attesa per lotto|每批等待工时|Часы ожидания на партию|प्रति बैच प्रतीक्षा घंटे|ロットあたり待機時間|로트당 대기 시간
+Energia por lote|Energy cost per batch|Coût énergétique par lot|Energiekosten je Charge|Costo energia per lotto|每批能源成本|Стоимость энергии на партию|प्रति बैच ऊर्जा लागत|ロットあたりの光熱費|로트당 에너지 비용
+Capacidade por lote|Capacity per batch|Capacité par lot|Kapazität je Charge|Capacità per lotto|每批容量|Вместимость партии|प्रति बैच क्षमता|ロット容量|로트당 용량
+Perda %|Loss %|Perte %|Verlust %|Perdita %|损耗率 %|Потери %|हानि %|損失率 %|손실률 %
+Farinha|Flour|Farine|Mehl|Farina|面粉|Мука|आटा|小麦粉|밀가루
+Ativo (min)|Active time (min)|Temps actif (min)|Arbeitszeit (min)|Tempo attivo (min)|主动时间（分钟）|Активное время (мин)|सक्रिय समय (मिनट)|作業時間（分）|작업 시간(분)
+Passivo (min)|Waiting time (min)|Temps d’attente (min)|Wartezeit (min)|Tempo di attesa (min)|等待时间（分钟）|Ожидание (мин)|प्रतीक्षा समय (मिनट)|待機時間（分）|대기 시간(분)
+Temperatura °C|Temperature °C|Température °C|Temperatur °C|Temperatura °C|温度 °C|Температура °C|तापमान °C|温度 °C|온도 °C
+Depende da etapa|Preceding step|Étape préalable|Vorgängerschritt|Fase precedente|前置工序|Предыдущий этап|पूर्ववर्ती चरण|先行工程|선행 공정
+Fornecedores possíveis|Possible suppliers|Fournisseurs possibles|Mögliche Lieferanten|Possibili fornitori|可选供应商|Возможные поставщики|संभावित आपूर्तिकर्ता|仕入先候補|공급처 후보
+Limpar fornecedores|Clear linked suppliers|Effacer les fournisseurs liés|Lieferantenverknüpfungen löschen|Rimuovi fornitori collegati|清除关联供应商|Очистить связи с поставщиками|जुड़े आपूर्तिकर्ता हटाएँ|仕入先の関連を解除|연결된 공급처 지우기
+Ingrediente|Ingredient|Ingrédient|Zutat|Ingrediente|配料|Ингредиент|घटक|材料|재료
+Embalagem|Packaging|Emballage|Verpackung|Imballaggio|包装|Упаковка|पैकिंग|包装|포장
+Consumível|Consumable|Consommable|Verbrauchsmaterial|Materiale di consumo|耗材|Расходный материал|उपभोज्य|消耗品|소모품
+Consumo real|Actual consumption|Consommation réelle|Istverbrauch|Consumo effettivo|实际消耗|Фактический расход|वास्तविक खपत|実際消費量|실제 소비량
+Apontamentos de tempo|Time logs|Relevés horaires|Zeitprotokolle|Registrazioni orarie|工时记录|Записи времени|समय रिकॉर्ड|時間記録|시간 기록
+Variação por insumo|Change by material|Variation par matière|Änderung je Rohstoff|Variazione per materia prima|各原料变动|Изменение по сырью|सामग्रीवार बदलाव|原材料別変動|원재료별 변동
+Variação %|Change %|Variation %|Änderung %|Variazione %|变动率 %|Изменение %|बदलाव %|変動率 %|변동률 %
+Preço Δ %|Price change %|Variation du prix %|Preisänderung %|Variazione prezzo %|价格变动 %|Изменение цены %|मूल्य बदलाव %|価格変動率 %|가격 변동률 %
+Custo Δ %|Cost change %|Variation du coût %|Kostenänderung %|Variazione costo %|成本变动 %|Изменение затрат %|लागत बदलाव %|原価変動率 %|원가 변동률 %
+Calcular|Calculate|Calculer|Berechnen|Calcola|计算|Рассчитать|गणना करें|計算|계산
+Outra ficha|Other recipe|Autre fiche|Anderes Rezept|Altra ricetta|其他配方|Другая рецептура|दूसरी विधि|別のレシピ|다른 레시피
+Carga máxima simultânea, por exemplo 4 bandejas no forno ou 5 L na cuba.|Maximum simultaneous load, such as 4 oven trays or 5 L in a bowl.|Charge simultanée maximale, par exemple 4 plaques au four ou 5 L dans la cuve.|Maximale gleichzeitige Last, z. B. 4 Bleche im Ofen oder 5 L im Behälter.|Carico massimo simultaneo, ad esempio 4 teglie nel forno o 5 L nella vasca.|最大同时处理量，例如烤箱内 4 个托盘或容器内 5 L。|Максимальная загрузка за раз, например 4 противня в печи или 5 л в ёмкости.|एक बार में अधिकतम भार, जैसे ओवन में 4 ट्रे या बर्तन में 5 L।|同時に扱える最大量です。例：オーブン4枚、容器5 L。|동시에 처리할 최대 용량입니다. 예: 오븐 트레이 4개 또는 용기 5 L.
+Informe quanto deseja produzir do produto da ficha.|Enter how much of the selected product you want to produce.|Indiquez la quantité à fabriquer du produit de la fiche.|Geben Sie die gewünschte Produktionsmenge des Rezeptprodukts ein.|Indica quanto prodotto della ricetta vuoi realizzare.|输入所选配方对应产品的计划生产量。|Укажите, сколько продукта по выбранной рецептуре нужно изготовить.|चुनी हुई विधि से कितना उत्पाद बनाना है, दर्ज करें।|選んだレシピの商品をどのくらい作るか入力してください。|선택한 레시피 제품을 얼마나 생산할지 입력하세요.
+Use a unidade da ficha. Para um produto hipotético, conte unidades de venda.|Use the recipe unit. For a hypothetical product, count sale units.|Utilisez l’unité de la fiche. Pour un produit hypothétique, comptez les unités de vente.|Rezepteinheit verwenden. Bei einem hypothetischen Produkt Verkaufseinheiten zählen.|Usa l’unità della ricetta. Per un prodotto ipotetico conta le unità di vendita.|使用配方单位；假设产品按销售单位计。|Используйте единицу рецептуры. Для условного продукта считайте единицы продажи.|विधि की इकाई चुनें। काल्पनिक उत्पाद के लिए बिक्री की इकाइयाँ गिनें।|レシピの単位を使います。仮想商品は販売単位で数えます。|레시피 단위를 사용하세요. 가상 제품은 판매 단위로 셉니다.
+Caps Lock está ativo.|Caps Lock is on.|Verr. maj. est activé.|Feststelltaste ist aktiv.|Bloc Maiusc è attivo.|大写锁定已开启。|Включён Caps Lock.|कैप्स लॉक चालू है।|Caps Lock がオンです。|Caps Lock이 켜져 있습니다.
+Login ou senha incorretos.|Incorrect username or password.|Identifiant ou mot de passe incorrect.|Benutzername oder Passwort falsch.|Nome utente o password errati.|用户名或密码错误。|Неверное имя или пароль.|नाम या पासवर्ड गलत है।|ユーザー名またはパスワードが違います。|이름 또는 비밀번호가 잘못되었습니다.
+O bloqueio está ativo.|The access lock is enabled.|Le verrouillage est activé.|Die Zugriffssperre ist aktiv.|Il blocco è attivo.|访问锁已启用。|Блокировка включена.|प्रवेश लॉक चालू है।|アクセスロックは有効です。|접근 잠금이 활성화되었습니다.
+Confirme o login e a senha atuais.|Confirm your current username and password.|Confirmez vos identifiants actuels.|Bestätigen Sie Ihre aktuellen Zugangsdaten.|Conferma le credenziali attuali.|请确认当前用户名和密码。|Подтвердите текущие имя и пароль.|वर्तमान नाम और पासवर्ड की पुष्टि करें।|現在のユーザー名とパスワードを確認してください。|현재 로그인 정보를 확인하세요.
+Confirme os dados atuais e informe os novos.|Confirm the current credentials and enter the new ones.|Confirmez les identifiants actuels et saisissez les nouveaux.|Aktuelle Zugangsdaten bestätigen und neue eingeben.|Conferma i dati attuali e inserisci i nuovi.|确认当前凭据并输入新的凭据。|Подтвердите текущие данные и введите новые.|वर्तमान जानकारी की पुष्टि कर नई जानकारी दर्ज करें।|現在の認証情報を確認し、新しい情報を入力します。|현재 정보를 확인하고 새 정보를 입력하세요.
+Escolha um login e uma senha. O aplicativo vai pedi-los a cada abertura, mesmo sem internet.|Choose a username and password for each launch, including offline.|Choisissez des identifiants pour chaque ouverture, même hors ligne.|Zugangsdaten für jeden Start wählen, auch offline.|Scegli le credenziali da usare a ogni avvio, anche offline.|设置每次启动时使用的用户名和密码，离线也有效。|Задайте имя и пароль для каждого запуска, в том числе без сети.|हर बार खोलने के लिए नाम और पासवर्ड चुनें। यह ऑफ़लाइन भी काम करता है।|オフラインでも起動時に使うユーザー名とパスワードを設定します。|오프라인에서도 매번 시작할 때 사용할 로그인 정보를 정하세요.
+Login atual|Current username|Identifiant actuel|Aktueller Benutzername|Nome utente attuale|当前用户名|Текущее имя|वर्तमान नाम|現在のユーザー名|현재 사용자 이름
+Senha atual|Current password|Mot de passe actuel|Aktuelles Passwort|Password attuale|当前密码|Текущий пароль|वर्तमान पासवर्ड|現在のパスワード|현재 비밀번호
+Novo login|New username|Nouvel identifiant|Neuer Benutzername|Nuovo nome utente|新用户名|Новое имя|नया नाम|新しいユーザー名|새 사용자 이름
+Nova senha|New password|Nouveau mot de passe|Neues Passwort|Nuova password|新密码|Новый пароль|नया पासवर्ड|新しいパスワード|새 비밀번호
+Repetir senha|Repeat password|Répéter le mot de passe|Passwort wiederholen|Ripeti password|重复密码|Повторите пароль|पासवर्ड दोहराएँ|パスワードを再入力|비밀번호 확인
+Salvar alteração|Save changes|Enregistrer la modification|Änderung speichern|Salva modifica|保存更改|Сохранить изменения|बदलाव सहेजें|変更を保存|변경 저장
+Ativar bloqueio|Enable lock|Activer le verrouillage|Sperre aktivieren|Attiva blocco|启用访问锁|Включить блокировку|लॉक चालू करें|ロックを有効化|잠금 활성화
+As senhas digitadas são diferentes.|Passwords do not match.|Les mots de passe diffèrent.|Die Passwörter stimmen nicht überein.|Le password non coincidono.|两次输入的密码不一致。|Пароли не совпадают.|पासवर्ड मेल नहीं खाते।|パスワードが一致しません。|비밀번호가 일치하지 않습니다.
+Escolher arquivo…|Choose file…|Choisir un fichier…|Datei auswählen…|Scegli file…|选择文件…|Выбрать файл…|फ़ाइल चुनें…|ファイルを選択…|파일 선택…
+Preencha|Fill in|Renseignez|Bitte ausfüllen|Compila|请填写|Заполните|भरें|入力してください|입력하세요
+Ajuste de entrada|Inbound adjustment|Ajustement d’entrée|Zugangskorrektur|Rettifica in entrata|入库调整|Корректировка прихода|आवक समायोजन|入庫調整|입고 조정
+Ajuste de saída|Outbound adjustment|Ajustement de sortie|Abgangskorrektur|Rettifica in uscita|出库调整|Корректировка расхода|जावक समायोजन|出庫調整|출고 조정
+Aporte|Capital contribution|Apport de fonds|Kapitaleinlage|Apporto di capitale|注资|Вклад капитала|पूँजी योगदान|資本投入|자본 출자
+Cancelada|Canceled|Annulée|Storniert|Annullata|已取消|Отменена|रद्द|取消済み|취소됨
+Consumo interno|Internal use|Consommation interne|Eigenverbrauch|Consumo interno|内部耗用|Внутреннее потребление|आंतरिक खपत|自家消費|내부 소비
+Descarte|Discard|Mise au rebut|Entsorgung|Scarto|报废|Списание|निपटान|廃棄|폐기
+Despesa fixa|Fixed expense|Charge fixe|Fixe Ausgabe|Spesa fissa|固定费用|Постоянный расход|स्थिर खर्च|固定費|고정비
+Despesa variável|Variable expense|Charge variable|Variable Ausgabe|Spesa variabile|变动费用|Переменный расход|परिवर्ती खर्च|変動費|변동비
+Devolução ao fornecedor|Return to supplier|Retour au fournisseur|Lieferantenretoure|Reso al fornitore|退还供应商|Возврат поставщику|आपूर्तिकर्ता को वापसी|仕入先返品|공급처 반품
+Em execução|In progress|En cours|In Bearbeitung|In corso|执行中|В работе|जारी|進行中|진행 중
+Extraordinária|Exceptional expense|Charge exceptionnelle|Außerordentlicher Aufwand|Spesa straordinaria|非常规费用|Чрезвычайный расход|असाधारण खर्च|臨時費用|특별 비용
+Investimento|Investment|Investissement|Investition|Investimento|投资|Инвестиция|निवेश|投資|투자
+Liberada|Released|Autorisée|Freigegeben|Rilasciata|已下达|Разрешена|जारी की गई|発行済み|승인됨
+Liberar reservas|Release reservations|Libérer les réservations|Reservierungen freigeben|Libera prenotazioni|释放预留|Снять резервы|आरक्षण हटाएँ|引当解除|예약 해제
+Mão de obra paga|Paid labor|Main-d’œuvre payée|Bezahlte Arbeit|Manodopera pagata|已付人工|Оплаченный труд|भुगतान किया गया श्रम|支払済み人件費|지급 인건비
+Outras receitas|Other income|Autres produits|Sonstige Erträge|Altri ricavi|其他收入|Прочие доходы|अन्य आय|その他収入|기타 수익
+Passivo|Waiting|Attente|Wartezeit|Attesa|等待|Ожидание|प्रतीक्षा|待機|대기
+Perda|Loss|Perte|Verlust|Perdita|损耗|Потеря|हानि|損失|손실
+Pessoa|Contact|Personne|Person|Persona|联系人|Контактное лицо|व्यक्ति|連絡先|연락처
+Mix|Product mix|Assortiment|Produktmix|Mix prodotti|产品组合|Ассортимент|उत्पाद मिश्रण|商品構成|제품 구성
+Frase de confirmação|Confirmation phrase|Phrase de confirmation|Bestätigungstext|Frase di conferma|确认短语|Фраза подтверждения|पुष्टि वाक्यांश|確認フレーズ|확인 문구
+Continuar|Continue|Continuer|Fortfahren|Continua|继续|Продолжить|जारी रखें|続行|계속
+Avançar|Next|Suivant|Weiter|Avanti|下一步|Далее|आगे|次へ|다음
+Consultar|View|Consulter|Anzeigen|Consulta|查看|Посмотреть|देखें|照会|조회
+Cadastro e saldos atuais|Current records and balances|Fiches et soldes actuels|Aktuelle Einträge und Bestände|Dati e saldi attuali|当前记录与余额|Текущие записи и остатки|वर्तमान अभिलेख और शेष|現在の登録内容と残高|현재 기록 및 잔액
+Navegação principal|Main navigation|Navigation principale|Hauptnavigation|Navigazione principale|主导航|Основная навигация|मुख्य नेविगेशन|メインナビゲーション|기본 탐색
+Texto em qualquer coluna|Text in any column|Texte dans toute colonne|Text in beliebiger Spalte|Testo in qualsiasi colonna|任意列中的文字|Текст в любом столбце|किसी भी स्तंभ का पाठ|任意の列の文字列|모든 열의 텍스트
+Escolher as colunas desta consulta|Choose columns for this view|Choisir les colonnes de cette vue|Spalten dieser Ansicht wählen|Scegli le colonne della vista|选择视图列|Выбрать столбцы представления|इस दृश्य के स्तंभ चुनें|表示列を選択|조회 열 선택
+Selecione a linha que deseja corrigir|Select the row to correct|Sélectionnez la ligne à corriger|Zu korrigierende Zeile auswählen|Seleziona la riga da correggere|选择要更正的行|Выберите строку для исправления|सुधारने वाली पंक्ति चुनें|修正する行を選択|수정할 행 선택
+Versão|Version|Version|Version|Versione|版本|Версия|संस्करण|バージョン|버전
+Abrindo o aplicativo…|Opening application…|Ouverture de l’application…|Anwendung wird geöffnet…|Apertura applicazione…|正在打开应用…|Открытие приложения…|ऐप खुल रहा है…|アプリを起動中…|앱 여는 중…
+Tópicos do manual|Guide topics|Rubriques du guide|Handbuchthemen|Argomenti del manuale|手册主题|Разделы руководства|पुस्तिका के विषय|ガイドの項目|설명서 주제
+Nenhum tópico encontrado.|No topics found.|Aucune rubrique trouvée.|Keine Themen gefunden.|Nessun argomento trovato.|未找到主题。|Разделы не найдены.|कोई विषय नहीं मिला।|項目が見つかりません。|주제를 찾을 수 없습니다.
+Cheque|Check|Chèque|Scheck|Assegno|支票|Чек|चेक|小切手|수표
+Pré-visualizar cor e tema|Preview color and theme|Aperçu des couleurs et du thème|Farbe und Design testen|Anteprima colore e tema|预览颜色和主题|Просмотр цвета и темы|रंग और थीम का पूर्वावलोकन|色とテーマをプレビュー|색과 테마 미리 보기
+Restaurar tema padrão|Restore default theme|Rétablir le thème par défaut|Standarddesign wiederherstellen|Ripristina tema predefinito|恢复默认主题|Восстановить стандартную тему|डिफ़ॉल्ट थीम बहाल करें|標準テーマに戻す|기본 테마 복원
+Descartar as alterações deste formulário?|Discard changes to this form?|Abandonner les modifications de ce formulaire ?|Änderungen an diesem Formular verwerfen?|Scartare le modifiche al modulo?|放弃对此表单的修改？|Отменить изменения формы?|इस फ़ॉर्म के बदलाव छोड़ें?|このフォームの変更を破棄しますか？|이 양식의 변경 사항을 버릴까요?
+Confirmar a operação|Confirm operation|Confirmer l’opération|Vorgang bestätigen|Conferma operazione|确认操作|Подтвердить операцию|कार्रवाई की पुष्टि करें|操作を確認|작업 확인
+Processando…|Processing…|Traitement…|Verarbeitung…|Elaborazione…|处理中…|Обработка…|प्रक्रिया जारी…|処理中…|처리 중…
+Consultando…|Loading…|Chargement…|Laden…|Caricamento…|查询中…|Загрузка…|लोड हो रहा है…|読込中…|조회 중…
+Preencha o login e a senha.|Enter the username and password.|Saisissez l’identifiant et le mot de passe.|Benutzernamen und Passwort eingeben.|Inserisci nome utente e password.|请输入用户名和密码。|Введите имя и пароль.|नाम और पासवर्ड दर्ज करें।|ユーザー名とパスワードを入力してください。|이름과 비밀번호를 입력하세요.
+Digite {0} para continuar.|Type {0} to continue.|Saisissez {0} pour continuer.|Zum Fortfahren {0} eingeben.|Digita {0} per continuare.|请输入 {0} 以继续。|Введите {0} для продолжения.|जारी रखने के लिए {0} लिखें।|続行するには {0} と入力してください。|계속하려면 {0}을 입력하세요.
+Quero limpar este banco|Clear this database|Effacer cette base|Diese Datenbank leeren|Svuota questo database|清空此数据库|Очистить эту базу|इस डेटाबेस को साफ़ करें|このデータベースを消去|이 데이터베이스 비우기
+Serão apagados todos os cadastros e operações deste banco, incluindo estoque, vendas, caixa, taxas horárias, disponibilidade e auditoria. Suas preferências e seu login serão mantidos.|All records and transactions in this database will be erased, including stock, sales, cash, rates, availability and audit history. Your preferences and login will be kept.|Toutes les données et opérations de cette base seront effacées, y compris les stocks, ventes, comptes, tarifs, disponibilités et journaux. Vos préférences et identifiants seront conservés.|Alle Stammdaten und Vorgänge einschließlich Lager, Verkäufen, Kasse, Sätzen, Verfügbarkeit und Protokoll werden gelöscht. Einstellungen und Zugangsdaten bleiben erhalten.|Tutti i dati e le operazioni del database saranno eliminati, inclusi scorte, vendite, cassa, tariffe, disponibilità e registro. Preferenze e credenziali saranno conservate.|将清除此数据库的所有记录和交易，包括库存、销售、现金、费率、可用时间和审计记录。保留偏好和登录信息。|Будут удалены все записи и операции, включая склад, продажи, кассу, ставки, доступность и журнал. Настройки и данные входа сохранятся.|भंडार, बिक्री, नकदी, दरों, उपलब्धता और ऑडिट सहित सभी रिकॉर्ड और लेनदेन मिटेंगे। प्राथमिकताएँ और लॉगिन बने रहेंगे।|在庫、売上、入出金、時間単価、稼働予定、監査履歴を含む全記録を消去します。設定とログイン情報は保持します。|재고, 판매, 현금, 요율, 가용 시간 및 감사 기록을 포함한 모든 자료와 거래가 지워집니다. 설정과 로그인 정보는 유지됩니다.
+O aplicativo vai salvar e verificar um backup antes de esvaziar o banco. Você poderá recuperá-lo em Configurações → Restaurar backup.|A backup will be saved and verified first. Restore it in Settings → Restore backup.|Une sauvegarde sera créée et vérifiée avant l’effacement. Restaurez-la dans Paramètres → Restaurer une sauvegarde.|Vor dem Leeren wird eine Sicherung erstellt und geprüft. Wiederherstellung unter Einstellungen → Sicherung wiederherstellen.|Prima verrà salvato e verificato un backup. Puoi ripristinarlo da Impostazioni → Ripristina backup.|清空前将保存并验证备份。可在设置 → 恢复备份中恢复。|Перед очисткой сохранится и проверится копия. Восстановление доступно в настройках.|पहले बैकअप सहेजकर जाँचा जाएगा। सेटिंग्स में बैकअप बहाल करें चुनें।|消去前にバックアップを保存し検証します。設定から復元できます。|먼저 백업을 저장하고 검증합니다. 설정에서 백업 복원을 선택하세요.
+Apagar todos os dados de teste|Erase all test data|Effacer toutes les données de test|Alle Testdaten löschen|Elimina tutti i dati di prova|删除所有测试数据|Удалить все тестовые данные|सभी परीक्षण डेटा मिटाएँ|全テストデータを消去|모든 테스트 데이터 삭제
+Evolução do preço de aquisição|Purchase price trend|Évolution du prix d’achat|Entwicklung des Einkaufspreises|Andamento del prezzo d’acquisto|采购价格走势|Динамика закупочных цен|खरीद मूल्य प्रवृत्ति|仕入価格の推移|매입 가격 추이
+Nenhuma compra no período selecionado.|No purchases in the selected period.|Aucun achat pendant la période choisie.|Keine Einkäufe im gewählten Zeitraum.|Nessun acquisto nel periodo selezionato.|所选期间无采购。|В выбранном периоде закупок нет.|चुनी अवधि में कोई खरीद नहीं।|対象期間に仕入はありません。|선택 기간에 구매 내역이 없습니다.
+Custo de aquisição|Acquisition cost|Coût d’acquisition|Anschaffungskosten|Costo di acquisto|采购成本|Стоимость приобретения|अधिग्रहण लागत|取得原価|취득 원가
+Compras em ordem de recebimento|Purchases in receipt order|Achats par ordre de réception|Einkäufe nach Wareneingang|Acquisti in ordine di ricezione|按收货顺序排列采购|Закупки по порядку поступления|प्राप्ति क्रम में खरीद|入荷順の仕入|입고 순서별 구매
+Fornecedor não informado|Unspecified supplier|Fournisseur non renseigné|Lieferant nicht angegeben|Fornitore non indicato|未指定供应商|Поставщик не указан|आपूर्तिकर्ता अज्ञात|仕入先未指定|공급업체 미지정
+Calendário de produção|Production calendar|Calendrier de production|Produktionskalender|Calendario di produzione|生产日历|Производственный календарь|उत्पादन कैलेंडर|製造カレンダー|생산 달력
+Semana|Week|Semaine|Woche|Settimana|周|Неделя|सप्ताह|週|주
+Período de|Period from|Période du|Zeitraum ab|Periodo dal|期间始于|Период с|अवधि आरंभ|期間開始|기간 시작
+Referência|Reference|Référence|Referenz|Riferimento|参考|Ссылка|संदर्भ|参照|참조
+Evento|Event|Événement|Ereignis|Evento|事件|Событие|घटना|イベント|이벤트
+Operador|Operator|Opérateur|Bediener|Operatore|操作人|Оператор|संचालक|担当者|작업자
+Entregue|Delivered|Livré|Geliefert|Consegnato|已交付|Доставлено|वितरित|納品済み|납품됨
+Aberto|Open|Ouvert|Offen|Aperto|未结|Открыто|खुला|未決済|미결제
+Vencimento|Due date|Échéance|Fälligkeit|Scadenza|到期日|Срок платежа|देय तिथि|期日|만기일
+Liquidado|Settled|Réglé|Beglichen|Saldato|已结算|Погашено|निपटाया|決済済み|결제됨
+Movimento|Movement|Mouvement|Bewegung|Movimento|变动|Движение|संचलन|移動|이동
+Valor em estoque|Inventory value|Valeur en stock|Bestandswert|Valore in magazzino|库存价值|Стоимость запасов|भंडार मूल्य|在庫金額|재고 금액
+Aviso|Notice|Avis|Hinweis|Avviso|提示|Уведомление|सूचना|通知|알림
+Líquido|Net|Net|Netto|Netto|净额|Нетто|शुद्ध|正味|순액
+Venda|Sale|Vente|Verkauf|Vendita|销售|Продажа|बिक्री|販売|판매
+Bruto|Gross|Brut|Brutto|Lordo|总额|Брутто|सकल|総額|총액
+Deduções|Deductions|Déductions|Abzüge|Deduzioni|扣减额|Вычеты|कटौतियाँ|控除|공제
+Disponível|Available|Disponible|Verfügbar|Disponibile|可用|Доступно|उपलब्ध|利用可能|사용 가능
+Planejado|Planned|Prévu|Geplant|Pianificato|已计划|Запланировано|नियोजित|予定|계획
+Realizado|Actual|Réalisé|Ist|Effettivo|实际|Фактически|वास्तविक|実績|실적
+Reservado|Reserved|Réservé|Reserviert|Riservato|已预留|В резерве|आरक्षित|引当済み|예약됨
+Pagar|Payable|À payer|Zu zahlen|Da pagare|应付|К оплате|देय|支払|지급
+Receber|Receivable|À recevoir|Zu erhalten|Da ricevere|应收|К получению|प्राप्य|受取|수금
+Concluída|Completed|Terminée|Abgeschlossen|Completata|已完成|Завершена|पूर्ण|完了|완료
+Devolvido|Returned|Retourné|Retourniert|Reso|已退回|Возвращено|वापस|返品済み|반품됨
+Estornar compra|Reverse purchase|Annuler l’achat|Einkauf stornieren|Storna acquisto|冲销采购|Сторнировать закупку|खरीद उलटें|仕入取消|구매 취소
+Cancelar ordem|Cancel order|Annuler l’ordre|Auftrag stornieren|Annulla ordine|取消工单|Отменить заказ|आदेश रद्द करें|指図取消|지시 취소
+Desinstalar|Uninstall|Désinstaller|Deinstallieren|Disinstalla|卸载|Удалить приложение|अनइंस्टॉल करें|アンインストール|제거
+Exportando…|Exporting…|Exportation…|Exportieren…|Esportazione…|正在导出…|Экспорт…|निर्यात हो रहा है…|書き出し中…|내보내는 중…
+Banco restaurado e verificado.|Database restored and verified.|Base restaurée et vérifiée.|Datenbank wiederhergestellt und geprüft.|Database ripristinato e verificato.|数据库已恢复并验证。|База восстановлена и проверена.|डेटाबेस बहाल कर जाँचा गया।|データベースの復元と検証が完了しました。|데이터베이스 복원 및 검증이 완료되었습니다.
+Pães|Breads|Pains|Brote|Pane|面包|Хлеб|ब्रेड|パン|빵
+Bolos|Cakes|Gâteaux|Kuchen|Torte|蛋糕|Торты|केक|ケーキ|케이크
+Doces|Sweets|Confiseries|Süßwaren|Dolci|甜点|Сладости|मिठाइयाँ|菓子|디저트
+Salgados|Savory snacks|Snacks salés|Salziges Gebäck|Snack salati|咸点|Несладкая выпечка|नमकीन|惣菜パン|짭짤한 간식
+Massas|Pasta|Pâtes|Teigwaren|Pasta|面食|Макаронные изделия|पास्ता|パスタ|파스타
+Farinhas|Flours|Farines|Mehle|Farine|面粉类|Мука разных видов|आटे|粉類|가루류
+Laticínios|Dairy|Produits laitiers|Molkereiprodukte|Latticini|乳制品|Молочная продукция|दुग्ध उत्पाद|乳製品|유제품
+Ovos|Eggs|Œufs|Eier|Uova|蛋类|Яйца|अंडे|卵|달걀
+Frutas|Fruit|Fruits|Obst|Frutta|水果|Фрукты|फल|果物|과일
+Temperos|Seasonings|Épices|Gewürze|Spezie|调料|Приправы|मसाले|調味料|양념
+Embalagens|Packaging|Emballages|Verpackungen|Imballaggi|包装材料|Упаковочные материалы|पैकेजिंग|包装材|포장재
+Preparo|Preparation|Préparation|Vorbereitung|Preparazione|备料|Подготовка|तैयारी|下準備|준비
+Cocção|Cooking|Cuisson|Garen|Cottura|烹饪|Тепловая обработка|पकाना|加熱調理|조리
+Refrigeração|Refrigeration|Réfrigération|Kühlung|Refrigerazione|冷藏|Охлаждение|प्रशीतन|冷却|냉장
+Pesagem|Weighing|Pesée|Wiegen|Pesatura|称重|Взвешивание|तौल|計量|계량
+Aluguel|Rent|Loyer|Miete|Affitto|租金|Аренда|किराया|賃料|임대료
+Energia|Energy|Énergie|Energie|Energia|能源|Энергия|ऊर्जा|エネルギー|에너지
+Transporte|Transportation|Transport|Transport|Trasporto|运输|Транспорт|परिवहन|輸送|운송
+Serviços|Services|Services|Dienstleistungen|Servizi|服务|Услуги|सेवाएँ|サービス|서비스
+Manutenção|Maintenance|Entretien|Wartung|Manutenzione|维护|Обслуживание|रखरखाव|保守|유지보수
+Para alterar um cliente cadastrado, selecione o nome em Editar.|To update a customer, select their name under Edit.|Pour modifier un client, choisissez son nom dans Modifier.|Zum Ändern unter Bearbeiten den Kundennamen wählen.|Per modificare un cliente, scegli il nome in Modifica.|要修改客户，请在编辑中选择其名称。|Для изменения выберите имя клиента в поле редактирования.|ग्राहक बदलने के लिए संपादित करें में नाम चुनें।|編集欄で顧客名を選択します。|수정하려면 편집에서 고객 이름을 선택하세요.
+Fornecedores cadastrados aqui ficam disponíveis nas compras.|These suppliers are available for purchases.|Ces fournisseurs sont disponibles pour les achats.|Diese Lieferanten stehen beim Einkauf zur Auswahl.|Questi fornitori sono disponibili negli acquisti.|此处登记的供应商可在采购中选择。|Эти поставщики доступны при закупках.|ये आपूर्तिकर्ता खरीद में उपलब्ध होंगे।|登録した仕入先は仕入時に選べます。|등록한 공급업체를 구매 시 선택할 수 있습니다.
+Cadastre cada variante com seu nome comercial. Informe as condições de conservação e a justificativa de validade que você validou.|Register each variant by its trade name. Enter its storage conditions and validated shelf life basis.|Enregistrez chaque variante sous son nom commercial avec ses conditions de conservation et sa durée de vie validée.|Jede Variante mit Handelsnamen, Lagerbedingungen und geprüfter Haltbarkeitsgrundlage anlegen.|Registra ogni variante con nome commerciale, conservazione e validazione della scadenza.|按商品名登记每种规格，注明储存条件和已验证的保质期依据。|Укажите торговое название варианта, условия хранения и проверенное обоснование срока годности.|हर प्रकार का व्यापारिक नाम, भंडारण शर्तें और सत्यापित शेल्फ लाइफ आधार दर्ज करें।|種類ごとに商品名、保存条件、検証済みの期限根拠を登録します。|종류별 상품명, 보관 조건, 검증한 기한 근거를 입력하세요.
+Data é o recebimento. O conteúdo multiplicado pela quantidade comercial entra na unidade-base do insumo.|Date is the receipt date. Pack size times pack count is converted to the material’s base unit.|La date est celle de réception. Le contenu multiplié par le nombre de colis est converti en unité de base.|Datum bedeutet Wareneingang. Packungsinhalt mal Anzahl wird in die Basiseinheit umgerechnet.|La data indica il ricevimento. Contenuto per numero di confezioni viene convertito nell’unità base.|日期是收货日期。每包净含量乘以包数后换算为原料基本单位。|Дата означает дату получения. Содержимое упаковки умножается на их число и переводится в базовую единицу.|तारीख प्राप्ति की है। पैक सामग्री और पैक संख्या का गुणनफल आधार इकाई में बदलेगा।|日付は入荷日です。包装量と包装数の積を原材料の基本単位に換算します。|날짜는 입고일입니다. 포장 내용량과 수량의 곱을 원재료 기본 단위로 환산합니다.
+As quantidades da composição correspondem ao rendimento total. Ao copiar uma versão, as listas vazias herdam a composição ou as etapas.|Enter ingredients for the full yield. When copying a version, empty lists inherit its ingredients or steps.|Les ingrédients correspondent au rendement total. En copiant une version, une liste vide reprend ses ingrédients ou étapes.|Mengen für die gesamte Ausbeute angeben. Leere Listen übernehmen beim Kopieren Zutaten oder Schritte.|Indica gli ingredienti per la resa totale. Copiando una versione, le liste vuote ereditano ingredienti o fasi.|配料数量对应全部产量。复制版本时，空列表将沿用原配料或工序。|Состав указывается на полный выход. При копировании пустые списки наследуют состав или этапы.|कुल उपज के लिए सामग्री दें। संस्करण कॉपी करते समय खाली सूचियाँ पुरानी सामग्री या चरण लेती हैं।|材料は全出来高分です。版をコピーすると空欄の配合や工程は引き継がれます。|전체 수율 기준으로 재료를 입력하세요. 버전 복사 시 빈 목록은 기존 배합이나 공정을 따릅니다.
+A consulta mostra consumo, custo médio atual e quantidade de fornadas.|Shows consumption, current average cost and number of batches.|Affiche la consommation, le coût moyen actuel et le nombre de fournées.|Zeigt Verbrauch, aktuelle Durchschnittskosten und Chargenzahl.|Mostra consumo, costo medio attuale e numero di infornate.|显示消耗量、当前平均成本和批次数。|Показывает расход, текущую среднюю стоимость и число партий.|खपत, वर्तमान औसत लागत और बैच संख्या दिखाता है।|消費量、現在の平均原価、仕込回数を表示します。|소비량, 현재 평균 원가와 배치 수를 보여줍니다.
+Ambas as versões usam os custos atuais para isolar a diferença de formulação.|Both versions use current costs to isolate recipe differences.|Les deux versions utilisent les coûts actuels pour isoler l’effet de la formulation.|Beide Versionen nutzen aktuelle Kosten, um Rezeptunterschiede zu isolieren.|Entrambe le versioni usano i costi attuali per isolare le differenze di ricetta.|两个版本都使用当前成本，以比较配方差异。|Обе версии используют текущие цены для сравнения составов.|दोनों संस्करण वर्तमान लागत से केवल विधि का अंतर दिखाते हैं।|両版とも現行原価を使い、配合差を比較します。|두 버전 모두 현재 원가를 사용해 배합 차이를 비교합니다.
+Use HH:mm. A duração e o equipamento vêm da etapa da ficha.|Use HH:mm. Duration and equipment come from the recipe step.|Utilisez HH:mm. La durée et l’équipement viennent de l’étape de la fiche.|HH:mm verwenden. Dauer und Gerät stammen aus dem Rezeptschritt.|Usa HH:mm. Durata e attrezzatura derivano dalla fase della ricetta.|使用 HH:mm 格式。时长和设备来自配方工序。|Используйте ЧЧ:мм. Длительность и оборудование берутся из этапа рецептуры.|HH:mm उपयोग करें। अवधि और उपकरण विधि के चरण से आते हैं।|時刻は HH:mm。所要時間と設備はレシピの工程から取得します。|HH:mm을 사용하세요. 소요 시간과 설비는 레시피 공정에서 가져옵니다.
+O sinal movimenta caixa. A entrega reconhece a venda. Para venda avulsa, deixe o cliente em branco e registre a entrega.|A deposit affects cash. Delivery recognizes the sale. For a walk-in sale, leave customer blank and record delivery.|L’acompte entre en trésorerie. La livraison comptabilise la vente. Pour une vente directe, laissez le client vide et enregistrez la livraison.|Die Anzahlung fließt in die Kasse. Die Lieferung erfasst den Verkauf. Beim Direktverkauf Kunde leer lassen und Lieferung buchen.|L’acconto movimenta la cassa. La consegna rileva la vendita. Per vendita diretta lascia vuoto il cliente e registra la consegna.|订金计入现金，交付时确认销售。零售可留空客户并登记交付。|Аванс влияет на кассу. Продажа признаётся при отгрузке. Для разовой продажи оставьте клиента пустым и оформите отгрузку.|अग्रिम नकदी में जाता है। डिलीवरी पर बिक्री दर्ज होती है। सीधी बिक्री में ग्राहक खाली छोड़कर डिलीवरी दर्ज करें।|前金は入金となり、売上は納品時に計上します。直接販売は顧客を空欄にして納品を登録します。|계약금은 현금에 반영되고 납품 시 매출이 인식됩니다. 직접 판매는 고객을 비우고 납품을 등록하세요.
+Ao marcar Pronto, o aplicativo reserva os produtos em lotes válidos para este pedido.|Marking Ready reserves stock from valid batches for this order.|Le statut Prêt réserve les produits de lots valides pour cette commande.|Bereit reserviert für diesen Auftrag Bestand aus gültigen Chargen.|Lo stato Pronto riserva prodotti da lotti validi per questo ordine.|标为就绪会为此订单从有效批次预留库存。|Статус «Готов» резервирует для заказа продукцию из годных партий.|तैयार चुनने पर इस ऑर्डर के लिए वैध बैचों से भंडार आरक्षित होता है।|準備完了にすると有効なロットからこの注文分を引き当てます。|준비 완료로 표시하면 유효한 로트에서 이 주문의 재고를 예약합니다.
+Sem seleção de lote, a reserva prioriza o primeiro a vencer.|If no batch is selected, the earliest expiry is reserved first.|Sans lot choisi, la réservation privilégie la date de péremption la plus proche.|Ohne Chargenwahl wird zuerst die bald ablaufende Charge reserviert.|Senza lotto scelto si prenota per prima la scadenza più vicina.|未选批次时优先预留最早到期的批次。|Если партия не выбрана, первой резервируется партия с ближайшим сроком годности.|बैच न चुनने पर सबसे पहले समाप्त होने वाला बैच आरक्षित होगा।|ロット未選択時は期限の近い順に引き当てます。|로트를 선택하지 않으면 기한이 가까운 순서로 예약합니다.
+Confirme a saída física dos itens e o reconhecimento da receita.|Confirm dispatch and revenue recognition.|Confirmez la sortie des articles et la comptabilisation du revenu.|Warenausgang und Erlöserfassung bestätigen.|Conferma uscita fisica e rilevazione del ricavo.|确认实物出库并确认收入。|Подтвердите отгрузку и признание выручки.|माल भेजने और राजस्व दर्ज करने की पुष्टि करें।|商品の出庫と売上計上を確認します。|실물 출고와 매출 인식을 확인하세요.
+Selecione o título para preencher o saldo em aberto. Para pagar ou receber uma parte, altere o valor.|Select a bill to fill the open balance. Edit the amount for partial payment.|Choisissez une pièce pour afficher son solde. Modifiez le montant pour un règlement partiel.|Posten für den offenen Betrag auswählen. Für Teilzahlungen Betrag ändern.|Scegli la partita per compilare il saldo. Cambia l’importo per un pagamento parziale.|选择账单自动填写未结余额。部分收付时修改金额。|Выберите счёт для подстановки остатка. Для частичной оплаты измените сумму.|बकाया शेष भरने के लिए बिल चुनें। आंशिक भुगतान हेतु राशि बदलें।|請求明細を選ぶと残高が入ります。一部決済は金額を変更します。|청구 항목을 선택하면 잔액이 입력됩니다. 부분 결제 시 금액을 변경하세요.
+Capacidade e carga agendada usam a mesma unidade operacional. Registre manutenção, restrições e origem da avaliação nas observações.|Capacity and scheduled load use the same unit. Record maintenance, restrictions and how you obtained the estimate in Notes.|Capacité et charge planifiée utilisent la même unité. Notez l’entretien, les restrictions et la source de l’estimation.|Kapazität und geplante Last haben dieselbe Einheit. Wartung, Grenzen und Schätzgrundlage unter Anmerkungen erfassen.|Capacità e carico pianificato usano la stessa unità. Annota manutenzione, limiti e fonte della stima.|容量与计划负载使用相同单位。在备注中记录维护、限制和估算依据。|Вместимость и нагрузка используют одну единицу. В примечаниях укажите обслуживание, ограничения и источник оценки.|क्षमता और नियोजित भार की इकाई एक है। रखरखाव, सीमाएँ और अनुमान का स्रोत टिप्पणियों में लिखें।|容量と予定負荷は同じ単位です。保守、制約、見積根拠は備考に記入します。|용량과 예정 부하는 같은 단위입니다. 유지보수, 제한 사항, 추정 근거는 비고에 적으세요.
+O cálculo usa o custo variável da ficha e as premissas informadas.|Uses the recipe’s variable cost and your assumptions.|Utilise le coût variable de la fiche et vos hypothèses.|Die Berechnung nutzt die variablen Rezeptkosten und Ihre Annahmen.|Usa il costo variabile della ricetta e le ipotesi indicate.|使用配方变动成本和输入的假设。|Используются переменные затраты рецептуры и введённые допущения.|विधि की परिवर्ती लागत और आपकी धारणाएँ उपयोग होती हैं।|レシピの変動費と入力した前提を使用します。|레시피 변동비와 입력한 가정을 사용합니다.
+A venda baixa os lotes disponíveis e reconhece a receita na mesma transação. Em Sinal, informe o valor recebido agora, inclusive o total para venda à vista.|The sale reduces stock and records revenue together. Enter the amount received in Deposit, including full payment for a cash sale.|La vente sort le stock et comptabilise le revenu. Dans Acompte, saisissez le montant reçu, y compris le total si payé comptant.|Der Verkauf bucht Bestand und Erlös zusammen. Unter Anzahlung den erhaltenen Betrag eingeben, bei Sofortzahlung den Gesamtbetrag.|La vendita scarica le scorte e registra il ricavo. In Acconto indica quanto ricevuto, anche il totale per vendita immediata.|销售同时扣减库存并确认收入。订金栏填写实收金额，现款销售可填全额。|Продажа списывает запас и признаёт выручку. В авансе укажите полученную сумму, включая полную оплату.|बिक्री भंडार घटाकर राजस्व दर्ज करती है। अग्रिम में अभी प्राप्त राशि दें, नकद बिक्री में पूरी राशि।|販売と同時に出庫・売上計上します。前金欄には受取額を入力し、即時全額払いなら全額を指定します。|판매 시 재고 차감과 매출 인식이 함께 이루어집니다. 계약금에 실제 받은 금액을 입력하며 즉시 완납이면 전액을 넣으세요.
+Código postal|Postal code|Code postal|Postleitzahl|Codice postale|邮政编码|Почтовый индекс|डाक कोड|郵便番号|우편번호
+Consultar arquivo|View file|Consulter le fichier|Datei ansehen|Consulta file|查看文件|Посмотреть файл|फ़ाइल देखें|ファイルを確認|파일 보기
+Sobre o Triticum Administratio|About Triticum Administratio|À propos de Triticum Administratio|Über Triticum Administratio|Informazioni su Triticum Administratio|关于 Triticum Administratio|О Triticum Administratio|Triticum Administratio का परिचय|Triticum Administratio について|Triticum Administratio 정보
+Conta bancária|Bank account|Compte bancaire|Bankkonto|Conto bancario|银行账户|Банковский счёт|बैंक खाता|銀行口座|은행 계좌
+Bloqueio de acesso desativado.|Access lock disabled.|Verrouillage désactivé.|Zugriffssperre deaktiviert.|Blocco disattivato.|访问锁已关闭。|Блокировка отключена.|प्रवेश लॉक बंद है।|アクセスロックを解除しました。|접근 잠금이 해제되었습니다.
+Conferir o registro|Review record|Vérifier la fiche|Eintrag prüfen|Verifica record|核对记录|Проверить запись|रिकॉर्ड जाँचें|記録を確認|기록 검토
+Confirmar a intenção|Confirm intent|Confirmer l’intention|Absicht bestätigen|Conferma intenzione|确认意图|Подтвердить намерение|इरादे की पुष्टि करें|意思を確認|의사 확인
+Confirmar a alteração|Confirm change|Confirmer la modification|Änderung bestätigen|Conferma modifica|确认更改|Подтвердить изменение|बदलाव की पुष्टि करें|変更を確定|변경 확인
+Revisar a limpeza|Review data cleanup|Vérifier l’effacement|Datenlöschung prüfen|Verifica cancellazione|核对清理操作|Проверить очистку|सफ़ाई की समीक्षा|消去内容を確認|삭제 내용 검토
+Apagar os dados?|Erase data?|Effacer les données ?|Daten löschen?|Cancellare i dati?|删除数据？|Удалить данные?|डेटा मिटाएँ?|データを消去しますか？|데이터를 삭제할까요?
+Instante UTC|UTC timestamp|Horodatage UTC|UTC-Zeitstempel|Orario UTC|UTC 时间|Время UTC|UTC समय|UTC 時刻|UTC 시각
+Compra a prazo|Credit purchase|Achat à crédit|Kauf auf Ziel|Acquisto a credito|赊购|Покупка в кредит|उधार खरीद|掛仕入|외상 매입
+Emissão|Issue date|Date d’émission|Ausstellungsdatum|Data di emissione|开单日期|Дата оформления|जारी करने की तिथि|発行日|발행일
+Físico|Physical stock|Stock physique|Physischer Bestand|Giacenza fisica|实物库存|Фактический запас|भौतिक भंडार|実在庫|실물 재고
+Contribuição|Contribution|Contribution|Deckungsbeitrag|Contribuzione|贡献|Маржинальный доход|अंशदान|貢献利益|공헌이익
+CPV fixo|Fixed cost of goods sold|Coût fixe des ventes|Fixe Umsatzkosten|Costo fisso del venduto|已售商品固定成本|Постоянная себестоимость продаж|बिक्री की स्थिर लागत|売上原価の固定費|매출원가 고정분
+Despesas|Expenses|Charges|Aufwendungen|Spese|费用|Расходы|खर्च|費用|비용
+Desvio de rendimento|Yield variance|Écart de rendement|Ausbeuteabweichung|Scostamento resa|产量差异|Отклонение выхода|उपज विचलन|歩留まり差異|수율 편차
+Dia (0 = domingo)|Day (0 = Sunday)|Jour (0 = dimanche)|Tag (0 = Sonntag)|Giorno (0 = domenica)|星期（0 = 周日）|День (0 = воскресенье)|दिन (0 = रविवार)|曜日（0＝日曜）|요일(0 = 일요일)
+Fixo apropriado|Allocated fixed cost|Charges fixes imputées|Zugerechnete Fixkosten|Costi fissi imputati|已分摊固定成本|Распределённые постоянные затраты|आवंटित स्थिर लागत|配賦済固定費|배부된 고정비
+Fixo capitalizado|Capitalized fixed cost|Charges fixes capitalisées|Aktivierte Fixkosten|Costi fissi capitalizzati|资本化固定成本|Капитализированные постоянные затраты|पूँजीकृत स्थिर लागत|資産計上した固定費|자본화 고정비
+Fixo em estoque|Fixed cost in stock|Charges fixes en stock|Fixkosten im Bestand|Costi fissi a magazzino|库存固定成本|Постоянные затраты в запасах|भंडार में स्थिर लागत|在庫の固定費|재고 고정비
+Fluxo previsto|Projected cash flow|Flux de trésorerie prévu|Erwarteter Zahlungsstrom|Flusso di cassa previsto|预计现金流|Прогноз денежного потока|अनुमानित नकदी प्रवाह|予測資金繰り|예상 현금흐름
+Recebida em|Received on|Reçu le|Eingegangen am|Ricevuto il|收货日期|Дата поступления|प्राप्ति तिथि|入荷日|입고일
+Resultado atribuído|Attributed profit|Résultat attribué|Zugeordnetes Ergebnis|Risultato attribuito|归属利润|Отнесённый результат|आवंटित लाभ|帰属損益|귀속 손익
+Trabalho imputado|Imputed labor|Travail imputé|Kalkulatorischer Arbeitslohn|Lavoro imputato|估算人工|Расчётный труд|आरोपित श्रम|みなし労務費|귀속 노무비
+Última entrega|Last delivery|Dernière livraison|Letzte Lieferung|Ultima consegna|上次交付|Последняя отгрузка|अंतिम डिलीवरी|最終納品|마지막 납품
+Unidades líquidas|Net units|Unités nettes|Nettoeinheiten|Unità nette|净数量|Количество нетто|निवल इकाइयाँ|正味数量|순수량
+Variáveis|Variable costs|Charges variables|Variable Kosten|Costi variabili|变动成本|Переменные затраты|परिवर्ती लागत|変動費|변동비
+Variável em estoque|Variable cost in stock|Charges variables en stock|Variable Kosten im Bestand|Costi variabili a magazzino|库存变动成本|Переменные затраты в запасах|भंडार में परिवर्ती लागत|在庫の変動費|재고 변동비
+Apuração no período selecionado|Selected period|Période sélectionnée|Gewählter Zeitraum|Periodo selezionato|所选期间|Выбранный период|चुनी अवधि|選択期間|선택 기간
+Intervalos efetivamente atribuídos|Actual assigned time intervals|Intervalles réellement imputés|Tatsächlich zugeordnete Zeitintervalle|Intervalli effettivamente imputati|实际分配工时段|Фактически назначенные интервалы|वास्तव में आवंटित समय अंतराल|実際に配賦した時間帯|실제 배정된 시간 구간
+Lotes vencidos e dentro do limite de alerta|Expired and soon-to-expire batches|Lots périmés ou proches de l’échéance|Abgelaufene und bald ablaufende Chargen|Lotti scaduti o in prossima scadenza|过期和临期批次|Просроченные и истекающие партии|समाप्त और शीघ्र समाप्त होने वाले बैच|期限切れ・期限間近のロット|기한 만료 및 임박 로트
+SIMULAÇÃO • Resultados hipotéticos por versão|SIMULATION · Hypothetical results by version|SIMULATION · Résultats hypothétiques par version|SIMULATION · Hypothetische Ergebnisse je Version|SIMULAZIONE · Risultati ipotetici per versione|模拟 · 各版本假设结果|МОДЕЛЬ · Расчётные результаты по версиям|सिमुलेशन · संस्करणवार काल्पनिक परिणाम|シミュレーション・版別の仮定結果|시뮬레이션 · 버전별 가상 결과
+Selecione uma linha da consulta.|Select a row in this view.|Sélectionnez une ligne de cette vue.|Eine Zeile der Ansicht auswählen.|Seleziona una riga della vista.|请选择一行记录。|Выберите строку представления.|दृश्य में पंक्ति चुनें।|一覧から行を選択してください。|조회에서 행을 선택하세요.
+Este cadastro já está inativo.|This record is already inactive.|Cette fiche est déjà inactive.|Dieser Eintrag ist bereits inaktiv.|Questo record è già inattivo.|此记录已停用。|Эта запись уже неактивна.|यह रिकॉर्ड पहले से निष्क्रिय है।|この記録は既に無効です。|이미 비활성화된 기록입니다.
+Informe horas efetivas atribuídas somente a esta ordem. O consumo padrão vem do plano. Substitua as quantidades ou selecione lotes se o consumo real divergiu. Se preencher intervalos, o sistema calcula as horas e verifica sobreposições. Use dd/MM/aaaa HH:mm.|Enter hours for this order alone. Planned consumption is the default. Override quantities or batches when actual usage differs. Time intervals calculate hours and check overlaps (dd/MM/yyyy HH:mm).|Saisissez les heures de cet ordre seul. La consommation prévue est proposée. Corrigez quantités ou lots si nécessaire. Les intervalles calculent les heures et vérifient les chevauchements (jj/MM/aaaa HH:mm).|Nur Stunden dieses Auftrags angeben. Planverbrauch ist voreingestellt. Bei Abweichungen Mengen oder Chargen ändern. Zeitintervalle berechnen Stunden und prüfen Überschneidungen (TT/MM/JJJJ HH:mm).|Indica solo le ore dell’ordine. Il consumo previsto è predefinito. Correggi quantità o lotti se necessario. Gli intervalli calcolano le ore e verificano sovrapposizioni (gg/MM/aaaa HH:mm).|仅输入本工单工时。默认使用计划消耗，实际不符时可修改数量或批次。填写时段会计算工时并检查重叠（日/月/年 时:分）。|Укажите часы только этого заказа. По умолчанию берётся плановый расход; при расхождении измените количество или партии. Интервалы рассчитывают часы и проверяют пересечения (дд/ММ/гггг ЧЧ:мм).|केवल इस आदेश के घंटे दें। खपत योजना से आती है; अंतर होने पर मात्रा या बैच बदलें। समय अंतराल घंटों और ओवरलैप की जाँच करते हैं (dd/MM/yyyy HH:mm)।|この指図の実働時間だけ入力します。予定消費量と異なる場合は数量やロットを変更します。時間帯を指定すると工数を計算し重複を検査します（dd/MM/yyyy HH:mm）。|이 지시에만 해당하는 시간을 입력하세요. 기본 소비량은 계획값이며 실제와 다르면 수량이나 로트를 바꾸세요. 시간 구간 입력 시 시간 계산과 중복 확인이 이루어집니다(dd/MM/yyyy HH:mm).
+A devolução integral repõe os lotes. Registre um descarte se o produto retornado estiver impróprio. Valores recebidos geram um título de reembolso.|A full return restores stock. Discard unusable returned products. Amounts already received generate a refund payable.|Un retour intégral rétablit le stock. Mettez au rebut les produits impropres. Les sommes reçues créent une dette de remboursement.|Eine vollständige Retoure bucht den Bestand zurück. Unbrauchbare Ware als Ausschuss erfassen. Erhaltene Beträge werden zur Rückzahlungsverbindlichkeit.|Il reso totale ripristina le scorte. Registra lo scarto dei resi inutilizzabili. Gli incassi generano un debito di rimborso.|全额退货会恢复批次库存。不可用的退品应登记报废。已收款项将生成应退款。|Полный возврат восстанавливает запас. Негодные возвраты спишите. На полученные суммы создаётся обязательство по возврату.|पूर्ण वापसी से भंडार बहाल होता है। अनुपयोगी माल को अपशिष्ट दर्ज करें। प्राप्त राशि का वापसी देय बनता है।|全返品で在庫が戻ります。使えない返品は廃棄登録し、受取済み金額には返金債務が発生します。|전량 반품하면 재고가 복구됩니다. 사용 불가 제품은 폐기 처리하고 이미 받은 금액은 환불 채무로 기록합니다.
+O nome identifica o título no financeiro. O valor e os vínculos da conta são preservados.|The name identifies the bill. Its amount and links stay the same.|Le nom identifie la pièce. Son montant et ses liens sont conservés.|Der Name bezeichnet den Posten. Betrag und Verknüpfungen bleiben erhalten.|Il nome identifica la partita. Importo e collegamenti sono conservati.|名称用于识别账单，其金额和关联保持不变。|Название определяет счёт. Сумма и связи сохраняются.|नाम से बिल पहचाना जाता है। राशि और संबंध बने रहते हैं।|名称は明細を識別します。金額と関連付けは維持します。|이름으로 청구 항목을 식별합니다. 금액과 연결은 유지됩니다.
+Uma parcela linear por ativo por mês, sem saída de caixa.|One straight-line installment per asset per month, with no cash outflow.|Une dotation linéaire par actif et par mois, sans décaissement.|Eine lineare Monatsrate je Anlage, ohne Auszahlung.|Una quota lineare per bene al mese, senza uscita di cassa.|每项资产每月计提一次直线折旧，无现金流出。|Ежемесячное линейное начисление на актив без выплаты денег.|प्रति परिसंपत्ति प्रति माह एक सीधी किस्त, बिना नकद जावक।|資産ごとに毎月定額で計上し、現金支出は発生しません。|자산별 월 1회 정액 상각하며 현금 유출은 없습니다.
+As taxas entram nos lotes concluídos a partir da vigência. Informe zero explicitamente se não atribuir custo à espera.|Rates apply to batches completed from the effective date. Enter zero if waiting has no assigned cost.|Les tarifs s’appliquent aux lots terminés dès la date d’effet. Saisissez zéro si l’attente est gratuite.|Sätze gelten für ab dem Stichtag abgeschlossene Chargen. Bei kostenlosen Wartezeiten null eingeben.|Le tariffe valgono per i lotti completati dalla decorrenza. Inserisci zero se l’attesa non ha costo.|费率适用于生效日起完成的批次。不计等待成本时请填零。|Ставки действуют для партий, завершённых с даты вступления. Если ожидание не оценивается, введите ноль.|दरें प्रभावी तिथि से पूरे हुए बैचों पर लागू हैं। प्रतीक्षा की लागत न हो तो शून्य भरें।|適用日以降に完成したロットに使います。待機に費用を付けなければゼロを入力します。|시행일 이후 완료한 로트에 적용됩니다. 대기 비용이 없으면 0을 입력하세요.
+Use 0 para domingo até 6 para sábado. Horários em HH:mm. Uma data de exceção substitui a regra semanal.|Use 0 for Sunday through 6 for Saturday and HH:mm for time. An exception date overrides the weekly rule.|Dimanche vaut 0, samedi 6. Utilisez HH:mm. Une exception remplace la règle hebdomadaire.|Sonntag ist 0, Samstag 6. Uhrzeit HH:mm. Ein Ausnahmedatum ersetzt die Wochenregel.|Usa 0 per domenica e 6 per sabato, orari HH:mm. Una data eccezionale sostituisce la regola settimanale.|周日为0，周六为6，时间格式 HH:mm。例外日期覆盖每周规则。|Воскресенье — 0, суббота — 6. Время ЧЧ:мм. Дата исключения заменяет недельное правило.|रविवार 0 से शनिवार 6 तक लिखें। समय HH:mm है। अपवाद तिथि साप्ताहिक नियम बदलती है।|日曜0から土曜6、時刻は HH:mm。例外日は週間ルールより優先します。|일요일 0부터 토요일 6까지 입력하고 시간은 HH:mm을 사용하세요. 예외 일자는 주간 규칙보다 우선합니다.
+Escolha qualquer data do mês encerrado. O fechamento impede novos lançamentos nesse período.|Select any date in the completed month. Closing prevents new entries in that period.|Choisissez une date du mois terminé. La clôture bloque les nouvelles écritures de la période.|Ein Datum des abgelaufenen Monats wählen. Der Abschluss sperrt neue Buchungen für diesen Zeitraum.|Scegli una data del mese concluso. La chiusura impedisce nuove registrazioni nel periodo.|选择已结束月份中的任意一天。月结后该期间不能新增分录。|Выберите любую дату завершённого месяца. Закрытие блокирует новые проводки за период.|समाप्त महीने की कोई तारीख चुनें। समापन के बाद उस अवधि में नई प्रविष्टियाँ रुकती हैं।|終了した月の任意の日を選びます。締めると同期間への追加入力を停止します。|지난달의 날짜를 선택하세요. 마감하면 해당 기간에 새 전표를 입력할 수 없습니다.
+SIMULAÇÃO • Selecione uma referência para reutilizar o snapshot congelado. Sem referência, os custos são copiados na data atual. Cada gravação cria uma versão.|SIMULATION · Choose a reference to reuse a frozen snapshot. Otherwise current costs are copied. Each save creates a version.|SIMULATION · Une référence réutilise un instantané figé. Sinon les coûts actuels sont copiés. Chaque sauvegarde crée une version.|SIMULATION · Referenz für eine gespeicherte Momentaufnahme wählen. Sonst werden aktuelle Kosten kopiert. Jeder Speichervorgang erzeugt eine Version.|SIMULAZIONE · Scegli un riferimento per riusare l’istantanea. Altrimenti si copiano i costi attuali. Ogni salvataggio crea una versione.|模拟 · 选择参考以复用已冻结快照，否则复制当前成本。每次保存会创建新版本。|МОДЕЛЬ · Выберите основу для повторного использования снимка. Иначе копируются текущие затраты. Сохранение создаёт версию.|सिमुलेशन · सुरक्षित स्नैपशॉट दोहराने के लिए संदर्भ चुनें, अन्यथा आज की लागत ली जाएगी। हर बार सहेजने पर संस्करण बनता है।|シミュレーション：参照を選ぶと保存済みの原価を再利用します。未指定なら現行原価を複製し、保存ごとに版を作成します。|시뮬레이션 · 참조를 선택하면 고정된 스냅샷을 사용하고 미선택 시 현재 원가를 복사합니다. 저장할 때마다 버전이 생깁니다.
+O intervalo é em dias. Zero desativa o backup periódico. A cor do texto sobre o destaque é ajustada para contraste.|The interval is in days. Zero disables scheduled backups. Accent text is adjusted for contrast.|L’intervalle est en jours. Zéro désactive les sauvegardes périodiques. Le texte est ajusté pour le contraste.|Intervall in Tagen. Null deaktiviert regelmäßige Sicherungen. Die Textfarbe wird für ausreichenden Kontrast angepasst.|Intervallo in giorni. Zero disattiva i backup periodici. Il testo si adatta per garantire contrasto.|间隔单位为天。零表示关闭定期备份，文字颜色会根据对比度调整。|Интервал в днях. Ноль отключает периодическое копирование. Цвет текста меняется для контраста.|अंतराल दिनों में है। शून्य आवधिक बैकअप बंद करता है। पाठ का रंग कंट्रास्ट के अनुसार बदलता है।|間隔は日単位で、0なら定期バックアップを停止します。文字色は背景との対比に合わせます。|간격은 일수이며 0은 정기 백업을 끕니다. 글자색은 대비를 위해 조정됩니다.
+Escolha o lançamento para exportar uma cópia do arquivo local.|Choose the entry to export a copy of the local file.|Choisissez l’écriture pour exporter une copie du fichier local.|Buchung zum Export einer lokalen Dateikopie wählen.|Scegli la registrazione per esportare una copia del file locale.|选择分录以导出本地文件副本。|Выберите проводку для экспорта копии локального файла.|स्थानीय फ़ाइल की प्रति निर्यात करने के लिए प्रविष्टि चुनें।|仕訳を選びローカルファイルのコピーを書き出します。|전표를 선택해 로컬 파일 사본을 내보내세요.
+Estorne primeiro as liquidações. Lançamentos já apropriados em lotes preservam seu custo histórico.|Reverse settlements first. Entries allocated to batches retain their historical cost.|Contrepassez d’abord les règlements. Les écritures imputées aux lots conservent leur coût historique.|Zuerst Zahlungen stornieren. Chargen zugeordnete Buchungen behalten ihre historischen Kosten.|Storna prima i pagamenti. Le registrazioni imputate ai lotti conservano il costo storico.|先冲销结算，已分摊到批次的分录保留历史成本。|Сначала сторнируйте оплаты. Отнесённые на партии проводки сохраняют историческую стоимость.|पहले निपटान उलटें। बैच में आवंटित प्रविष्टियाँ अपनी ऐतिहासिक लागत बनाए रखती हैं।|先に決済を取り消します。ロットに配賦済みの仕訳は過去の原価を保持します。|먼저 결제를 취소하세요. 로트에 배부된 전표는 과거 원가를 유지합니다.
+Movimentos de insumos|Material movement|Mouvement de matière|Rohstoffbewegung|Movimento materia prima|原料变动|Движение сырья|सामग्री संचलन|原材料の入出庫|원재료 수불
+Movimentos de produtos|Product movement|Mouvement de produit|Produktbewegung|Movimento prodotto|产品变动|Движение продукции|उत्पाद संचलन|商品の入出庫|제품 수불
+Desconto em R$|Discount amount|Montant de la remise|Rabattbetrag|Sconto in valore|折扣金额|Сумма скидки|छूट की राशि|値引額|할인 금액
+Ativas por lote|Active hours per batch|Heures actives par lot|Arbeitsstunden je Charge|Ore attive per lotto|每批主动工时|Активные часы на партию|प्रति बैच सक्रिय घंटे|ロットあたり作業時間|로트당 작업 시간
+Capacidade|Capacity per operation|Capacité par opération|Kapazität je Arbeitsgang|Capacità per operazione|每次作业容量|Вместимость за цикл|प्रति चक्र क्षमता|1回あたりの処理能力|작업당 용량
+Capacidade do freezer|Freezer capacity (slots)|Capacité du congélateur (places)|Gefrierkapazität (Plätze)|Capacità congelatore (posti)|冷冻容量（位）|Вместимость морозильника (места)|फ्रीज़र क्षमता (स्थान)|冷凍庫容量（区画）|냉동고 용량(칸)
+Consumo|Energy consumption|Consommation d’énergie|Energieverbrauch|Consumo energetico|能耗|Энергопотребление|ऊर्जा खपत|エネルギー消費量|에너지 소비량
+Demanda|Quantity to produce|Quantité à produire|Zu produzierende Menge|Quantità da produrre|计划生产数量|Количество к производству|उत्पादन की मात्रा|製造予定数量|생산할 수량
+Fixos do período|Period fixed costs|Charges fixes de la période|Fixkosten des Zeitraums|Costi fissi del periodo|期间固定成本|Постоянные затраты периода|अवधि की स्थिर लागत|期間固定費|기간 고정비
+Intervalo de backup|Backup interval (days)|Intervalle de sauvegarde (jours)|Sicherungsintervall (Tage)|Intervallo backup (giorni)|备份间隔（天）|Интервал копирования (дни)|बैकअप अंतराल (दिन)|バックアップ間隔（日）|백업 간격(일)
+Ocupação por unidade|Freezer slots per unit|Places au congélateur par unité|Gefrierplätze je Einheit|Posti in congelatore per unità|每单位冷冻占位|Мест в морозильнике на единицу|प्रति इकाई फ्रीज़र स्थान|単位あたりの冷凍庫区画数|단위당 냉동고 공간
+Passivas por lote|Waiting hours per batch|Heures d’attente par lot|Wartestunden je Charge|Ore di attesa per lotto|每批等待工时|Часы ожидания на партию|प्रति बैच प्रतीक्षा घंटे|ロットあたり待機時間|로트당 대기 시간
+Residual|Residual value|Valeur résiduelle|Restwert|Valore residuo|残值|Остаточная стоимость|अवशिष्ट मूल्य|残存価額|잔존 가치
+Tarifa|Energy tariff|Tarif énergétique|Energietarif|Tariffa energetica|能源单价|Тариф на энергию|ऊर्जा दर|電力単価|에너지 단가
+Volume|Projected sales quantity|Quantité de vente prévue|Geplante Absatzmenge|Quantità di vendita prevista|预计销售数量|Плановое количество продаж|अनुमानित बिक्री मात्रा|販売予定数量|예상 판매량
+Login ou senha atual incorretos.|Incorrect username or password.|Identifiant ou mot de passe incorrect.|Benutzername oder Passwort falsch.|Nome utente o password errati.|用户名或密码错误。|Неверное имя или пароль.|नाम या पासवर्ड गलत है।|ユーザー名またはパスワードが違います。|이름 또는 비밀번호가 잘못되었습니다.
+Bloqueio de acesso ativo.|The access lock is enabled.|Le verrouillage est activé.|Die Zugriffssperre ist aktiv.|Il blocco è attivo.|访问锁已启用。|Блокировка включена.|प्रवेश लॉक चालू है।|アクセスロックは有効です。|접근 잠금이 활성화되었습니다.
+Limpeza de testes|Clear test data|Effacer les données de test|Testdaten löschen|Cancella dati di prova|清除测试数据|Очистить тестовые данные|परीक्षण डेटा मिटाएँ|テストデータを消去|테스트 데이터 지우기
+Prometido|Promised date|Date promise|Zugesagter Termin|Data promessa|承诺日期|Обещанная дата|निर्धारित डिलीवरी तिथि|納期|납기
+Ativas reais h|Active hours|Heures actives|Aktive Stunden|Ore attive|主动工时|Активные часы|सक्रिय घंटे|作業時間|작업 시간
+Ativo min|Active time (min)|Temps actif (min)|Arbeitszeit (min)|Tempo attivo (min)|主动时间（分钟）|Активное время (мин)|सक्रिय समय (मिनट)|作業時間（分）|작업 시간(분)
+Ativo planejado min|Planned · Active time (min)|Prévu · Temps actif (min)|Geplant · Arbeitszeit (min)|Pianificato · Tempo attivo (min)|已计划 · 主动时间（分钟）|Запланировано · Активное время (мин)|नियोजित · सक्रिय समय (मिनट)|予定 · 作業時間（分）|계획 · 작업 시간(분)
+Ativo real h|Actual · Active hours|Réalisé · Heures actives|Ist · Aktive Stunden|Effettivo · Ore attive|实际 · 主动工时|Фактически · Активные часы|वास्तविक · सक्रिय घंटे|実績 · 作業時間|실적 · 작업 시간
+Depende de|Preceding step|Étape préalable|Vorgängerschritt|Fase precedente|前置工序|Предыдущий этап|पूर्ववर्ती चरण|先行工程|선행 공정
+Farinha 100%|Flour · 100%|Farine · 100%|Mehl · 100%|Farina · 100%|面粉 · 100%|Мука · 100%|आटा · 100%|小麦粉 · 100%|밀가루 · 100%
+Fechamento UTC|Period closings · UTC|Clôtures · UTC|Periodenabschlüsse · UTC|Chiusure · UTC|结账记录 · UTC|Закрытия периодов · UTC|अवधि समापन · UTC|締め処理 · UTC|마감 내역 · UTC
+Massa bruta g|Gross weight (g)|Masse brute (g)|Bruttomasse (g)|Massa lorda (g)|总重 (g)|Масса брутто (г)|सकल भार (g)|総重量 (g)|총중량(g)
+Passivas reais h|Passive hours|Heures passives|Passive Stunden|Ore passive|等待工时|Часы ожидания|प्रतीक्षा घंटे|待機時間|대기 시간
+Passivo min|Waiting time (min)|Temps d’attente (min)|Wartezeit (min)|Tempo di attesa (min)|等待时间（分钟）|Ожидание (мин)|प्रतीक्षा समय (मिनट)|待機時間（分）|대기 시간(분)
+Passivo planejado min|Planned · Waiting time (min)|Prévu · Temps d’attente (min)|Geplant · Wartezeit (min)|Pianificato · Tempo di attesa (min)|已计划 · 等待时间（分钟）|Запланировано · Ожидание (мин)|नियोजित · प्रतीक्षा समय (मिनट)|予定 · 待機時間（分）|계획 · 대기 시간(분)
+Passivo real h|Actual · Passive hours|Réalisé · Heures passives|Ist · Passive Stunden|Effettivo · Ore passive|实际 · 等待工时|Фактически · Часы ожидания|वास्तविक · प्रतीक्षा घंटे|実績 · 待機時間|실적 · 대기 시간
+Planejada|Planned|Prévu|Geplant|Pianificato|已计划|Запланировано|नियोजित|予定|계획
+Variável|Variable costs|Charges variables|Variable Kosten|Costi variabili|变动成本|Переменные затраты|परिवर्ती लागत|変動費|변동비
+Vida útil meses|Useful life (months)|Durée de vie (mois)|Nutzungsdauer (Monate)|Vita utile (mesi)|使用寿命（月）|Срок службы (мес.)|उपयोगी जीवन (महीने)|耐用期間（月）|내용연수(개월)
+Cancelado|Canceled|Annulée|Storniert|Annullata|已取消|Отменена|रद्द|取消済み|취소됨
+Orçamento de venda|Quotation|Devis|Angebot|Preventivo|报价|Предложение|कोटेशन|見積|견적
+Liberar reserva|Release reservations|Libérer les réservations|Reservierungen freigeben|Libera prenotazioni|释放预留|Снять резервы|आरक्षण हटाएँ|引当解除|예약 해제
+Limpeza de testes · 1 de 3|Clear test data · 1/3|Effacer les données de test · 1/3|Testdaten löschen · 1/3|Cancella dati di prova · 1/3|清除测试数据 · 1/3|Очистить тестовые данные · 1/3|परीक्षण डेटा मिटाएँ · 1/3|テストデータを消去 · 1/3|테스트 데이터 지우기 · 1/3
+Limpeza de testes · 3 de 3|Clear test data · 3/3|Effacer les données de test · 3/3|Testdaten löschen · 3/3|Cancella dati di prova · 3/3|清除测试数据 · 3/3|Очистить тестовые данные · 3/3|परीक्षण डेटा मिटाएँ · 3/3|テストデータを消去 · 3/3|테스트 데이터 지우기 · 3/3
+1 de 3|1/3|1/3|1/3|1/3|1/3|1/3|1/3|1/3|1/3
+2 de 3|2/3|2/3|2/3|2/3|2/3|2/3|2/3|2/3|2/3
+3 de 3|3/3|3/3|3/3|3/3|3/3|3/3|3/3|3/3|3/3
+1 de 3 · Conferir o registro|1/3 · Review record|1/3 · Vérifier la fiche|1/3 · Eintrag prüfen|1/3 · Verifica record|1/3 · 核对记录|1/3 · Проверить запись|1/3 · रिकॉर्ड जाँचें|1/3 · 記録を確認|1/3 · 기록 검토
+2 de 3 · Confirmar a intenção|2/3 · Confirm intent|2/3 · Confirmer l’intention|2/3 · Absicht bestätigen|2/3 · Conferma intenzione|2/3 · 确认意图|2/3 · Подтвердить намерение|2/3 · इरादे की पुष्टि करें|2/3 · 意思を確認|2/3 · 의사 확인
+3 de 3 · Confirmar a alteração|3/3 · Confirm change|3/3 · Confirmer la modification|3/3 · Änderung bestätigen|3/3 · Conferma modifica|3/3 · 确认更改|3/3 · Подтвердить изменение|3/3 · बदलाव की पुष्टि करें|3/3 · 変更を確定|3/3 · 변경 확인
+1 de 3 · Revisar a limpeza|1/3 · Review data cleanup|1/3 · Vérifier l’effacement|1/3 · Datenlöschung prüfen|1/3 · Verifica cancellazione|1/3 · 核对清理操作|1/3 · Проверить очистку|1/3 · सफ़ाई की समीक्षा|1/3 · 消去内容を確認|1/3 · 삭제 내용 검토
+3 de 3 · Apagar os dados?|3/3 · Erase data?|3/3 · Effacer les données ?|3/3 · Daten löschen?|3/3 · Cancellare i dati?|3/3 · 删除数据？|3/3 · Удалить данные?|3/3 · डेटा मिटाएँ?|3/3 · データを消去しますか？|3/3 · 데이터를 삭제할까요?
+Agenda do período|Schedule · Selected period|Planning · Période sélectionnée|Terminplan · Gewählter Zeitraum|Agenda · Periodo selezionato|日程 · 所选期间|Расписание · Выбранный период|कार्यसूची · चुनी अवधि|予定表 · 選択期間|일정 · 선택 기간
+Caixa realizado no período|Account statement · Selected period|Relevé de compte · Période sélectionnée|Kontoauszug · Gewählter Zeitraum|Estratto conto · Periodo selezionato|流水明细 · 所选期间|Выписка · Выбранный период|खाता विवरण · चुनी अवधि|入出金明細 · 選択期間|거래 명세 · 선택 기간
+Competência no período|Management ledger · Selected period|Grand livre de gestion · Période sélectionnée|Betriebsbuch · Gewählter Zeitraum|Libro gestionale · Periodo selezionato|管理账簿 · 所选期间|Управленческий регистр · Выбранный период|प्रबंधन बही · चुनी अवधि|管理元帳 · 選択期間|관리 원장 · 선택 기간
+Comprovantes do período|Receipts · Selected period|Justificatifs · Période sélectionnée|Belege · Gewählter Zeitraum|Giustificativi · Periodo selezionato|凭证 · 所选期间|Подтверждения · Выбранный период|रसीदें · चुनी अवधि|証憑 · 選択期間|증빙 · 선택 기간
+Data planejada no período|Planned date · Selected period|Date prévue · Période sélectionnée|Plandatum · Gewählter Zeitraum|Data prevista · Periodo selezionato|计划日期 · 所选期间|Плановая дата · Выбранный период|नियोजित तिथि · चुनी अवधि|予定日 · 選択期間|예정일 · 선택 기간
+Emissão no período|Issue date · Selected period|Date d’émission · Période sélectionnée|Ausstellungsdatum · Gewählter Zeitraum|Data di emissione · Periodo selezionato|开单日期 · 所选期间|Дата оформления · Выбранный период|जारी करने की तिथि · चुनी अवधि|発行日 · 選択期間|발행일 · 선택 기간
+Entregas válidas no período|Delivered · Selected period|Livré · Période sélectionnée|Geliefert · Gewählter Zeitraum|Consegnato · Periodo selezionato|已交付 · 所选期间|Доставлено · Выбранный период|वितरित · चुनी अवधि|納品済み · 選択期間|납품됨 · 선택 기간
+Lotes concluídos no período|Finished batches · Selected period|Lots de produits finis · Période sélectionnée|Fertigwarenchargen · Gewählter Zeitraum|Lotti finiti · Periodo selezionato|成品批次 · 所选期间|Партии продукции · Выбранный период|तैयार बैच · चुनी अवधि|完成品ロット · 選択期間|완제품 로트 · 선택 기간
+Meses no período|Month · Selected period|Mois · Période sélectionnée|Monat · Gewählter Zeitraum|Mese · Periodo selezionato|月份 · 所选期间|Месяц · Выбранный период|माह · चुनी अवधि|月 · 選択期間|월 · 선택 기간
+Movimentos no período|Movement · Selected period|Mouvement · Période sélectionnée|Bewegung · Gewählter Zeitraum|Movimento · Periodo selezionato|变动 · 所选期间|Движение · Выбранный период|संचलन · चुनी अवधि|移動 · 選択期間|이동 · 선택 기간
+Pedidos emitidos no período|Orders · Selected period|Commandes · Période sélectionnée|Aufträge · Gewählter Zeitraum|Ordini · Periodo selezionato|订单 · 所选期间|Заказы · Выбранный период|ऑर्डर · चुनी अवधि|注文一覧 · 選択期間|주문 목록 · 선택 기간
+Recebimento no período|Received on · Selected period|Reçu le · Période sélectionnée|Eingegangen am · Gewählter Zeitraum|Ricevuto il · Periodo selezionato|收货日期 · 所选期间|Дата поступления · Выбранный период|प्राप्ति तिथि · चुनी अवधि|入荷日 · 選択期間|입고일 · 선택 기간
+Resultados atribuídos no período|Attributed profit · Selected period|Résultat attribué · Période sélectionnée|Zugeordnetes Ergebnis · Gewählter Zeitraum|Risultato attribuito · Periodo selezionato|归属利润 · 所选期间|Отнесённый результат · Выбранный период|आवंटित लाभ · चुनी अवधि|帰属損益 · 選択期間|귀속 손익 · 선택 기간
+Saídas líquidas no período|Net units · Selected period|Unités nettes · Période sélectionnée|Nettoeinheiten · Gewählter Zeitraum|Unità nette · Periodo selezionato|净数量 · 所选期间|Количество нетто · Выбранный период|निवल इकाइयाँ · चुनी अवधि|正味数量 · 選択期間|순수량 · 선택 기간
+Vencimentos no período|Due date · Selected period|Échéance · Période sélectionnée|Fälligkeit · Gewählter Zeitraum|Scadenza · Periodo selezionato|到期日 · 所选期间|Срок платежа · Выбранный период|देय तिथि · चुनी अवधि|期日 · 選択期間|만기일 · 선택 기간
+Eventos no período • data local|Event · Selected period|Événement · Période sélectionnée|Ereignis · Gewählter Zeitraum|Evento · Periodo selezionato|事件 · 所选期间|Событие · Выбранный период|घटना · चुनी अवधि|イベント · 選択期間|이벤트 · 선택 기간
+Dom|Sun|dim.|So|dom|周日|вс|रवि|日|일
+Seg|Mon|lun.|Mo|lun|周一|пн|सोम|月|월
+Ter|Tue|mar.|Di|mar|周二|вт|मंगल|火|화
+Qua|Wed|mer.|Mi|mer|周三|ср|बुध|水|수
+Qui|Thu|jeu.|Do|gio|周四|чт|गुरु|木|목
+Sex|Fri|ven.|Fr|ven|周五|пт|शुक्र|金|금
+Sáb|Sat|sam.|Sa|sab|周六|сб|शनि|土|토
+Calendário geral|Business calendar|Calendrier général|Betriebskalender|Calendario generale|业务日历|Общий календарь|व्यावसायिक कैलेंडर|業務カレンダー|업무 달력
+Hoje|Today|Aujourd’hui|Heute|Oggi|今天|Сегодня|आज|今日|오늘
+Nenhum evento neste dia.|No events on this day.|Aucun événement ce jour-là.|Keine Termine an diesem Tag.|Nessun evento in questo giorno.|当天无事件。|На этот день событий нет.|इस दिन कोई घटना नहीं है।|この日の予定はありません。|이날 일정이 없습니다.
+Equivalência|Unit equivalence|Équivalence des unités|Einheitenverhältnis|Equivalenza tra unità|单位换算关系|Соотношение единиц|इकाई समतुल्यता|単位の換算比|단위 환산 비율
+Vencimento do cliente|Customer payment due|Échéance du client|Zahlungsziel des Kunden|Scadenza del cliente|客户付款到期日|Срок платежа клиента|ग्राहक भुगतान की नियत तिथि|顧客の支払期日|고객 결제 기한
+Vencimento dos encargos|Charges due date|Échéance des frais|Fälligkeit der Gebühren|Scadenza degli oneri|费用到期日|Срок уплаты сборов|शुल्क की नियत तिथि|諸費用の支払期日|부대 비용 납부 기한
+Trocar moeda|Change currency|Changer de devise|Währung wechseln|Cambia valuta|更改币种|Сменить валюту|मुद्रा बदलें|通貨を変更|통화 변경
+Trocar a moeda apagará todos os cadastros e operações atuais. Seus backups serão preservados.|Changing currency will erase all current records and transactions. Your backups will be preserved.|Changer de devise effacera toutes les fiches et opérations actuelles. Vos sauvegardes seront conservées.|Der Währungswechsel löscht alle aktuellen Stammdaten und Vorgänge. Ihre Sicherungen bleiben erhalten.|Cambiare valuta cancellerà tutti i dati e le operazioni correnti. I backup saranno conservati.|更改币种将清除当前所有档案和交易。您的备份将会保留。|Смена валюты удалит все текущие записи и операции. Резервные копии сохранятся.|मुद्रा बदलने पर सभी वर्तमान रिकॉर्ड और लेनदेन मिट जाएंगे। आपके बैकअप सुरक्षित रहेंगे।|通貨を変更すると現在の登録内容と取引がすべて消去されます。バックアップは保持されます。|통화를 변경하면 현재 등록 자료와 거래가 모두 삭제됩니다. 백업은 유지됩니다.
+Indisponível|Unavailable|Indisponible|Nicht verfügbar|Non disponibile|不可用|Недоступно|अनुपलब्ध|利用不可|사용 불가
+Previsto|Forecast|Prévision|Prognose|Previsto|预计|План|अनुमानित|予測|예정
+Informe uma equivalência maior que zero.|Enter a unit equivalence greater than zero.|Indiquez une équivalence supérieure à zéro.|Ein Einheitenverhältnis größer als null eingeben.|Inserisci un’equivalenza maggiore di zero.|请输入大于零的换算关系。|Введите коэффициент больше нуля.|शून्य से अधिक इकाई अनुपात भरें।|ゼロより大きい換算比を入力してください。|0보다 큰 환산 비율을 입력하세요.
+Custo na unidade da primeira ficha|Cost per first recipe unit|Coût par unité de la première fiche|Kosten je Einheit des ersten Rezepts|Costo per unità della prima ricetta|按第一份配方单位计算的成本|Стоимость в единицах первой рецептуры|पहली विधि की इकाई में लागत|最初のレシピの単位あたり原価|첫 레시피 단위당 원가
+
+Fichas e receitas|Recipe library|Fiches et recettes|Rezeptbibliothek|Schede e ricette|配方与食谱|Карточки и рецепты|रेसिपी संग्रह|レシピ一覧|레시피 목록
+Abrir ficha|Open recipe sheet|Ouvrir la fiche|Rezeptblatt öffnen|Apri scheda|打开配方卡|Открыть карточку|रेसिपी कार्ड खोलें|レシピを開く|레시피 열기
+Modo de preparo|Preparation method|Mode de préparation|Zubereitung|Procedimento|制作方法|Способ приготовления|बनाने की विधि|作り方|조리 방법
+Salvar nova versão|Save new version|Enregistrer une nouvelle version|Neue Version speichern|Salva nuova versione|保存新版本|Сохранить новую версию|नया संस्करण सहेजें|新しい版を保存|새 버전 저장
+Intermediário do estoque|Stocked intermediate|Préparation en stock|Zwischenprodukt aus Lagerbestand|Semilavorato a magazzino|库存半成品|Полуфабрикат со склада|स्टॉक से अर्धनिर्मित उत्पाद|在庫の中間製品|재고 반제품
+Gráfico de estoque|Stock chart|Graphique des stocks|Bestandsdiagramm|Grafico delle scorte|库存图表|Диаграмма запасов|स्टॉक चार्ट|在庫グラフ|재고 차트
+Voltar à tabela|Back to table|Retour au tableau|Zurück zur Tabelle|Torna alla tabella|返回表格|Вернуться к таблице|तालिका पर लौटें|表に戻る|표로 돌아가기
+Saldo físico|Physical stock|Stock physique|Physischer Bestand|Giacenza fisica|实际库存|Фактический остаток|भौतिक स्टॉक|実在庫|실재고
+Traço dourado · estoque mínimo|Gold line · minimum stock|Trait doré · stock minimum|Goldene Linie · Mindestbestand|Linea dorata · scorta minima|金线 · 最低库存|Золотая линия · минимальный запас|सुनहरी रेखा · न्यूनतम स्टॉक|金色の線 · 最低在庫|금색 선 · 최소 재고
+Componentes sem custo|Components missing costs|Composants sans coût renseigné|Komponenten ohne Kostenangabe|Componenti con costo mancante|缺少成本的成分|Компоненты без данных о стоимости|बिना लागत विवरण वाले घटक|原価未登録の構成品|원가 미등록 구성품
+Custo variável do lote|Variable batch cost|Coût variable du lot|Variable Chargenkosten|Costo variabile del lotto|批次可变成本|Переменная себестоимость партии|बैच की परिवर्ती लागत|ロットの変動費|로트 변동비
+Detalhes do cálculo|Calculation details|Détail du calcul|Berechnungsdetails|Dettagli del calcolo|计算明细|Подробности расчёта|गणना विवरण|計算の詳細|계산 내역
+Nenhuma ficha cadastrada.|No recipe sheets yet.|Aucune fiche enregistrée.|Noch keine Rezeptblätter vorhanden.|Nessuna scheda registrata.|尚无配方卡。|Карточки пока отсутствуют.|अभी कोई रेसिपी कार्ड नहीं है।|登録済みのレシピはありません。|등록된 레시피가 없습니다.
+Todas as versões cadastradas|All saved versions|Toutes les versions enregistrées|Alle gespeicherten Versionen|Tutte le versioni salvate|所有已保存版本|Все сохранённые версии|सभी सहेजे गए संस्करण|保存されたすべての版|저장된 모든 버전
+Lote de destino|Destination batch|Lot destinataire|Zielcharge|Lotto di destinazione|目标批次|Партия-получатель|गंतव्य बैच|使用先ロット|사용 대상 로트
+Consumo intermediário|Intermediate consumption|Consommation de préparation|Verbrauch eines Zwischenprodukts|Consumo di semilavorato|半成品耗用|Расход полуфабриката|अर्धनिर्मित उत्पाद की खपत|中間製品の消費|반제품 소비
+Modo escuro|Dark mode|Mode sombre|Dunkelmodus|Modalità scura|深色模式|Тёмный режим|डार्क मोड|ダークモード|다크 모드
+Preparação intermediária|Intermediate preparation|Préparation intermédiaire|Zwischenprodukt|Semilavorato|半成品|Полуфабрикат|अर्धनिर्मित उत्पाद|中間製品|반제품
+Abrir pasta de backups|Open backup folder|Ouvrir le dossier des sauvegardes|Sicherungsordner öffnen|Apri cartella dei backup|打开备份文件夹|Открыть папку резервных копий|बैकअप फ़ोल्डर खोलें|バックアップフォルダーを開く|백업 폴더 열기
+Para usar gramas, informe o peso líquido no cadastro do produto.|To use grams, enter the net weight in the product details.|Pour utiliser les grammes, renseignez le poids net dans la fiche produit.|Um Gramm zu verwenden, geben Sie das Nettogewicht in den Produktdaten ein.|Per usare i grammi, inserisci il peso netto nella scheda prodotto.|若要使用克，请在产品信息中填写净重。|Чтобы использовать граммы, укажите массу нетто в карточке продукта.|ग्राम में दर्ज करने के लिए उत्पाद के विवरण में शुद्ध वज़न भरें।|グラムを使うには、商品情報に正味重量を入力してください。|그램을 사용하려면 제품 정보에 순중량을 입력하세요.
+Agenda do dia|Today's agenda|Agenda du jour|Tagesagenda|Agenda del giorno|今日待办|Дела на сегодня|आज की कार्यसूची|今日の予定|오늘의 일정

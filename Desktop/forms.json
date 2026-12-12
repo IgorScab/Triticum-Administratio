@@ -1,0 +1,722 @@
+{
+  "forms": {
+    "Cliente": {
+      "fields": [
+        "Editar@allCustomers",
+        "Nome!",
+        "Contato",
+        "Endereço",
+        "Observações",
+        "Ativo=Sim/Não"
+      ],
+      "note": "Para alterar um cliente cadastrado, selecione o nome em Editar.",
+      "grids": []
+    },
+    "Fornecedor": {
+      "fields": [
+        "Editar@allSuppliers",
+        "Nome!",
+        "Contato",
+        "Endereço",
+        "Observações",
+        "Ativo=Sim/Não"
+      ],
+      "note": "Fornecedores cadastrados aqui ficam disponíveis nas compras.",
+      "grids": []
+    },
+    "Pessoa": {
+      "fields": [
+        "Editar@party",
+        "Nome!",
+        "Tipo=Cliente/Fornecedor",
+        "Contato",
+        "Endereço",
+        "Observações",
+        "Ativo=Sim/Não"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Insumo": {
+      "fields": [
+        "Editar@material",
+        "Nome!",
+        "Tipo=Ingrediente/Embalagem/Consumível",
+        "Unidade=g/ml/un",
+        "Categoria",
+        "Local",
+        "Mínimo",
+        "Ativo=Sim/Não",
+        "Limpar fornecedores=Não/Sim"
+      ],
+      "note": "",
+      "grids": [
+        "Fornecedores possíveis"
+      ]
+    },
+    "Produto": {
+      "fields": [
+        "Editar@product",
+        "Nome!",
+        "Tipo=Estocável/Encomenda/Base",
+        "Unidade=un/g/ml",
+        "Categoria",
+        "Conservação",
+        "Critério de validade",
+        "Peso líquido (g)",
+        "Unidades por embalagem",
+        "Ocupação por unidade",
+        "Preço manual",
+        "Ativo=Sim/Não"
+      ],
+      "note": "Cadastre cada variante com seu nome comercial. Informe as condições de conservação e a justificativa de validade que você validou.",
+      "grids": []
+    },
+    "Compra": {
+      "fields": [
+        "Insumo@raw!",
+        "Fornecedor@supplier",
+        "Compra em#",
+        "Data#",
+        "Embalagem comercial!",
+        "Quantidade comercial!",
+        "Conteúdo por embalagem!",
+        "Unidade do conteúdo=g/kg/ml/L/un",
+        "Densidade g/ml",
+        "Preço total!",
+        "Desconto",
+        "Frete",
+        "Taxas",
+        "Lote",
+        "Validade?",
+        "Vencimento financeiro#",
+        "Nome da conta a pagar",
+        "Pago agora",
+        "Conta",
+        "Meio"
+      ],
+      "note": "Data é o recebimento. O conteúdo multiplicado pela quantidade comercial entra na unidade-base do insumo.",
+      "grids": []
+    },
+    "Movimento de insumo": {
+      "fields": [
+        "Lote de insumo@rawlot!",
+        "Data#",
+        "Tipo=Perda/Descarte/Consumo interno/Ajuste de saída/Devolução ao fornecedor/Ajuste de entrada",
+        "Quantidade!",
+        "Valor da entrada",
+        "Motivo!"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Ficha técnica": {
+      "fields": [
+        "Produto ou base@catalog!",
+        "Estado=Ativa/Rascunho/Arquivada",
+        "Rendimento!",
+        "Capacidade da fornada!",
+        "Massa bruta (g)",
+        "Observações",
+        "Modo de preparo"
+      ],
+      "note": "Selecione o produto para carregar a ficha e editar os campos, a composição e as etapas. As quantidades correspondem ao rendimento total.",
+      "grids": [
+        "Composição",
+        "Etapas"
+      ]
+    },
+    "Arquivar ficha": {
+      "fields": [
+        "Ficha@version!"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Escalonar e custear": {
+      "fields": [
+        "Ficha@version!",
+        "Demanda!"
+      ],
+      "note": "A consulta mostra consumo, custo médio atual e quantidade de fornadas.",
+      "grids": []
+    },
+    "Comparar fichas": {
+      "fields": [
+        "Ficha@version!",
+        "Outra ficha@version!",
+        "Demanda!",
+        "Equivalência"
+      ],
+      "note": "Ambas as versões usam os custos atuais para isolar a diferença de formulação.",
+      "grids": []
+    },
+    "Ordem de produção": {
+      "fields": [
+        "Ficha@activeRecipe!",
+        "Pedido@openOrder",
+        "Demanda!",
+        "Data planejada#",
+        "Prioridade=Normal/Alta/Baixa"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Programar etapa": {
+      "fields": [
+        "Ordem@openJob!",
+        "Número da etapa!",
+        "Data#",
+        "Hora inicial!",
+        "Carga do recurso!",
+        "Aceitar conflito=Não/Sim"
+      ],
+      "note": "Use HH:mm. A duração e o equipamento vêm da etapa da ficha.",
+      "grids": []
+    },
+    "Situação da OP": {
+      "fields": [
+        "Ordem@openJob!",
+        "Situação=Liberada/Em execução/Cancelada"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Concluir produção": {
+      "fields": [
+        "Ordem@openJob!",
+        "Data#",
+        "Rendimento real!",
+        "Validade?",
+        "Horas ativas",
+        "Horas passivas",
+        "Custo direto adicional",
+        "Vencimento financeiro?",
+        "Despesa de origem@fixed",
+        "Fixo a apropriar",
+        "Observações"
+      ],
+      "note": "Informe horas efetivas atribuídas somente a esta ordem. O consumo padrão vem do plano. Substitua as quantidades ou selecione lotes se o consumo real divergiu. Se preencher intervalos, o sistema calcula as horas e verifica sobreposições. Use dd/MM/aaaa HH:mm.",
+      "grids": [
+        "Consumo real",
+        "Apontamentos de tempo"
+      ]
+    },
+    "Pedido": {
+      "fields": [
+        "Cliente@customer",
+        "Data#",
+        "Data prometida#",
+        "Modalidade=Retirada/Entrega",
+        "Situação inicial=Confirmado/Orçamento",
+        "Desconto geral",
+        "Custo de entrega",
+        "Taxa %",
+        "Tributo %",
+        "Sinal",
+        "Vencimento financeiro?",
+        "Conta",
+        "Meio",
+        "Observações"
+      ],
+      "note": "O sinal movimenta caixa. A entrega reconhece a venda. Para venda avulsa, deixe o cliente em branco e registre a entrega.",
+      "grids": [
+        "Itens"
+      ]
+    },
+    "Situação do pedido": {
+      "fields": [
+        "Pedido@pendingOrder!",
+        "Situação=Confirmado/Em produção/Pronto"
+      ],
+      "note": "Ao marcar Pronto, o aplicativo reserva os produtos em lotes válidos para este pedido.",
+      "grids": []
+    },
+    "Reservar": {
+      "fields": [
+        "Item do pedido@orderItem!",
+        "Ação=Reservar/Liberar reservas",
+        "Lote acabado@finished",
+        "Quantidade"
+      ],
+      "note": "Sem seleção de lote, a reserva prioriza o primeiro a vencer.",
+      "grids": []
+    },
+    "Entregar": {
+      "fields": [
+        "Pedido@openOrder!",
+        "Data#",
+        "Vencimento do cliente",
+        "Vencimento dos encargos?"
+      ],
+      "note": "Confirme a saída física dos itens e o reconhecimento da receita.",
+      "grids": []
+    },
+    "Cancelar ou devolver": {
+      "fields": [
+        "Pedido@pendingReturn!",
+        "Data#",
+        "Motivo!"
+      ],
+      "note": "A devolução integral repõe os lotes. Registre um descarte se o produto retornado estiver impróprio. Valores recebidos geram um título de reembolso.",
+      "grids": []
+    },
+    "Movimento de produto": {
+      "fields": [
+        "Lote acabado@finished!",
+        "Data#",
+        "Tipo=Descarte/Perda/Consumo interno/Ajuste de saída/Ajuste de entrada",
+        "Quantidade!",
+        "Motivo!",
+        "Custo do ajuste"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Renomear conta a pagar": {
+      "fields": [
+        "Título@payable!",
+        "Novo nome!"
+      ],
+      "note": "O nome identifica o título no financeiro. O valor e os vínculos da conta são preservados.",
+      "grids": []
+    },
+    "Liquidar conta": {
+      "fields": [
+        "Título@bill!",
+        "Data#",
+        "Valor!",
+        "Conta!",
+        "Meio!"
+      ],
+      "note": "Selecione o título para preencher o saldo em aberto. Para pagar ou receber uma parte, altere o valor.",
+      "grids": []
+    },
+    "Estornar liquidação": {
+      "fields": [
+        "Liquidação@paid!",
+        "Data#",
+        "Motivo!"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Lançamento": {
+      "fields": [
+        "Data#",
+        "Tipo=Despesa fixa/Despesa variável/Extraordinária/Mão de obra paga/Aporte/Retirada/Investimento/Outras receitas",
+        "Descrição!",
+        "Categoria",
+        "Valor!",
+        "Vencimento financeiro#",
+        "Liquidado agora",
+        "Conta",
+        "Meio",
+        "Comprovante"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Transferência": {
+      "fields": [
+        "Data#",
+        "Origem!",
+        "Destino!",
+        "Valor!"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Equipamento": {
+      "fields": [
+        "Editar@allEquipment",
+        "Ativo=Sim/Não",
+        "Nome!",
+        "Categoria",
+        "Modelo",
+        "Capacidade",
+        "Unidade de capacidade=un/bandejas/kg/L/posições",
+        "Tarifa",
+        "Consumo",
+        "Origem do consumo=Não informado/Estimado/Medido",
+        "Critério=Por hora/Por lote",
+        "Aquisição?",
+        "Valor do ativo",
+        "Residual",
+        "Vida útil (meses)",
+        "Gerar investimento=Não/Sim",
+        "Observações"
+      ],
+      "note": "Capacidade e carga agendada usam a mesma unidade operacional. Registre manutenção, restrições e origem da avaliação nas observações.",
+      "grids": []
+    },
+    "Depreciação": {
+      "fields": [
+        "Equipamento@equip!",
+        "Data#"
+      ],
+      "note": "Uma parcela linear por ativo por mês, sem saída de caixa.",
+      "grids": []
+    },
+    "Taxas horárias": {
+      "fields": [
+        "Vigência#",
+        "Hora ativa!",
+        "Hora passiva!"
+      ],
+      "note": "As taxas entram nos lotes concluídos a partir da vigência. Informe zero explicitamente se não atribuir custo à espera.",
+      "grids": []
+    },
+    "Disponibilidade": {
+      "fields": [
+        "Dia da semana!",
+        "Exceção?",
+        "Início!",
+        "Fim!"
+      ],
+      "note": "Use 0 para domingo até 6 para sábado. Horários em HH:mm. Uma data de exceção substitui a regra semanal.",
+      "grids": []
+    },
+    "Despesa recorrente": {
+      "fields": [
+        "Descrição!",
+        "Categoria",
+        "Valor!",
+        "Dia de vencimento!"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Gerar competência": {
+      "fields": [
+        "Recorrência@recurrence!",
+        "Data#"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Fechar mês": {
+      "fields": [
+        "Mês#"
+      ],
+      "note": "Escolha qualquer data do mês encerrado. O fechamento impede novos lançamentos nesse período.",
+      "grids": []
+    },
+    "Reabrir mês": {
+      "fields": [
+        "Mês#",
+        "Motivo!"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Preferências": {
+      "fields": [
+        "Nome do negócio!",
+        "Tema=Claro/Escuro",
+        "Destaque HEX!",
+        "Fuso horário!",
+        "Dias de alerta!",
+        "Capacidade do freezer",
+        "Intervalo de backup!",
+        "Backups mantidos!",
+        "Separador CSV=SEMICOLON/,/|"
+      ],
+      "note": "O intervalo é em dias. Zero desativa o backup periódico. A cor do texto sobre o destaque é ajustada para contraste.",
+      "grids": []
+    },
+    "Cenário": {
+      "fields": [
+        "Nome!",
+        "Cenário de referência@scenario",
+        "Horizonte (dias)!",
+        "Fixos do período",
+        "Investimento inicial",
+        "Capital de giro",
+        "Horas disponíveis",
+        "Prazo a receber (dias)",
+        "Prazo a pagar (dias)",
+        "Meta de lucro",
+        "Somar compromissos do snapshot=Não/Sim"
+      ],
+      "note": "SIMULAÇÃO • Selecione uma referência para reutilizar o snapshot congelado. Sem referência, os custos são copiados na data atual. Cada gravação cria uma versão.",
+      "grids": [
+        "Mix",
+        "Variação por insumo"
+      ]
+    },
+    "Detalhar cenário": {
+      "fields": [
+        "Cenário@scenario!"
+      ],
+      "note": "",
+      "grids": []
+    },
+    "Precificar": {
+      "fields": [
+        "Ficha@version!",
+        "Preço manual",
+        "Margem-alvo %",
+        "Markup %",
+        "Deduções %",
+        "Variável por unidade",
+        "Fixo do período",
+        "Meta de lucro",
+        "Energia por fornada"
+      ],
+      "note": "O cálculo usa o custo variável da ficha e as premissas informadas.",
+      "grids": []
+    },
+    "Venda avulsa": {
+      "grids": [
+        "Itens"
+      ],
+      "fields": [
+        "Cliente@customer",
+        "Data#",
+        "Modalidade=Retirada/Entrega",
+        "Desconto geral",
+        "Custo de entrega",
+        "Taxa %",
+        "Tributo %",
+        "Sinal",
+        "Conta",
+        "Meio",
+        "Vencimento financeiro?",
+        "Observações"
+      ],
+      "note": "A venda baixa os lotes disponíveis e reconhece a receita na mesma transação. Em Sinal, informe o valor recebido agora, inclusive o total para venda à vista."
+    },
+    "Salvar comprovante": {
+      "note": "Escolha o lançamento para exportar uma cópia do arquivo local.",
+      "grids": [],
+      "fields": [
+        "Lançamento@attachment!"
+      ]
+    },
+    "Estornar lançamento": {
+      "note": "Estorne primeiro as liquidações. Lançamentos já apropriados em lotes preservam seu custo histórico.",
+      "grids": [],
+      "fields": [
+        "Lançamento@posting!",
+        "Data#",
+        "Motivo!"
+      ]
+    }
+  },
+  "tables": {
+    "Composição": "Insumo@raw;Base@base;Preparação intermediária@stockRecipe;Quantidade!;Perda %;Farinha=Não/Sim",
+    "Etapas": "Etapa!;Ativo (min);Passivo (min);Equipamento@equip;Temperatura °C;Depende da etapa;Observações",
+    "Consumo real": "Insumo@raw!;Quantidade!;Lote de insumo@rawlot",
+    "Itens": "Produto@final!;Quantidade!;Preço unitário;Desconto %;Desconto em R$",
+    "Mix": "Ficha@version;Produto hipotético;Volume!;Preço base;Preço Δ %;Custo base por unidade;Custo Δ %;Perda adicional %;Ativas por lote;Passivas por lote;Energia por lote;Capacidade por lote;Variável por unidade;Deduções %",
+    "Variação por insumo": "Insumo@raw!;Variação %!",
+    "Fornecedores possíveis": "Fornecedor@supplier!;Embalagem comercial",
+    "Apontamentos de tempo": "Tipo=Ativo/Passivo;Início!;Fim!"
+  },
+  "pages": {
+    "Visão geral": [
+      [
+        "Vendas recentes",
+        "Validades",
+        "Agenda",
+        "Contas em aberto"
+      ],
+      [
+        "Gráficos de caixa"
+      ]
+    ],
+    "Agenda do dia": [[], []],
+    "Calendário geral": [
+      [],
+      []
+    ],
+    "Produtos": [
+      [
+        "Produtos"
+      ],
+      [
+        "Produto"
+      ]
+    ],
+    "Fichas e receitas": [
+      [
+        "Fichas"
+      ],
+      [
+        "Abrir ficha",
+        "Ficha técnica",
+        "Escalonar e custear",
+        "Comparar fichas",
+        "Precificar",
+        "Arquivar ficha"
+      ]
+    ],
+    "Insumos": [
+      [
+        "Insumos",
+        "Compras",
+        "Histórico de preços",
+        "Vínculos de fornecimento"
+      ],
+      [
+        "Insumo",
+        "Compra",
+        "Gráfico de preços"
+      ]
+    ],
+    "Estoque": [
+      [
+        "Saldo de insumos",
+        "Lotes de insumos",
+        "Lotes acabados",
+        "Reservas",
+        "Validades",
+        "Movimentos de insumos",
+        "Movimentos de produtos"
+      ],
+      [
+        "Gráfico de estoque",
+        "Movimento de insumo",
+        "Movimento de produto",
+        "Reservar"
+      ]
+    ],
+    "Produção": [
+      [
+        "Ordens",
+        "Agenda",
+        "Etapas",
+        "Disponibilidade",
+        "Desvios da produção",
+        "Apontamentos"
+      ],
+      [
+        "Ordem de produção",
+        "Programar etapa",
+        "Situação da OP",
+        "Concluir produção",
+        "Calendário"
+      ]
+    ],
+    "Clientes e fornecedores": [
+      [
+        "Clientes",
+        "Fornecedores",
+        "Histórico de clientes"
+      ],
+      [
+        "Cliente",
+        "Fornecedor"
+      ]
+    ],
+    "Encomendas": [
+      [
+        "Pedidos",
+        "Itens dos pedidos",
+        "Reservas",
+        "Histórico de clientes"
+      ],
+      [
+        "Pedido",
+        "Entregar",
+        "Situação do pedido",
+        "Cancelar ou devolver",
+        "Venda avulsa"
+      ]
+    ],
+    "Financeiro": [
+      [
+        "Contas em aberto",
+        "Extrato",
+        "Livro gerencial",
+        "DRE e indicadores",
+        "Caixa previsto",
+        "Recorrências",
+        "Fechamentos",
+        "Comprovantes"
+      ],
+      [
+        "Liquidar conta",
+        "Renomear conta a pagar",
+        "Lançamento",
+        "Transferência",
+        "Estornar liquidação",
+        "Despesa recorrente",
+        "Gerar competência",
+        "Fechar mês",
+        "Reabrir mês",
+        "Salvar comprovante",
+        "Estornar lançamento"
+      ]
+    ],
+    "Indicadores": [
+      [
+        "DRE e indicadores",
+        "Resultado por produto",
+        "Produtos vendidos",
+        "Histórico de clientes",
+        "Histórico de preços",
+        "Conciliação de estoques",
+        "Margem por lote",
+        "Uso de recursos",
+        "Resultado por categoria",
+        "Contribuição por recurso"
+      ],
+      []
+    ],
+    "Simulações": [
+      [
+        "Cenários"
+      ],
+      [
+        "Cenário",
+        "Detalhar cenário"
+      ]
+    ],
+    "Relatórios": [
+      [
+        "DRE e indicadores",
+        "Livro gerencial",
+        "Resultado por produto",
+        "Extrato",
+        "Caixa previsto",
+        "Compras",
+        "Movimentos de insumos",
+        "Movimentos de produtos",
+        "Produtos vendidos",
+        "Histórico de clientes",
+        "Ordens",
+        "Agenda",
+        "Cenários",
+        "Conciliação de estoques",
+        "Margem por lote",
+        "Uso de recursos",
+        "Resultado por categoria",
+        "Contribuição por recurso"
+      ],
+      [
+        "Exportar"
+      ]
+    ],
+    "Equipamentos": [
+      [
+        "Equipamentos",
+        "Agenda"
+      ],
+      [
+        "Equipamento",
+        "Depreciação"
+      ]
+    ],
+    "Registros": [
+      [
+        "Auditoria",
+        "Fechamentos",
+        "Taxas do proprietário",
+        "Disponibilidade"
+      ],
+      []
+    ]
+  }
+}

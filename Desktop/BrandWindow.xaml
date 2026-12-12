@@ -1,0 +1,10 @@
+<Window x:Class="Artesanal.Desktop.BrandWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Artesanal.Desktop" Title="Triticum Administratio" Icon="Art.ico" SizeToContent="WidthAndHeight" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Background="#641E32">
+  <StackPanel Width="432" Margin="0,0,0,0">
+    <Border BorderBrush="#486365" BorderThickness="0,0,0,1"><local:BrandHeader/></Border>
+    <DockPanel Margin="28,13,21,13">
+      <Button x:Name="CloseButton" Content="{local:Loc Fechar}" Visibility="Collapsed" IsCancel="True" DockPanel.Dock="Right"/>
+      <TextBlock x:Name="Caption" Text="{local:Loc 'Abrindo o aplicativo…'}" Foreground="#F0ECDD" FontSize="14"/>
+    </DockPanel>
+  </StackPanel>
+</Window>
